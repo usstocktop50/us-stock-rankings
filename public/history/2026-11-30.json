@@ -47,7 +47,7 @@
       "dollarVolume": 22061613807.131092,
       "marketCap": 5144392428000,
       "sector": "ELECTRONIC COMPUTERS",
-      "theme": "消費電子",
+      "theme": "消費性電子",
       "isNew": false,
       "rankChange": 2,
       "streak": 183
@@ -73,7 +73,7 @@
       "dollarVolume": 19690436978.248928,
       "marketCap": 3618041985734.4,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "雲端軟體",
+      "theme": "雲端軟體 SaaS",
       "isNew": false,
       "rankChange": 6,
       "streak": 183
@@ -164,7 +164,7 @@
       "dollarVolume": 11810268114.862284,
       "marketCap": 2797791405294.44,
       "sector": "RETAIL-CATALOG & MAIL-ORDER HOUSES",
-      "theme": "電商與雲端",
+      "theme": "電商/雲端服務",
       "isNew": false,
       "rankChange": -4,
       "streak": 183
@@ -177,7 +177,7 @@
       "dollarVolume": 11609893878.292408,
       "marketCap": 1548088165219.5,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "AI 晶片",
+      "theme": "網通晶片",
       "isNew": false,
       "rankChange": -1,
       "streak": 183
@@ -203,7 +203,7 @@
       "dollarVolume": 7433329706.711962,
       "marketCap": 314648000000,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "半導體製造",
+      "theme": "CPU/AI 晶片",
       "isNew": false,
       "rankChange": -2,
       "streak": 183
@@ -242,7 +242,7 @@
       "dollarVolume": 5875342844.793873,
       "marketCap": 739367890931.25,
       "sector": "SERVICES-BUSINESS SERVICES, NEC",
-      "theme": "支付服務",
+      "theme": "金融支付",
       "isNew": false,
       "rankChange": 11,
       "streak": 37
@@ -268,7 +268,7 @@
       "dollarVolume": 5102606858.080493,
       "marketCap": 387417117470.31,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "數據分析軟體",
+      "theme": "數據分析/AI",
       "isNew": false,
       "rankChange": -3,
       "streak": 183
@@ -346,7 +346,7 @@
       "dollarVolume": 4283651729.270246,
       "marketCap": 658794424706,
       "sector": "PETROLEUM REFINING",
-      "theme": "石油與天然氣",
+      "theme": "石油天然氣",
       "isNew": false,
       "rankChange": 13,
       "streak": 3
@@ -411,7 +411,7 @@
       "dollarVolume": 3927660566.6475925,
       "marketCap": 333941403840,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "資料庫軟體",
+      "theme": "資料庫/雲端軟體",
       "isNew": false,
       "rankChange": -4,
       "streak": 183
@@ -502,7 +502,7 @@
       "dollarVolume": 3569002495.5042806,
       "marketCap": 103588258939.2,
       "sector": "ELECTRONIC COMPUTERS",
-      "theme": "電腦硬體",
+      "theme": "伺服器/PC",
       "isNew": false,
       "rankChange": -22,
       "streak": 21
@@ -554,7 +554,7 @@
       "dollarVolume": 3353925272.268523,
       "marketCap": 573933449240.9299,
       "sector": "SERVICES-BUSINESS SERVICES, NEC",
-      "theme": "支付服務",
+      "theme": "金融支付",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -593,7 +593,7 @@
       "dollarVolume": 3171803668.3032575,
       "marketCap": 170019484704.55,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "類比IC",
+      "theme": "類比晶片",
       "isNew": false,
       "rankChange": -11,
       "streak": 6
@@ -619,7 +619,7 @@
       "dollarVolume": 3121225117.145873,
       "marketCap": 26671789723.04,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "雲端基礎設施",
+      "theme": "雲端軟體 SaaS",
       "isNew": false,
       "rankChange": -23,
       "streak": 34
@@ -645,20 +645,20 @@
       "dollarVolume": 3042841201.18664,
       "marketCap": 416649743215.14,
       "sector": "PETROLEUM REFINING",
-      "theme": "石油與天然氣",
+      "theme": "石油天然氣",
       "isNew": true,
       "rankChange": null,
       "streak": 1
     }
   ],
   "asOf": "2026-11-30T20:00:00.000Z",
-  "generatedAt": "2026-12-01T16:47:52.034Z",
+  "generatedAt": "2026-12-01T19:41:19.370Z",
   "source": "polygon",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "AI 軟體",
-      "reason": "市場持續看好AI技術的應用前景，大型科技公司在AI領域的進展和投資吸引資金關注。",
+      "reason": "市場持續看好AI應用軟體與服務的發展潛力，相關公司業績展望樂觀。",
       "symbols": [
         "ANT",
         "GOOGL",
@@ -669,7 +669,7 @@
     },
     {
       "theme": "儲存裝置",
-      "reason": "隨著AI和數據中心需求增長，對高效能儲存解決方案的需求推動相關公司股價上漲。",
+      "reason": "記憶體與儲存需求受AI發展帶動，市場預期價格將持續回升。",
       "symbols": [
         "SNDK",
         "WDC",
@@ -680,7 +680,7 @@
     },
     {
       "theme": "記憶體",
-      "reason": "AI應用對高頻寬記憶體（HBM）的需求激增，帶動記憶體產業景氣復甦預期。",
+      "reason": "HBM等高頻寬記憶體需求強勁，推動記憶體產業景氣復甦。",
       "symbols": [
         "MU",
         "SKHY"
@@ -690,7 +690,7 @@
     },
     {
       "theme": "資安",
-      "reason": "網路攻擊事件頻傳，企業和政府對網路安全解決方案的需求持續增加，推動資安類股表現。",
+      "reason": "企業對網路安全防護的需求日益增加，資安軟體服務商訂單穩定成長。",
       "symbols": [
         "PANW",
         "CRWD"
@@ -699,25 +699,26 @@
       "avgChange": 9.224290873623936
     },
     {
+      "theme": "生技製藥",
+      "reason": "部分生技製藥公司公布利好臨床數據或新藥進展，提振市場信心。",
+      "symbols": [
+        "MRNA",
+        "LLY",
+        "MRK"
+      ],
+      "count": 3,
+      "avgChange": 2.4547454417055445
+    },
+    {
       "theme": "AI 晶片",
-      "reason": "AI運算需求持續爆發，市場對AI晶片領導廠商的營收成長抱持高度期待。",
+      "reason": "AI算力需求持續爆發，AI晶片龍頭及相關供應商受惠。",
       "symbols": [
         "NVDA",
         "AMD",
-        "AVGO"
+        "INTC"
       ],
       "count": 3,
-      "avgChange": 1.9870670729191842
-    },
-    {
-      "theme": "生技製藥",
-      "reason": "部分生技製藥公司公布積極的臨床試驗數據或產品開發進展，提振市場信心。",
-      "symbols": [
-        "MRNA",
-        "MRK"
-      ],
-      "count": 2,
-      "avgChange": 3.6124532722266607
+      "avgChange": 1.7559763967694166
     }
   ],
   "newEntrants": [
@@ -726,100 +727,100 @@
       "name": "Moderna, Inc. Common Stock",
       "theme": "生技製藥",
       "changePercent": 6.630510846745988,
-      "reason": "受惠於腫瘤學及mRNA疫苗管線進展，以及機構投資者情緒改善帶動。"
+      "reason": "近期無明確個股消息，可能受族群輪動帶動。"
     },
     {
       "symbol": "MRK",
       "name": "Merck & Co., Inc.",
       "theme": "生技製藥",
       "changePercent": 0.5943956977073334,
-      "reason": "近期無明確個股消息，可能受族群輪動帶動，但有Keytruda競爭威脅消息。"
+      "reason": "近期無明確個股消息，可能受族群輪動帶動。"
     },
     {
       "symbol": "CSCO",
       "name": "Cisco Systems, Inc. Common Stock (DE)",
       "theme": "網路設備",
       "changePercent": 1.123248145094795,
-      "reason": "受惠於強勁的網路需求及AI基礎設施支出，第一季營收創紀錄並上調財測。"
+      "reason": "受惠於強勁的網路需求和AI基礎設施支出增加，上季營收獲利創紀錄並上調財測。"
     },
     {
       "symbol": "JNJ",
       "name": "Johnson & Johnson",
       "theme": "生技製藥",
       "changePercent": -1.6514827048020078,
-      "reason": "宣布對美國製造、研發和技術進行超過8.5億美元的新投資。"
+      "reason": "宣布將在美國投資超過8.5億美元擴大製造與研發，並公布多項藥物試驗正面結果。"
     },
     {
       "symbol": "MA",
       "name": "Mastercard Incorporated",
-      "theme": "支付服務",
+      "theme": "金融支付",
       "changePercent": -0.47828955259686556,
-      "reason": "Guggenheim給予買入評級，並指出第三季營收成長加速。"
+      "reason": "受惠於強勁的黑色星期五消費趨勢，以及分析師上調評級和目標價。"
     },
     {
       "symbol": "APP",
       "name": "Applovin Corporation Class A Common Stock",
       "theme": "廣告科技",
       "changePercent": 2.4272939054632894,
-      "reason": "受惠於專有AXON推薦引擎和電商廣告擴張，以及分析師調升評級。"
+      "reason": "Susquehanna給予「正面」評級和550美元目標價，看好其數據優勢與行動廣告領導地位。"
     },
     {
       "symbol": "CVX",
       "name": "Chevron Corporation",
-      "theme": "石油與天然氣",
+      "theme": "石油天然氣",
       "changePercent": -0.21652153447869124,
-      "reason": "在納米比亞啟動鑽探作業，擴大非洲離岸勘探活動。"
+      "reason": "宣布在納米比亞啟動新的海上探鑽活動，以擴大非洲的油氣資源。"
     }
   ],
   "marketBriefing": {
-    "highlights": "本日美股成交重點聚焦於AI相關族群，特別是AI晶片、AI軟體、記憶體與儲存裝置。這些族群的強勁表現主要受到AI需求激增的預期所帶動，市場預期AI發展將大幅消耗DRAM晶圓產能，並刺激對高效能儲存解決方案的需求。Nvidia（NVDA）和Anthropic（ANT）等AI領頭羊帶動了巨大的成交量，顯示市場正在交易AI技術持續突破與商業應用擴大的故事。",
+    "highlights": "本日美股成交重點集中在AI相關類股，尤其是AI軟體和AI晶片領域。Anthropic (ANT) 在IPO後表現強勁，帶動了AI軟體族群的買氣。Nvidia (NVDA) 執行長黃仁勳復職，並在國會聽證會上捍衛公司在中國的業務，提振了市場對AI晶片股的信心。此外，記憶體類股也因美光 (MU) 執行長對記憶體供應吃緊的預期而受到關注。整體而言，市場正在交易AI基礎設施建置和AI技術發展的故事。",
     "eventsPast": [
       {
-        "title": "AI需求激增帶動記憶體股飆升",
-        "detail": "KB證券報告指出，AI發展將於2027年消耗全球32%的DRAM晶圓產能，帶動美光科技（MU）和SanDisk（SNDK）等記憶體晶片製造商股價顯著上揚。"
+        "title": "Anthropic IPO後表現強勁",
+        "detail": "AI軟體公司Anthropic (ANT) 在IPO後股價表現強勁，帶動了AI軟體類股的買氣。"
       },
       {
-        "title": "Nvidia與鎧俠合作測試快閃驅動器",
-        "detail": "Nvidia與日本鎧俠合作測試144組快閃驅動器配置，旨在探索NAND快閃記憶體在AI數據處理中分擔高頻寬記憶體（HBM）作用的可能性，以滿足AI機架龐大的儲存容量需求。"
+        "title": "Nvidia CEO黃仁勳復職並捍衛中國業務",
+        "detail": "Nvidia (NVDA) 執行長黃仁勳復職，並在國會聽證會上表示公司遵守美國規定，且其成長計畫未受出口管制影響，提振了AI晶片股的信心。"
       },
       {
-        "title": "大型科技股盤前上漲",
-        "detail": "包括Nvidia（NVDA）、Anthropic（ANT）、Alphabet（GOOG）、SpaceX（SPCX）、Meta Platforms（META）、亞馬遜（AMZN）和微軟（MSFT）在內的多家大型科技股在盤前呈現上漲趨勢。"
+        "title": "美光執行長預期記憶體供應吃緊",
+        "detail": "美光 (MU) 執行長表示，預計2027年和2028年的記憶體供應將比2026年更加吃緊，且需求和定價趨勢依然強勁，帶動記憶體類股上漲。"
       },
       {
-        "title": "AI晶片概念股盤前集體上漲",
-        "detail": "美股AI晶片概念股盤前集體上漲，其中AMD、英特爾、Nvidia、博通（AVGO）、台積電等漲幅顯著。"
+        "title": "AMD與Waymo合作",
+        "detail": "Waymo選擇AMD (AMD) 的處理器為其自動駕駛系統提供動力，推動AMD股價上漲。"
       },
       {
-        "title": "特斯拉削減自駕電腦記憶體配置",
-        "detail": "特斯拉執行長馬斯克表示，由於記憶體價格高昂，特斯拉將新版自駕電腦記憶體配置削減25%。"
+        "title": "Amazon發行可轉換優先債券",
+        "detail": "Amazon (AMZN) 宣布計劃發行130億美元的可轉換優先債券，用於一般企業用途，包括償還債務、收購、投資和資本支出，此消息導致股價下跌。"
       }
     ],
     "eventsUpcoming": [
       {
-        "date": "本週四",
-        "title": "思科（CSCO）財報",
-        "detail": "市場將關注思科的企業IT資本支出回升趨勢、AI基礎設施訂單的實際兌現情況，以及對2027財年的業績指引。"
+        "date": "12/9",
+        "title": "Broadcom財報日",
+        "detail": "Broadcom (AVGO) 將於12月9日公布2026財年第四季度財報，投資者將關注其AI半導體銷售和長期指引。"
       },
       {
-        "date": "本週三",
-        "title": "Marvell（MRVL）財報",
-        "detail": "市場高度期待Marvell旗下客製化ASIC與光模組DSP晶片的出貨表現，並關注管理階層對於AI加速器訂單能見度以及下半年的營運指引。"
+        "date": "12/17",
+        "title": "美光科技財報日",
+        "detail": "美光科技 (MU) 將於12月17日公布2026財年第一季度財報。"
       },
       {
-        "date": "本週三",
-        "title": "Salesforce（CRM）財報",
-        "detail": "市場焦點鎖定在其Data Cloud的市佔表現，以及全新AI代理（AI Agents）在企業端的實際變現與訂閱轉化率。"
+        "date": "未來幾天",
+        "title": "Nvidia CEO國會聽證",
+        "detail": "Nvidia (NVDA) 執行長黃仁勳將在國會銀行委員會公開作證。"
       },
       {
-        "date": "本週二",
-        "title": "Zscaler（ZS）財報",
-        "detail": "市場聚焦於其零信任（Zero Trust）安全平台及AI驅動防護的需求增長，以及管理階層對微觀經濟環境與企業資安預算釋出的展望。"
+        "date": "未來幾天",
+        "title": "Anthropic鎖定期解禁",
+        "detail": "Anthropic (ANT) 將於12月15日解禁約3億股鎖定股票，可能對股價造成影響。"
       },
       {
-        "date": "本週三",
-        "title": "安捷倫科技（A）財報",
-        "detail": "市場正高度關注本次財報中，核心儀器業務是否已落底反彈，以及生物分析和應用化學市場的復甦力道。"
+        "date": "2027年初",
+        "title": "Foxconn推出Nvidia DSX POD",
+        "detail": "富士康預計在2027年初推出Nvidia DSX POD，協助客戶加速部署AI工廠。"
       }
     ]
   }
