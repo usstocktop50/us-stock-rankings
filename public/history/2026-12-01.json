@@ -1,0 +1,846 @@
+{
+  "rows": [
+    {
+      "symbol": "NVDA",
+      "name": "Nvidia Corp",
+      "price": 156.67,
+      "changePercent": 2.700753851196313,
+      "dollarVolume": 36665980097.122795,
+      "marketCap": 3775746999999.9995,
+      "sector": "SEMICONDUCTORS & RELATED DEVICES",
+      "theme": "AI 晶片",
+      "isNew": false,
+      "rankChange": 0,
+      "streak": 184
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology, Inc.",
+      "price": 731.58,
+      "changePercent": 5.955449989861831,
+      "dollarVolume": 26509672122.78573,
+      "marketCap": 827726593434.9601,
+      "sector": "SEMICONDUCTORS & RELATED DEVICES",
+      "theme": "記憶體",
+      "isNew": false,
+      "rankChange": 1,
+      "streak": 184
+    },
+    {
+      "symbol": "ANT",
+      "name": "Anthropic, PBC Class A Common Stock",
+      "price": 110.76,
+      "changePercent": 4.04884922498826,
+      "dollarVolume": 19738879898.311726,
+      "marketCap": 1480489298268.24,
+      "sector": "—",
+      "theme": "AI 軟體",
+      "isNew": false,
+      "rankChange": -1,
+      "streak": 8
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft Corp",
+      "price": 475.46,
+      "changePercent": -2.4096880131362908,
+      "dollarVolume": 16431820228.135271,
+      "marketCap": 3530858461693.92,
+      "sector": "SERVICES-PREPACKAGED SOFTWARE",
+      "theme": "雲端軟體 SaaS",
+      "isNew": false,
+      "rankChange": 2,
+      "streak": 184
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla, Inc. Common Stock",
+      "price": 424.46,
+      "changePercent": 2.5934788388562495,
+      "dollarVolume": 14766756553.858284,
+      "marketCap": 1677787637759.16,
+      "sector": "MOTOR VEHICLES & PASSENGER CAR BODIES",
+      "theme": "電動車",
+      "isNew": false,
+      "rankChange": 2,
+      "streak": 184
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon.Com Inc",
+      "price": 262.48,
+      "changePercent": 1.4454664914586106,
+      "dollarVolume": 14700432912.447357,
+      "marketCap": 2838232542558.8804,
+      "sector": "RETAIL-CATALOG & MAIL-ORDER HOUSES",
+      "theme": "雲端服務",
+      "isNew": false,
+      "rankChange": 7,
+      "streak": 184
+    },
+    {
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "price": 351.19,
+      "changePercent": -0.793785310734464,
+      "dollarVolume": 13803046555.926191,
+      "marketCap": 5103556996580,
+      "sector": "ELECTRONIC COMPUTERS",
+      "theme": "消費性電子",
+      "isNew": false,
+      "rankChange": -3,
+      "streak": 184
+    },
+    {
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "price": 463.7,
+      "changePercent": 8.396839496937684,
+      "dollarVolume": 13631524103.063515,
+      "marketCap": 760508458288.7,
+      "sector": "SEMICONDUCTORS & RELATED DEVICES",
+      "theme": "AI 晶片",
+      "isNew": false,
+      "rankChange": 3,
+      "streak": 184
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc. Class A Common Stock",
+      "price": 299.975,
+      "changePercent": 1.6313186068572967,
+      "dollarVolume": 12522445893.728632,
+      "marketCap": 1766252800000.0002,
+      "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
+      "theme": "AI 軟體",
+      "isNew": false,
+      "rankChange": -4,
+      "streak": 184
+    },
+    {
+      "symbol": "SNDK",
+      "name": "Sandisk Corporation Common Stock",
+      "price": 93.87,
+      "changePercent": 4.4973839474563135,
+      "dollarVolume": 12364551593.632584,
+      "marketCap": 106853621540.40001,
+      "sector": "COMPUTER STORAGE DEVICES",
+      "theme": "儲存裝置",
+      "isNew": false,
+      "rankChange": -2,
+      "streak": 184
+    },
+    {
+      "symbol": "SPCX",
+      "name": "Space Exploration Technologies Corp. Class A Common Stock",
+      "price": 137.5,
+      "changePercent": -0.3045243619489469,
+      "dollarVolume": 11919912468.687677,
+      "marketCap": 1867396259987.5,
+      "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
+      "theme": "太空",
+      "isNew": false,
+      "rankChange": -1,
+      "streak": 119
+    },
+    {
+      "symbol": "META",
+      "name": "Meta Platforms, Inc. Class A Common Stock",
+      "price": 647.97,
+      "changePercent": 2.28897974647576,
+      "dollarVolume": 9674934762.334177,
+      "marketCap": 1434911659644.99,
+      "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
+      "theme": "AI 軟體",
+      "isNew": false,
+      "rankChange": 0,
+      "streak": 184
+    },
+    {
+      "symbol": "BE",
+      "name": "Bloom Energy Corporation",
+      "price": 227.22,
+      "changePercent": 18.085438104147187,
+      "dollarVolume": 9320698143.395878,
+      "marketCap": 67179112874.58,
+      "sector": "ELECTRICAL INDUSTRIAL APPARATUS",
+      "theme": "氫能源",
+      "isNew": false,
+      "rankChange": 9,
+      "streak": 64
+    },
+    {
+      "symbol": "GOOG",
+      "name": "Alphabet Inc. Class C Capital Stock",
+      "price": 296.6,
+      "changePercent": 1.6519295359517616,
+      "dollarVolume": 9316699623.748158,
+      "marketCap": 1654731400000.0002,
+      "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
+      "theme": "AI 軟體",
+      "isNew": false,
+      "rankChange": -5,
+      "streak": 184
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom Inc. Common Stock",
+      "price": 341.86,
+      "changePercent": 5.414739438791243,
+      "dollarVolume": 9262053771.76757,
+      "marketCap": 1631913105648.9001,
+      "sector": "SEMICONDUCTORS & RELATED DEVICES",
+      "theme": "AI 基礎設施",
+      "isNew": false,
+      "rankChange": -1,
+      "streak": 184
+    },
+    {
+      "symbol": "MRVL",
+      "name": "Marvell Technology, Inc. Common Stock",
+      "price": 153.67,
+      "changePercent": 6.0304974815428,
+      "dollarVolume": 8107876087.160439,
+      "marketCap": 134753222999.99998,
+      "sector": "SEMICONDUCTORS & RELATED DEVICES",
+      "theme": "AI 基礎設施",
+      "isNew": false,
+      "rankChange": 8,
+      "streak": 174
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel Corp",
+      "price": 62.54,
+      "changePercent": 5.641891891891886,
+      "dollarVolume": 6420506020.823327,
+      "marketCap": 332400100000,
+      "sector": "SEMICONDUCTORS & RELATED DEVICES",
+      "theme": "AI 晶片",
+      "isNew": false,
+      "rankChange": -1,
+      "streak": 184
+    },
+    {
+      "symbol": "LLY",
+      "name": "Eli Lilly & Co.",
+      "price": 1376.94,
+      "changePercent": -1.246485742153873,
+      "dollarVolume": 5875416769.183017,
+      "marketCap": 1295349462985.1401,
+      "sector": "PHARMACEUTICAL PREPARATIONS",
+      "theme": "減肥藥 GLP-1",
+      "isNew": false,
+      "rankChange": -1,
+      "streak": 35
+    },
+    {
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor Manufacturing Company Ltd.",
+      "price": 378.32,
+      "changePercent": 3.5443523004078026,
+      "dollarVolume": 5200084535.670517,
+      "marketCap": 1962146465360,
+      "sector": "—",
+      "theme": "晶圓代工",
+      "isNew": false,
+      "rankChange": -1,
+      "streak": 184
+    },
+    {
+      "symbol": "PLTR",
+      "name": "Palantir Technologies Inc. Class A Common Stock",
+      "price": 180.55,
+      "changePercent": 7.221331432982972,
+      "dollarVolume": 4871631310.529613,
+      "marketCap": 415393791550.95,
+      "sector": "SERVICES-PREPACKAGED SOFTWARE",
+      "theme": "AI 軟體",
+      "isNew": false,
+      "rankChange": 1,
+      "streak": 184
+    },
+    {
+      "symbol": "SN",
+      "name": "SharkNinja, Inc.",
+      "price": 240.42,
+      "changePercent": 2.002545608824777,
+      "dollarVolume": 4622368771.452362,
+      "marketCap": 33877943070.42,
+      "sector": "HOUSEHOLD APPLIANCES",
+      "theme": "家用電器",
+      "isNew": true,
+      "rankChange": null,
+      "streak": 1
+    },
+    {
+      "symbol": "CBRS",
+      "name": "Cerebras Systems Inc. Class A Common Stock",
+      "price": 116.77,
+      "changePercent": 17.286058658095612,
+      "dollarVolume": 4146358911.7331367,
+      "marketCap": 28375502814.28,
+      "sector": "SEMICONDUCTORS & RELATED DEVICES",
+      "theme": "AI 晶片",
+      "isNew": true,
+      "rankChange": null,
+      "streak": 1
+    },
+    {
+      "symbol": "WMT",
+      "name": "Walmart Inc. Common Stock",
+      "price": 127.35,
+      "changePercent": -2.061062831654239,
+      "dollarVolume": 3559600021.5532665,
+      "marketCap": 1010362583791.35,
+      "sector": "RETAIL-VARIETY STORES",
+      "theme": "零售百貨",
+      "isNew": false,
+      "rankChange": -3,
+      "streak": 23
+    },
+    {
+      "symbol": "DELL",
+      "name": "Dell Technologies Inc.",
+      "price": 353.01,
+      "changePercent": 7.493909866017057,
+      "dollarVolume": 3480274842.3544784,
+      "marketCap": 111351069695.87999,
+      "sector": "ELECTRONIC COMPUTERS",
+      "theme": "AI 伺服器",
+      "isNew": false,
+      "rankChange": 15,
+      "streak": 22
+    },
+    {
+      "symbol": "COST",
+      "name": "Costco Wholesale Corp",
+      "price": 1077.06,
+      "changePercent": -0.2472840432330372,
+      "dollarVolume": 3169235684.4106836,
+      "marketCap": 477276896633.94,
+      "sector": "RETAIL-VARIETY STORES",
+      "theme": "零售百貨",
+      "isNew": false,
+      "rankChange": 1,
+      "streak": 14
+    },
+    {
+      "symbol": "NBIS",
+      "name": "Nebius Group N.V. Class A Ordinary Shares",
+      "price": 103.64,
+      "changePercent": 8.717088010070285,
+      "dollarVolume": 3091861393.84866,
+      "marketCap": 22745361720.32,
+      "sector": "—",
+      "theme": "雲端服務",
+      "isNew": true,
+      "rankChange": null,
+      "streak": 1
+    },
+    {
+      "symbol": "PANW",
+      "name": "Palo Alto Networks, Inc. Common Stock",
+      "price": 397.57,
+      "changePercent": -1.5818397861174343,
+      "dollarVolume": 3074650673.46513,
+      "marketCap": 326404970000,
+      "sector": "COMPUTER PERIPHERAL EQUIPMENT, NEC",
+      "theme": "資安",
+      "isNew": false,
+      "rankChange": -2,
+      "streak": 10
+    },
+    {
+      "symbol": "JNJ",
+      "name": "Johnson & Johnson",
+      "price": 265.81,
+      "changePercent": -1.9006495423678689,
+      "dollarVolume": 2977490724.2334714,
+      "marketCap": 639887141805.46,
+      "sector": "PHARMACEUTICAL PREPARATIONS",
+      "theme": "生技製藥",
+      "isNew": false,
+      "rankChange": 7,
+      "streak": 2
+    },
+    {
+      "symbol": "LITE",
+      "name": "Lumentum Holdings Inc. Common Stock",
+      "price": 580.35,
+      "changePercent": 5.37640265824164,
+      "dollarVolume": 2970340724.060629,
+      "marketCap": 52637745000,
+      "sector": "COMMUNICATIONS EQUIPMENT, NEC",
+      "theme": "光通訊",
+      "isNew": false,
+      "rankChange": 20,
+      "streak": 6
+    },
+    {
+      "symbol": "SKHY",
+      "name": "SK hynix Inc. American Depositary Shares",
+      "price": 133.98,
+      "changePercent": 5.115330299701864,
+      "dollarVolume": 2948047627.4816337,
+      "marketCap": 944791219495.2,
+      "sector": "—",
+      "theme": "記憶體",
+      "isNew": false,
+      "rankChange": 8,
+      "streak": 8
+    },
+    {
+      "symbol": "ORCL",
+      "name": "Oracle Corp",
+      "price": 109.23,
+      "changePercent": -1.0956175298804725,
+      "dollarVolume": 2946318910.126989,
+      "marketCap": 330282683280,
+      "sector": "SERVICES-PREPACKAGED SOFTWARE",
+      "theme": "雲端軟體 SaaS",
+      "isNew": false,
+      "rankChange": 1,
+      "streak": 184
+    },
+    {
+      "symbol": "ASML",
+      "name": "ASML Holding NV",
+      "price": 1332.5,
+      "changePercent": 1.2437981050504046,
+      "dollarVolume": 2916567479.565923,
+      "marketCap": 517206878207.5,
+      "sector": "—",
+      "theme": "半導體設備",
+      "isNew": true,
+      "rankChange": null,
+      "streak": 1
+    },
+    {
+      "symbol": "SNOW",
+      "name": "Snowflake Inc.",
+      "price": 299.72,
+      "changePercent": 2.9222897565331025,
+      "dollarVolume": 2891240424.3273892,
+      "marketCap": 105741216000.00002,
+      "sector": "SERVICES-PREPACKAGED SOFTWARE",
+      "theme": "雲端軟體 SaaS",
+      "isNew": true,
+      "rankChange": null,
+      "streak": 1
+    },
+    {
+      "symbol": "AMAT",
+      "name": "Applied Materials Inc",
+      "price": 345.56,
+      "changePercent": 4.200464372945755,
+      "dollarVolume": 2798909978.452057,
+      "marketCap": 274235532403.08,
+      "sector": "SEMICONDUCTORS & RELATED DEVICES",
+      "theme": "半導體設備",
+      "isNew": false,
+      "rankChange": 8,
+      "streak": 149
+    },
+    {
+      "symbol": "CSCO",
+      "name": "Cisco Systems, Inc. Common Stock (DE)",
+      "price": 101.68,
+      "changePercent": 3.6176500560481113,
+      "dollarVolume": 2748621482.845783,
+      "marketCap": 400868131349.12006,
+      "sector": "COMPUTER COMMUNICATIONS EQUIPMENT",
+      "theme": "網路設備",
+      "isNew": false,
+      "rankChange": -1,
+      "streak": 2
+    },
+    {
+      "symbol": "GEV",
+      "name": "GE Vernova Inc.",
+      "price": 802.72,
+      "changePercent": 3.4086517403962637,
+      "dollarVolume": 2731598270.3378205,
+      "marketCap": 212461574419.52002,
+      "sector": "ELECTRONIC & OTHER ELECTRICAL EQUIPMENT (NO COMPUTER EQUIP)",
+      "theme": "電力基礎建設",
+      "isNew": false,
+      "rankChange": 9,
+      "streak": 34
+    },
+    {
+      "symbol": "V",
+      "name": "VISA Inc.",
+      "price": 424.97,
+      "changePercent": -0.8816326530612182,
+      "dollarVolume": 2730568179.457033,
+      "marketCap": 732849382178.55,
+      "sector": "SERVICES-BUSINESS SERVICES, NEC",
+      "theme": "支付服務",
+      "isNew": false,
+      "rankChange": -18,
+      "streak": 38
+    },
+    {
+      "symbol": "STX",
+      "name": "Seagate Technology Holdings PLC Ordinary Shares (Ireland)",
+      "price": 593.65,
+      "changePercent": 5.333664543373719,
+      "dollarVolume": 2693052386.2550216,
+      "marketCap": 136278952357.84999,
+      "sector": "COMPUTER STORAGE DEVICES",
+      "theme": "儲存裝置",
+      "isNew": false,
+      "rankChange": 2,
+      "streak": 3
+    },
+    {
+      "symbol": "COHR",
+      "name": "Coherent Corp.",
+      "price": 265.86,
+      "changePercent": 9.56973293768547,
+      "dollarVolume": 2634925080.144039,
+      "marketCap": 52356119792.76,
+      "sector": "OPTICAL INSTRUMENTS & LENSES",
+      "theme": "光通訊",
+      "isNew": false,
+      "rankChange": 8,
+      "streak": 3
+    },
+    {
+      "symbol": "CRWV",
+      "name": "CoreWeave, Inc. Class A Common Stock",
+      "price": 51.03,
+      "changePercent": 6.401167639699751,
+      "dollarVolume": 2603419398.026683,
+      "marketCap": 28379095695.72,
+      "sector": "SERVICES-PREPACKAGED SOFTWARE",
+      "theme": "AI 雲端運算",
+      "isNew": false,
+      "rankChange": 8,
+      "streak": 35
+    },
+    {
+      "symbol": "CRWD",
+      "name": "CrowdStrike Holdings, Inc. Class A Common Stock",
+      "price": 232.97,
+      "changePercent": -0.9649719435470201,
+      "dollarVolume": 2450311837.4283752,
+      "marketCap": 239057468591.83,
+      "sector": "SERVICES-PREPACKAGED SOFTWARE",
+      "theme": "資安",
+      "isNew": false,
+      "rankChange": -11,
+      "streak": 9
+    },
+    {
+      "symbol": "UNH",
+      "name": "UNITEDHEALTH GROUP INCORPORATED (Delaware)",
+      "price": 350.6,
+      "changePercent": -1.2755892208486956,
+      "dollarVolume": 2323443281.0261664,
+      "marketCap": 314145527416.60004,
+      "sector": "HOSPITAL & MEDICAL SERVICE PLANS",
+      "theme": "醫療保險",
+      "isNew": true,
+      "rankChange": null,
+      "streak": 1
+    },
+    {
+      "symbol": "TXN",
+      "name": "Texas Instruments Incorporated",
+      "price": 295,
+      "changePercent": 3.7125580087188874,
+      "dollarVolume": 2287411765.783464,
+      "marketCap": 269562243220,
+      "sector": "SEMICONDUCTORS & RELATED DEVICES",
+      "theme": "類比晶片",
+      "isNew": true,
+      "rankChange": null,
+      "streak": 1
+    },
+    {
+      "symbol": "APP",
+      "name": "Applovin Corporation Class A Common Stock",
+      "price": 427.82,
+      "changePercent": 4.6270481780386445,
+      "dollarVolume": 2271142249.652289,
+      "marketCap": 128884197560,
+      "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
+      "theme": "AI 軟體",
+      "isNew": false,
+      "rankChange": 0,
+      "streak": 2
+    },
+    {
+      "symbol": "LRCX",
+      "name": "Lam Research Corp",
+      "price": 207.14,
+      "changePercent": 4.57390953150241,
+      "dollarVolume": 2265104782.0733614,
+      "marketCap": 258753280939.99997,
+      "sector": "SPECIAL INDUSTRY MACHINERY, NEC",
+      "theme": "半導體設備",
+      "isNew": false,
+      "rankChange": -8,
+      "streak": 8
+    },
+    {
+      "symbol": "MSTR",
+      "name": "Strategy Inc Common Stock Class A",
+      "price": 85.39,
+      "changePercent": 7.341294783155253,
+      "dollarVolume": 2239867121.236902,
+      "marketCap": 34387778944.23,
+      "sector": "FINANCE SERVICES",
+      "theme": "比特幣/加密",
+      "isNew": false,
+      "rankChange": -17,
+      "streak": 4
+    },
+    {
+      "symbol": "WDC",
+      "name": "Western Digital Corp.",
+      "price": 337.22,
+      "changePercent": 4.847184653172911,
+      "dollarVolume": 2215765982.185826,
+      "marketCap": 126229292772.18001,
+      "sector": "COMPUTER STORAGE DEVICES",
+      "theme": "儲存裝置",
+      "isNew": false,
+      "rankChange": -24,
+      "streak": 3
+    },
+    {
+      "symbol": "XOM",
+      "name": "ExxonMobil Holdings Corporation",
+      "price": 162.11,
+      "changePercent": 0.37770897832818184,
+      "dollarVolume": 2190149256.2659125,
+      "marketCap": 661282750396.8401,
+      "sector": "PETROLEUM REFINING",
+      "theme": "石油天然氣",
+      "isNew": false,
+      "rankChange": -21,
+      "streak": 4
+    },
+    {
+      "symbol": "GS",
+      "name": "Goldman Sachs Group Inc.",
+      "price": 849.02,
+      "changePercent": 2.2262892369932468,
+      "dollarVolume": 2169732385.088718,
+      "marketCap": 244886729658.66,
+      "sector": "SECURITY BROKERS, DEALERS & FLOTATION COMPANIES",
+      "theme": "金融服務",
+      "isNew": true,
+      "rankChange": null,
+      "streak": 1
+    },
+    {
+      "symbol": "KO",
+      "name": "Coca-Cola Company",
+      "price": 93.98,
+      "changePercent": -2.0429435063581343,
+      "dollarVolume": 2155145349.2103753,
+      "marketCap": 404292781443.3,
+      "sector": "BEVERAGES",
+      "theme": "飲料",
+      "isNew": true,
+      "rankChange": null,
+      "streak": 1
+    }
+  ],
+  "asOf": "2026-12-01T20:00:00.000Z",
+  "generatedAt": "2026-12-02T01:44:30.000Z",
+  "source": "polygon",
+  "aiSource": "gemini",
+  "themeSummary": [
+    {
+      "theme": "AI 晶片",
+      "reason": "AI需求持續強勁，帶動相關晶片設計與製造商股價上漲。",
+      "symbols": [
+        "NVDA",
+        "AMD",
+        "INTC",
+        "CBRS"
+      ],
+      "count": 4,
+      "avgChange": 8.506385974530374
+    },
+    {
+      "theme": "AI 軟體",
+      "reason": "人工智慧應用日益普及，推動AI軟體及服務供應商的營收成長預期。",
+      "symbols": [
+        "ANT",
+        "GOOGL",
+        "META",
+        "GOOG",
+        "PLTR",
+        "APP"
+      ],
+      "count": 6,
+      "avgChange": 3.5782427875491165
+    },
+    {
+      "theme": "記憶體",
+      "reason": "HBM和DRAM需求增長，記憶體產業景氣復甦，帶動相關公司股價上揚。",
+      "symbols": [
+        "MU",
+        "SKHY"
+      ],
+      "count": 2,
+      "avgChange": 5.535390144781848
+    },
+    {
+      "theme": "儲存裝置",
+      "reason": "數據中心和AI應用對儲存容量需求增加，推動儲存裝置供應商表現。",
+      "symbols": [
+        "SNDK",
+        "STX",
+        "WDC"
+      ],
+      "count": 3,
+      "avgChange": 4.892744381334314
+    },
+    {
+      "theme": "半導體設備",
+      "reason": "全球半導體產業擴張，資本支出增加，利好半導體設備製造商。",
+      "symbols": [
+        "TSM",
+        "ASML",
+        "AMAT",
+        "LRCX"
+      ],
+      "count": 4,
+      "avgChange": 3.390631077476593
+    },
+    {
+      "theme": "光通訊",
+      "reason": "AI數據傳輸量激增，對高速光通訊元件需求旺盛，相關廠商受惠。",
+      "symbols": [
+        "LITE",
+        "COHR"
+      ],
+      "count": 2,
+      "avgChange": 7.473067797963555
+    }
+  ],
+  "newEntrants": [
+    {
+      "symbol": "SN",
+      "name": "SharkNinja, Inc.",
+      "theme": "家用電器",
+      "changePercent": 2.002545608824777,
+      "reason": "納入S&P 500指數，提升市場關注與機構配置需求。"
+    },
+    {
+      "symbol": "CBRS",
+      "name": "Cerebras Systems Inc. Class A Common Stock",
+      "theme": "AI 晶片",
+      "changePercent": 17.286058658095612,
+      "reason": "與NVIDIA建立多年期GPU合作夥伴關係，加速AI推理應用。"
+    },
+    {
+      "symbol": "NBIS",
+      "name": "Nebius Group N.V. Class A Ordinary Shares",
+      "theme": "雲端服務",
+      "changePercent": 8.717088010070285,
+      "reason": "擴大合作夥伴網絡並簽署多年期GPU協議，推動AI雲端服務需求。"
+    },
+    {
+      "symbol": "ASML",
+      "name": "ASML Holding NV",
+      "theme": "半導體設備",
+      "changePercent": 1.2437981050504046,
+      "reason": "JPMorgan重申增持評級，看好半導體需求增長及AI晶片投資。"
+    },
+    {
+      "symbol": "SNOW",
+      "name": "Snowflake Inc.",
+      "theme": "雲端軟體 SaaS",
+      "changePercent": 2.9222897565331025,
+      "reason": "財報前市場看好其AI相關軟體需求強勁，營收成長加速。"
+    },
+    {
+      "symbol": "UNH",
+      "name": "UNITEDHEALTH GROUP INCORPORATED (Delaware)",
+      "theme": "醫療保險",
+      "changePercent": -1.2755892208486956,
+      "reason": "TD Cowen將其評級調升至買進，並列為2027年「最佳投資理念」。"
+    },
+    {
+      "symbol": "TXN",
+      "name": "Texas Instruments Incorporated",
+      "theme": "類比晶片",
+      "changePercent": 3.7125580087188874,
+      "reason": "受惠於類比半導體市場的週期性復甦加速，分析師調升評級。"
+    },
+    {
+      "symbol": "GS",
+      "name": "Goldman Sachs Group Inc.",
+      "theme": "金融服務",
+      "changePercent": 2.2262892369932468,
+      "reason": "UBS將其評級調升至買進，預期未來兩年交易和企業投資將更強勁。"
+    },
+    {
+      "symbol": "KO",
+      "name": "Coca-Cola Company",
+      "theme": "飲料",
+      "changePercent": -2.0429435063581343,
+      "reason": "近期無明確個股消息，可能受族群輪動帶動。"
+    }
+  ],
+  "marketBriefing": {
+    "highlights": "本日美股成交重點集中在AI相關族群，特別是AI晶片與AI軟體，資金主要受惠於市場對AI產業前景的樂觀預期以及個別公司的利好消息帶動。Nvidia (NVDA) 和 AMD (AMD) 等AI晶片股因其在AI算力市場的關鍵地位而持續受到關注，AMD更因與Waymo合作及新伺服器晶片需求強勁而大漲。AI軟體方面，Anthropic (ANT) 在上市後股價反彈，Meta (META) 則因推出AI隨身設備Muse Charm及AI代理Muse的快速普及，顯示市場看好AI應用層面的發展。此外，記憶體與儲存裝置類股也因AI需求帶動而表現亮眼，顯示AI產業鏈的全面性成長故事正在市場中交易。",
+    "eventsPast": [
+      {
+        "title": "AMD與Waymo達成合作",
+        "detail": "AMD宣布與Alphabet旗下自駕公司Waymo簽訂多年度合作，Waymo將在其自動駕駛車輛中採用AMD的CPU與相關技術，推升AMD股價。"
+      },
+      {
+        "title": "博通獲大摩上調評級為首選股",
+        "detail": "摩根士丹利將博通(AVGO)列為半導體領域新的首選股，取代Nvidia，並預期其股價有望從當前水平反彈逾55%。"
+      },
+      {
+        "title": "特斯拉與SpaceX合併傳聞發酵",
+        "detail": "華爾街日報報導特斯拉(TSLA)與SpaceX(SPCX)正討論全股票換股合併，最快可能在年底前或之後不久達成協議，激勵特斯拉股價上漲。"
+      },
+      {
+        "title": "Bloom Energy獲SpaceX大單傳聞",
+        "detail": "彭博社報導SpaceX計畫採用Bloom Energy(BE)的燃料電池，為其位於德州的大型AI資料中心提供電力，帶動Bloom Energy股價連日飆漲。"
+      },
+      {
+        "title": "美國10月職缺數據公布",
+        "detail": "美國勞工統計局(BLS)公布10月職缺意外增至773.9萬個，創2024年5月以來新高，裁員人數也降至逾兩年低點，顯示勞動需求仍具韌性。"
+      }
+    ],
+    "eventsUpcoming": [
+      {
+        "date": "本週四",
+        "title": "特斯拉年度股東大會",
+        "detail": "特斯拉(TSLA)即將在美國東部時間本週四下午四點舉行年度股東大會，外界高度預期屆時將釋出重大消息，可能涉及與SpaceX的合併案。"
+      },
+      {
+        "date": "本週五",
+        "title": "美國11月非農就業報告",
+        "detail": "市場聚焦本週五公布的美國11月非農就業報告，這將是判斷2027年利率路徑的關鍵指標。"
+      },
+      {
+        "date": "12/9",
+        "title": "聯準會升息預期",
+        "detail": "市場目前已幾乎完全價格化聯準會在12月9日至少升息25個基點的機率。"
+      },
+      {
+        "date": "下週",
+        "title": "日本央行會議",
+        "detail": "日本央行行長上田和夫語調偏鷹，市場普遍預期BOJ在下週會議轉向升息，並可能在2027年採取更緊縮立場。"
+      },
+      {
+        "date": "2027年第一季度",
+        "title": "OpenAI與博通合作晶片量產",
+        "detail": "廣發證券預計OpenAI與博通(AVGO)合作開發的Jalapeño晶片將於2027年第一季度開始量產，預計2027年產量約為150萬顆。"
+      }
+    ]
+  }
+}
