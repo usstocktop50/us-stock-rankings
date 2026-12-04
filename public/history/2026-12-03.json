@@ -34,7 +34,7 @@
       "dollarVolume": 21366283960.626976,
       "marketCap": 1617898380844.9602,
       "sector": "—",
-      "theme": "人工智慧與大語言模型",
+      "theme": "人工智慧軟體與LLM",
       "isNew": false,
       "rankChange": 1,
       "streak": 10
@@ -138,7 +138,7 @@
       "dollarVolume": 9000488933.980103,
       "marketCap": 2798223930826.6797,
       "sector": "RETAIL-CATALOG & MAIL-ORDER HOUSES",
-      "theme": "電子商務",
+      "theme": "電商與雲端",
       "isNew": false,
       "rankChange": -8,
       "streak": 186
@@ -151,7 +151,7 @@
       "dollarVolume": 8075918215.168622,
       "marketCap": 1717588480000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "雲端軟體 SaaS",
+      "theme": "人工智慧軟體與LLM",
       "isNew": false,
       "rankChange": -2,
       "streak": 186
@@ -177,7 +177,7 @@
       "dollarVolume": 6630753388.428156,
       "marketCap": 1389603555016.17,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "雲端軟體 SaaS",
+      "theme": "人工智慧軟體與LLM",
       "isNew": false,
       "rankChange": -2,
       "streak": 186
@@ -268,7 +268,7 @@
       "dollarVolume": 4197243982.0704226,
       "marketCap": 1605301460000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "雲端軟體 SaaS",
+      "theme": "人工智慧軟體與LLM",
       "isNew": false,
       "rankChange": -7,
       "streak": 186
@@ -281,7 +281,7 @@
       "dollarVolume": 4066221982.5646033,
       "marketCap": 28510506618,
       "sector": "MORTGAGE BANKERS & LOAN CORRESPONDENTS",
-      "theme": "金融服務",
+      "theme": "金融科技",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -294,7 +294,7 @@
       "dollarVolume": 3741496894.5194573,
       "marketCap": 121471365253.34999,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "資安",
+      "theme": "雲端軟體 SaaS",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -307,7 +307,7 @@
       "dollarVolume": 3718430785.39302,
       "marketCap": 429963398947.04004,
       "sector": "COMPUTER COMMUNICATIONS EQUIPMENT",
-      "theme": "網路設備",
+      "theme": "網通設備",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -320,7 +320,7 @@
       "dollarVolume": 3698299929.9382677,
       "marketCap": 259596331509.35,
       "sector": "COMPUTER & OFFICE EQUIPMENT",
-      "theme": "企業電腦服務",
+      "theme": "企業IT服務",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -346,7 +346,7 @@
       "dollarVolume": 3634814474.1661763,
       "marketCap": 1950373171650,
       "sector": "—",
-      "theme": "AI 晶片",
+      "theme": "晶圓代工",
       "isNew": false,
       "rankChange": -5,
       "streak": 186
@@ -398,7 +398,7 @@
       "dollarVolume": 2821538928.982308,
       "marketCap": 418200661812.33,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "雲端軟體 SaaS",
+      "theme": "人工智慧軟體與LLM",
       "isNew": false,
       "rankChange": -10,
       "streak": 186
@@ -437,7 +437,7 @@
       "dollarVolume": 2678328499.1967998,
       "marketCap": 325229327114.67004,
       "sector": "HOSPITAL & MEDICAL SERVICE PLANS",
-      "theme": "醫療保險",
+      "theme": "醫療服務",
       "isNew": false,
       "rankChange": -10,
       "streak": 3
@@ -580,7 +580,7 @@
       "dollarVolume": 2285422956.460165,
       "marketCap": 58078721053.200005,
       "sector": "SECURITY BROKERS, DEALERS & FLOTATION COMPANIES",
-      "theme": "金融服務",
+      "theme": "金融科技",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -593,7 +593,7 @@
       "dollarVolume": 2208143072.632076,
       "marketCap": 485341850785.74,
       "sector": "RETAIL-VARIETY STORES",
-      "theme": "零售通路",
+      "theme": "零售百貨",
       "isNew": false,
       "rankChange": -16,
       "streak": 16
@@ -645,44 +645,51 @@
       "dollarVolume": 2053656487.1432252,
       "marketCap": 254133379685.25,
       "sector": "COMPUTER COMMUNICATIONS EQUIPMENT",
-      "theme": "網路設備",
+      "theme": "網通設備",
       "isNew": false,
       "rankChange": 0,
       "streak": 2
     }
   ],
   "asOf": "2026-12-03T20:00:00.000Z",
-  "generatedAt": "2026-12-04T01:43:35.815Z",
+  "generatedAt": "2026-12-04T03:34:54.023Z",
   "source": "polygon",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "資安",
-      "reason": "資安需求隨著企業數位轉型與進階威脅增加而持續增長，族群內部多檔個股強勢大漲。",
+      "reason": "資安概念股因企業與政府對網路防禦需求激增，多檔個股強勢大漲。",
       "symbols": [
         "PANW",
         "CRWD",
-        "NET",
         "ZS"
       ],
-      "count": 4,
-      "avgChange": 13.80133058251644
+      "count": 3,
+      "avgChange": 13.990395642640062
     },
     {
       "theme": "記憶體與HBM",
-      "reason": "受惠於AI資料中心對高頻寬記憶體（HBM）與高效儲存裝置的強勁需求，推動相關概念股集體走強。",
+      "reason": "受惠於AI資料中心對高頻寬記憶體與儲存設備的強勁需求，族群全面走高。",
       "symbols": [
         "MU",
         "SNDK",
-        "STX",
         "SKHY"
       ],
-      "count": 4,
-      "avgChange": 6.418959442406968
+      "count": 3,
+      "avgChange": 8.309787437174672
+    },
+    {
+      "theme": "量子運算",
+      "reason": "量子運算技術突破與前瞻未來運算潛力吸引資金高度關注，單日飆漲幅度顯著。",
+      "symbols": [
+        "IONQ"
+      ],
+      "count": 1,
+      "avgChange": 20.31955540118097
     },
     {
       "theme": "半導體設備",
-      "reason": "受惠於全球晶圓廠持續擴產與先進製程設備的強勁資本支出預期，相關設備大廠股價普遍上揚。",
+      "reason": "全球半導體廠擴產與先進製程設備需求持續熱絡，帶動設備供應商股價表現優異。",
       "symbols": [
         "LRCX",
         "ASML",
@@ -692,33 +699,26 @@
       "avgChange": 4.71657176384261
     },
     {
-      "theme": "AI 基礎設施",
-      "reason": "隨著生成式AI與算力需求爆發，資料中心及雲端算力基礎建設服務商受到資金高度青睞。",
+      "theme": "AI 晶片",
+      "reason": "人工智慧運算需求持續擴大，相關晶片與硬體供應商受到資金追捧。",
       "symbols": [
-        "NBIS",
-        "CRWV"
+        "AMD",
+        "INTC",
+        "MRVL",
+        "AVGO"
       ],
-      "count": 2,
-      "avgChange": 8.531314531463408
+      "count": 4,
+      "avgChange": 4.338946320045291
     },
     {
-      "theme": "網路設備",
-      "reason": "資料中心內部傳輸與AI叢集網路需求升級，帶動高效能網路設備供應商股價表現亮眼。",
+      "theme": "網通設備",
+      "reason": "高速資料傳輸與AI叢集網路交換器需求暢旺，帶動網通設備股價上揚。",
       "symbols": [
         "CSCO",
         "ANET"
       ],
       "count": 2,
       "avgChange": 4.326610723521759
-    },
-    {
-      "theme": "量子運算",
-      "reason": "前瞻科技題材受到市場資金點火，量子運算概念股因技術突破預期而出現大幅飆漲。",
-      "symbols": [
-        "IONQ"
-      ],
-      "count": 1,
-      "avgChange": 20.31955540118097
     }
   ],
   "newEntrants": [
@@ -732,28 +732,28 @@
     {
       "symbol": "RKT",
       "name": "Rocket Companies, Inc.",
-      "theme": "金融服務",
+      "theme": "金融科技",
       "changePercent": -4.364569961489087,
       "reason": ""
     },
     {
       "symbol": "NET",
       "name": "Cloudflare, Inc. Class A common stock, par value $0.001 per share",
-      "theme": "資安",
+      "theme": "雲端軟體 SaaS",
       "changePercent": 13.234135402145572,
       "reason": ""
     },
     {
       "symbol": "CSCO",
       "name": "Cisco Systems, Inc. Common Stock (DE)",
-      "theme": "網路設備",
+      "theme": "網通設備",
       "changePercent": 7.51182965299685,
       "reason": ""
     },
     {
       "symbol": "IBM",
       "name": "International Business Machines Corporation",
-      "theme": "企業電腦服務",
+      "theme": "企業IT服務",
       "changePercent": 8.711311644106711,
       "reason": ""
     },
@@ -788,7 +788,7 @@
     {
       "symbol": "HOOD",
       "name": "Robinhood Markets, Inc. Class A Common Stock",
-      "theme": "金融服務",
+      "theme": "金融科技",
       "changePercent": -2.9435163086714384,
       "reason": ""
     },
