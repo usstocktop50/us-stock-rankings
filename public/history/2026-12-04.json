@@ -34,7 +34,7 @@
       "dollarVolume": 22753650337.12268,
       "marketCap": 1684196926524,
       "sector": "—",
-      "theme": "AI 應用",
+      "theme": "AI 應用軟體",
       "isNew": false,
       "rankChange": 0,
       "streak": 11
@@ -125,7 +125,7 @@
       "dollarVolume": 9536074060.035265,
       "marketCap": 1792836220225.0898,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "太空",
+      "theme": "太空探索",
       "isNew": false,
       "rankChange": -2,
       "streak": 122
@@ -151,7 +151,7 @@
       "dollarVolume": 8609575613.282303,
       "marketCap": 1385595360031.9001,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "雲端軟體 SaaS",
+      "theme": "社群媒體",
       "isNew": false,
       "rankChange": 2,
       "streak": 187
@@ -164,7 +164,7 @@
       "dollarVolume": 8259465677.878331,
       "marketCap": 1680376320000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "雲端軟體 SaaS",
+      "theme": "搜尋引擎與雲端",
       "isNew": false,
       "rankChange": -1,
       "streak": 187
@@ -190,7 +190,7 @@
       "dollarVolume": 5603581178.099665,
       "marketCap": 294874734720,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "雲端軟體 SaaS",
+      "theme": "企業軟體",
       "isNew": false,
       "rankChange": 15,
       "streak": 187
@@ -203,7 +203,7 @@
       "dollarVolume": 5592263153.266251,
       "marketCap": 1571883250000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "雲端軟體 SaaS",
+      "theme": "搜尋引擎與雲端",
       "isNew": false,
       "rankChange": 5,
       "streak": 187
@@ -216,7 +216,7 @@
       "dollarVolume": 5016646195.203849,
       "marketCap": 1858883787930.0002,
       "sector": "—",
-      "theme": "半導體代工",
+      "theme": "晶圓代工",
       "isNew": false,
       "rankChange": 10,
       "streak": 187
@@ -307,7 +307,7 @@
       "dollarVolume": 2910308902.586573,
       "marketCap": 22308626195.2,
       "sector": "—",
-      "theme": "AI 算力基礎設施",
+      "theme": "AI 算力中心",
       "isNew": false,
       "rankChange": 4,
       "streak": 4
@@ -346,7 +346,7 @@
       "dollarVolume": 2645601626.55899,
       "marketCap": 409342915495.68,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "AI 應用",
+      "theme": "AI 應用軟體",
       "isNew": false,
       "rankChange": 4,
       "streak": 187
@@ -359,7 +359,7 @@
       "dollarVolume": 2632762855.313623,
       "marketCap": 489675655818.95996,
       "sector": "RETAIL-VARIETY STORES",
-      "theme": "零售通路",
+      "theme": "零售量販",
       "isNew": false,
       "rankChange": 18,
       "streak": 17
@@ -372,7 +372,7 @@
       "dollarVolume": 2599066858.7048645,
       "marketCap": 26660667208.559998,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "AI 算力基礎設施",
+      "theme": "AI 算力中心",
       "isNew": false,
       "rankChange": 5,
       "streak": 38
@@ -385,7 +385,7 @@
       "dollarVolume": 2565786512.30736,
       "marketCap": 1005681673509.16,
       "sector": "RETAIL-VARIETY STORES",
-      "theme": "零售通路",
+      "theme": "零售量販",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -398,7 +398,7 @@
       "dollarVolume": 2518751642.213356,
       "marketCap": 431540378220.63995,
       "sector": "COMPUTER COMMUNICATIONS EQUIPMENT",
-      "theme": "網路設備",
+      "theme": "網通設備",
       "isNew": false,
       "rankChange": -7,
       "streak": 2
@@ -476,7 +476,7 @@
       "dollarVolume": 2352892738.0190415,
       "marketCap": 124839338875.79,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "雲端軟體 SaaS",
+      "theme": "雲端網路資安",
       "isNew": false,
       "rankChange": -14,
       "streak": 2
@@ -489,7 +489,7 @@
       "dollarVolume": 2311843246.3895426,
       "marketCap": 816944665428.3,
       "sector": "FIRE, MARINE & CASUALTY INSURANCE",
-      "theme": "多元金融",
+      "theme": "金融控股",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -541,7 +541,7 @@
       "dollarVolume": 2145081500.261965,
       "marketCap": 255759141041.05002,
       "sector": "COMPUTER & OFFICE EQUIPMENT",
-      "theme": "電腦與IT服務",
+      "theme": "企業軟體",
       "isNew": false,
       "rankChange": -17,
       "streak": 2
@@ -632,7 +632,7 @@
       "dollarVolume": 2033553335.6868443,
       "marketCap": 411778091506.2,
       "sector": "BEVERAGES",
-      "theme": "消費飲料",
+      "theme": "食品飲料",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -652,33 +652,13 @@
     }
   ],
   "asOf": "2026-12-04T20:00:00.000Z",
-  "generatedAt": "2026-12-05T08:39:16.280Z",
+  "generatedAt": "2026-12-05T11:09:00.542Z",
   "source": "polygon",
   "aiSource": "gemini",
   "themeSummary": [
     {
-      "theme": "AI 應用",
-      "reason": "人工智慧技術持續商業化落地並受到市場資金追捧，相關應用軟體與新創公司逆勢走高。",
-      "symbols": [
-        "ANT",
-        "PLTR"
-      ],
-      "count": 2,
-      "avgChange": 0.9898788083005821
-    },
-    {
-      "theme": "雲端軟體 SaaS",
-      "reason": "企業數位轉型與雲端訂閱制營收穩健，部分軟體類股在市場波動中展現防禦與成長韌性。",
-      "symbols": [
-        "NET",
-        "SNOW"
-      ],
-      "count": 2,
-      "avgChange": 3.0752631360938105
-    },
-    {
       "theme": "減肥藥 GLP-1",
-      "reason": "肥胖症與糖尿病治療藥物市場需求持續強勁，大藥廠獲利前景受到機構高度看好。",
+      "reason": "生技製藥巨頭受惠於減肥藥市場持續擴張與強勁的藥品需求，帶動股價逆勢走揚。",
       "symbols": [
         "LLY"
       ],
@@ -686,8 +666,27 @@
       "avgChange": 2.381106438045932
     },
     {
+      "theme": "雲端軟體 SaaS",
+      "reason": "企業數位轉型與雲端數據分析需求持續推升相關軟體服務供應商的成長潛力。",
+      "symbols": [
+        "SNOW"
+      ],
+      "count": 1,
+      "avgChange": 3.377878072000276
+    },
+    {
+      "theme": "資安",
+      "reason": "全球網路安全威脅日益嚴峻，企業與政府持續編列預算強化資安防護。",
+      "symbols": [
+        "PANW",
+        "NET"
+      ],
+      "count": 2,
+      "avgChange": 1.8950812172810023
+    },
+    {
       "theme": "記憶體",
-      "reason": "隨著AI資料中心對高頻寬與大容量儲存需求增溫，產業景氣復甦預期推動部分個股表現。",
+      "reason": "AI 應用帶動高頻寬記憶體與資料中心儲存設備的需求結構性轉變。",
       "symbols": [
         "SNDK"
       ],
@@ -695,30 +694,30 @@
       "avgChange": 1.3251582278480905
     },
     {
-      "theme": "資安",
-      "reason": "全球網路攻擊事件頻傳，企業與政府持續編列高額資安預算以防範資安風險。",
-      "symbols": [
-        "PANW"
-      ],
-      "count": 1,
-      "avgChange": 1.0175142343746593
-    },
-    {
-      "theme": "零售通路",
-      "reason": "在總體經濟面臨不確定性時，大型零售通路因具備民生必需與穩定現金流特性而受資金青睞。",
+      "theme": "零售量販",
+      "reason": "防禦型類股在總體經濟波動中展現強勁的消費韌性，吸引資金避險配置。",
       "symbols": [
         "COST",
         "WMT"
       ],
       "count": 2,
       "avgChange": 0.7320929430348221
+    },
+    {
+      "theme": "金融控股",
+      "reason": "價值型投資人對具備穩定現金流與優異資本配置能力的大型控股公司持續青睞。",
+      "symbols": [
+        "BRK.B"
+      ],
+      "count": 1,
+      "avgChange": 1.3038331650593615
     }
   ],
   "newEntrants": [
     {
       "symbol": "WMT",
       "name": "Walmart Inc. Common Stock",
-      "theme": "零售通路",
+      "theme": "零售量販",
       "changePercent": 0.5712472231037756,
       "reason": ""
     },
@@ -739,7 +738,7 @@
     {
       "symbol": "BRK.B",
       "name": "BERKSHIRE HATHAWAY Class B",
-      "theme": "多元金融",
+      "theme": "金融控股",
       "changePercent": 1.3038331650593615,
       "reason": ""
     },
@@ -760,7 +759,7 @@
     {
       "symbol": "KO",
       "name": "Coca-Cola Company",
-      "theme": "消費飲料",
+      "theme": "食品飲料",
       "changePercent": 0.9172377438060143,
       "reason": ""
     }
