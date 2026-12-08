@@ -99,7 +99,7 @@
       "dollarVolume": 10293129278.983435,
       "marketCap": 1440735721970.2,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "社群與數位廣告",
+      "theme": "雲端軟體 SaaS",
       "isNew": false,
       "rankChange": 4,
       "streak": 188
@@ -138,7 +138,7 @@
       "dollarVolume": 7702294924.926553,
       "marketCap": 2760161683989.56,
       "sector": "RETAIL-CATALOG & MAIL-ORDER HOUSES",
-      "theme": "電子商務",
+      "theme": "電商零售",
       "isNew": false,
       "rankChange": -2,
       "streak": 188
@@ -151,7 +151,7 @@
       "dollarVolume": 7400904181.933066,
       "marketCap": 1694272000000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "社群與數位廣告",
+      "theme": "雲端軟體 SaaS",
       "isNew": false,
       "rankChange": 1,
       "streak": 188
@@ -164,7 +164,7 @@
       "dollarVolume": 6960232836.918873,
       "marketCap": 1767549998400,
       "sector": "—",
-      "theme": "半導體代工",
+      "theme": "晶圓代工",
       "isNew": false,
       "rankChange": 4,
       "streak": 188
@@ -177,7 +177,7 @@
       "dollarVolume": 6953513491.553717,
       "marketCap": 1480875456720.3,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "網通與客製化晶片",
+      "theme": "AI 晶片",
       "isNew": false,
       "rankChange": -3,
       "streak": 188
@@ -190,7 +190,7 @@
       "dollarVolume": 5069565044.797703,
       "marketCap": 1584324420000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "社群與數位廣告",
+      "theme": "雲端軟體 SaaS",
       "isNew": false,
       "rankChange": 1,
       "streak": 188
@@ -203,7 +203,7 @@
       "dollarVolume": 4768782095.947351,
       "marketCap": 295726600000,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "半導體代工",
+      "theme": "傳統半導體",
       "isNew": false,
       "rankChange": -2,
       "streak": 188
@@ -255,7 +255,7 @@
       "dollarVolume": 3535180796.568367,
       "marketCap": 128649999000,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "網通與客製化晶片",
+      "theme": "AI 晶片",
       "isNew": false,
       "rankChange": -1,
       "streak": 178
@@ -294,7 +294,7 @@
       "dollarVolume": 2918414644.498551,
       "marketCap": 57732881661.03001,
       "sector": "ELECTRICAL INDUSTRIAL APPARATUS",
-      "theme": "綠能與氫能",
+      "theme": "電力基礎建設",
       "isNew": false,
       "rankChange": -1,
       "streak": 68
@@ -333,7 +333,7 @@
       "dollarVolume": 2762896301.620768,
       "marketCap": 997430577418.52,
       "sector": "RETAIL-VARIETY STORES",
-      "theme": "零售",
+      "theme": "零售賣場",
       "isNew": false,
       "rankChange": 4,
       "streak": 2
@@ -346,7 +346,7 @@
       "dollarVolume": 2755348536.682718,
       "marketCap": 436192467077.76,
       "sector": "COMPUTER COMMUNICATIONS EQUIPMENT",
-      "theme": "網通與客製化晶片",
+      "theme": "網通設備",
       "isNew": false,
       "rankChange": 4,
       "streak": 3
@@ -385,7 +385,7 @@
       "dollarVolume": 2701172670.5148487,
       "marketCap": 25153566496.519997,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "雲端基礎設施",
+      "theme": "AI 伺服器",
       "isNew": false,
       "rankChange": -1,
       "streak": 39
@@ -398,7 +398,7 @@
       "dollarVolume": 2529568905.0790772,
       "marketCap": 408514658697.24,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "AI 軟體服務",
+      "theme": "雲端軟體 SaaS",
       "isNew": false,
       "rankChange": -4,
       "streak": 188
@@ -411,7 +411,7 @@
       "dollarVolume": 2207685383.6773295,
       "marketCap": 177691062613.02002,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "電子商務",
+      "theme": "雲端軟體 SaaS",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -463,7 +463,7 @@
       "dollarVolume": 1982419266.6583614,
       "marketCap": 20566073396.48,
       "sector": "—",
-      "theme": "雲端基礎設施",
+      "theme": "AI 伺服器",
       "isNew": false,
       "rankChange": -12,
       "streak": 5
@@ -489,7 +489,7 @@
       "dollarVolume": 1955380295.9123502,
       "marketCap": 485993250928.77,
       "sector": "RETAIL-VARIETY STORES",
-      "theme": "零售",
+      "theme": "零售賣場",
       "isNew": false,
       "rankChange": -10,
       "streak": 18
@@ -502,7 +502,7 @@
       "dollarVolume": 1892737257.239296,
       "marketCap": 50092703000,
       "sector": "COMMUNICATIONS EQUIPMENT, NEC",
-      "theme": "光通訊",
+      "theme": "網通設備",
       "isNew": false,
       "rankChange": 2,
       "streak": 10
@@ -515,7 +515,7 @@
       "dollarVolume": 1887833530.5825179,
       "marketCap": 414445270953.9,
       "sector": "BEVERAGES",
-      "theme": "消費品",
+      "theme": "民生消費",
       "isNew": false,
       "rankChange": 9,
       "streak": 2
@@ -554,7 +554,7 @@
       "dollarVolume": 1855273477.4842942,
       "marketCap": 10057409317.08,
       "sector": "MOTOR VEHICLE PARTS & ACCESSORIES",
-      "theme": "汽車零組件",
+      "theme": "汽車零配件",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -567,7 +567,7 @@
       "dollarVolume": 1834476221.1141584,
       "marketCap": 250656335381.96,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "類比晶片",
+      "theme": "傳統半導體",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -580,7 +580,7 @@
       "dollarVolume": 1804905663.3643048,
       "marketCap": 321313708304.60004,
       "sector": "HOSPITAL & MEDICAL SERVICE PLANS",
-      "theme": "醫療保險",
+      "theme": "醫療服務",
       "isNew": false,
       "rankChange": -5,
       "streak": 5
@@ -652,44 +652,27 @@
     }
   ],
   "asOf": "2026-12-07T20:00:00.000Z",
-  "generatedAt": "2026-12-08T11:30:43.319Z",
+  "generatedAt": "2026-12-08T13:39:55.626Z",
   "source": "polygon",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "雲端軟體 SaaS",
-      "reason": "企業數位轉型與軟體服務需求持續擴張，推動相關概念股近期受到資金青睞。",
+      "reason": "企業數位轉型與雲端服務需求持續成長，帶動相關軟體與平台巨頭股價逆勢上揚。",
       "symbols": [
+        "META",
         "MSFT",
+        "GOOGL",
+        "GOOG",
         "APP",
         "SHOP"
       ],
-      "count": 3,
-      "avgChange": 2.0269454998286798
-    },
-    {
-      "theme": "社群與數位廣告",
-      "reason": "數位廣告市場回溫及AI精準行銷效益顯現，帶動大型社群與廣告平台股價上揚。",
-      "symbols": [
-        "META",
-        "GOOGL",
-        "GOOG"
-      ],
-      "count": 3,
-      "avgChange": 1.8659877657789776
-    },
-    {
-      "theme": "消費電子",
-      "reason": "新一代AI功能手機與終端換機潮話題，吸引買盤點火相關品牌龍頭。",
-      "symbols": [
-        "AAPL"
-      ],
-      "count": 1,
-      "avgChange": 1.0379622401480253
+      "count": 6,
+      "avgChange": 1.946466632803829
     },
     {
       "theme": "串流影音",
-      "reason": "訂閱用戶數持續成長與廣告變現模式成功，推升平台營運表現。",
+      "reason": "訂戶數成長與廣告變現模式優化，吸引資金持續進駐娛樂串流龍頭。",
       "symbols": [
         "NFLX"
       ],
@@ -697,8 +680,17 @@
       "avgChange": 1.7247326664367024
     },
     {
+      "theme": "網通設備",
+      "reason": "企業園區網路升級與資料中心基礎建設需求回溫，帶動網通設備商表現。",
+      "symbols": [
+        "CSCO"
+      ],
+      "count": 1,
+      "avgChange": 1.0780193678055974
+    },
+    {
       "theme": "金融支付",
-      "reason": "全球跨境旅遊與消費支付需求維持穩定增長，帶動手續費營收預期。",
+      "reason": "全球跨境旅遊與消費支付金額穩定擴張，提供支付雙雄穩健的營收動能。",
       "symbols": [
         "MA",
         "V"
@@ -707,8 +699,17 @@
       "avgChange": 0.7862197667871411
     },
     {
+      "theme": "消費電子",
+      "reason": "新品備貨潮與AI功能整合題材發酵，激發市場對終端換機潮的期待。",
+      "symbols": [
+        "AAPL"
+      ],
+      "count": 1,
+      "avgChange": 1.0379622401480253
+    },
+    {
       "theme": "減肥藥 GLP-1",
-      "reason": "生技醫療領域中減肥新藥市場需求暢旺，相關巨頭營收成長潛力備受關注。",
+      "reason": "肥胖症與糖尿病治療藥物市場潛力巨大，長線醫療需求推升藥廠評價。",
       "symbols": [
         "LLY"
       ],
@@ -727,7 +728,7 @@
     {
       "symbol": "SHOP",
       "name": "Shopify Inc. Class A subordinate voting shares",
-      "theme": "電子商務",
+      "theme": "雲端軟體 SaaS",
       "changePercent": 3.776381732194553,
       "reason": ""
     },
@@ -748,14 +749,14 @@
     {
       "symbol": "MOD",
       "name": "Modexus Solutions, Inc.",
-      "theme": "汽車零組件",
+      "theme": "汽車零配件",
       "changePercent": 32.589943193772356,
       "reason": ""
     },
     {
       "symbol": "TXN",
       "name": "Texas Instruments Incorporated",
-      "theme": "類比晶片",
+      "theme": "傳統半導體",
       "changePercent": -2.792444806690526,
       "reason": ""
     },
