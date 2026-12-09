@@ -17,7 +17,9 @@ export default function MarketBriefing({ data }: Props) {
       <div className="mb-2 hidden items-center gap-2 sm:flex">
         <h2 className="text-sm font-semibold text-white">📰 今日市場焦點</h2>
         <span className="text-xs text-slate-500">
-          成交重點與重大事件 · AI + Google 搜尋分析
+          {data.grounded === false
+            ? "成交重點 · AI 依當日榜單分析"
+            : "成交重點與重大事件 · AI + Google 搜尋分析"}
         </span>
       </div>
 

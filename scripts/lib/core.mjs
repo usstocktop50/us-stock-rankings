@@ -164,14 +164,20 @@ export async function callGemini(apiKey, body) {
       body: JSON.stringify(body),
     });
     if (res.ok) return res.json();
-    if ([429, 500, 503].includes(res.status) && attempt < 4) {
+    const t = await res.text().catch(() => "");
+    const quota = res.status === 429 && /quota|RESOURCE_EXHAUSTED/i.test(t);
+    // 每日額度用盡（quotaId 含 PerDay）重試也沒用，只會白燒請求 → 直接丟出；每分鐘額度則照常退避重試。
+    const dailyQuota = quota && /PerDay/i.test(t);
+    if ([429, 500, 503].includes(res.status) && attempt < 4 && !dailyQuota) {
       const wait = 5_000 * (attempt + 1);
       console.warn(`  Gemini HTTP ${res.status}，${wait / 1000}s 後重試（第 ${attempt + 1} 次）…`);
       await sleep(wait);
       continue;
     }
-    const t = await res.text().catch(() => "");
-    throw new Error(`Gemini HTTP ${res.status}: ${t.slice(0, 200)}`);
+    // 額度錯誤保留較完整的訊息（含 quotaId），以便判斷是哪項額度。
+    const err = new Error(`Gemini HTTP ${res.status}: ${t.replace(/\s+/g, " ").slice(0, quota ? 800 : 200)}`);
+    err.quotaExceeded = quota;
+    throw err;
   }
 }
 
@@ -274,6 +280,13 @@ export async function preserveGroundedAI(out, existingPath) {
   if (briefEmpty(out.marketBriefing) && !briefEmpty(existing.marketBriefing)) {
     out.marketBriefing = existing.marketBriefing;
     console.warn("⚠ 今日市場焦點本次為空 → 沿用既有同日焦點（避免洗空）");
+  } else if (
+    out.marketBriefing?.grounded === false &&
+    !briefEmpty(existing.marketBriefing) &&
+    existing.marketBriefing.grounded !== false
+  ) {
+    out.marketBriefing = existing.marketBriefing;
+    console.warn("⚠ 本次只有無搜尋版焦點 → 沿用既有同日搜尋版焦點（含事件）");
   }
 
   if (!out.themeSummary?.length && existing.themeSummary?.length) {

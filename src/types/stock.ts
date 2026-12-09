@@ -51,6 +51,8 @@ export interface MarketBriefing {
   highlights: string;
   eventsPast: MarketEvent[];
   eventsUpcoming: UpcomingEvent[];
+  /** false = 搜尋被擋時的無搜尋版（只依榜單資料寫成交重點，無事件）；舊資料無此欄位 = 搜尋版。 */
+  grounded?: boolean;
 }
 
 export type RankingSource = "polygon" | "fmp" | "mock";

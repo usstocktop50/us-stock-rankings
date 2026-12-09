@@ -99,64 +99,12 @@ async function fetchPrev() {
 }
 
 /**
- * 用 Gemini + Google 搜尋，為「新進榜」個股說明近期催化劑（發生了什麼）。
- * 回傳 Map<symbol, reason>。grounding 與結構化輸出不相容，故用容錯 JSON 解析。
- */
-async function explainNewEntrants(newStocks, apiKey) {
-  const lines = newStocks
-    .map((s) => `${s.symbol} | ${s.name} | ${s.theme} | ${s.changePercent.toFixed(2)}%`)
-    .join("\n");
-  const prompt = `以下是今天「首次進入美股成交值前 50」的個股（代碼 | 名稱 | 題材 | 當日漲跌幅）：
-${lines}
-
-請用 Google 搜尋它們「最近幾天」的相關新聞，逐檔說明：這檔股票為何會突然放量、衝進成交值前 50？請指出「具體催化劑」（例如財報/財測、新產品或大訂單、分析師調升、併購、法說會、題材輪動、突發事件等）。每檔「一句話、20 字內」、繁體中文、務實具體；若查無明確消息，請說「近期無明確個股消息，可能受族群輪動帶動」。
-只輸出 JSON 陣列，格式：[{"symbol":"代碼","reason":"一句話原因"}]，不要任何其他文字或 markdown。`;
-
-  const body = {
-    contents: [{ parts: [{ text: prompt }] }],
-    tools: [{ google_search: {} }],
-    // 關 thinking、拉高上限，避免 grounding 回應截斷 JSON（新進榜檔數多時尤其容易爆 token）。
-    generationConfig: { temperature: 0.4, maxOutputTokens: 4096, thinkingConfig: { thinkingBudget: 0 } },
-  };
-  const data = await callGemini(apiKey, body);
-  const text = candidateText(data);
-  const map = new Map();
-  for (const it of parseJsonObjects(text)) {
-    if (it.symbol && it.reason) map.set(it.symbol, it.reason);
-  }
-  if (map.size === 0) throw new Error("新進榜回應無可解析的 JSON");
-  return map;
-}
-
-/**
- * 從（可能被截斷的）grounded 回應文字抽出 JSON 物件陣列。
- * 先試整段陣列解析；失敗則逐一抽出完整的 {…} 物件（容忍尾端被截斷）。
- */
-function parseJsonObjects(text) {
-  const s = text.indexOf("[");
-  const e = text.lastIndexOf("]");
-  if (s >= 0 && e > s) {
-    try {
-      const arr = JSON.parse(text.slice(s, e + 1));
-      if (Array.isArray(arr)) return arr;
-    } catch {}
-  }
-  const out = [];
-  for (const m of text.match(/\{[^{}]*\}/g) ?? []) {
-    try {
-      out.push(JSON.parse(m));
-    } catch {}
-  }
-  return out;
-}
-
-/**
  * 用 Gemini + Google 搜尋產生「今日市場焦點」：
  * 聚焦成交值最高的榜上熱門股/族群為何爆量（highlights），並列出
  * 當日已發生（eventsPast）與即將到來（eventsUpcoming）的重大事件。
  * grounding 與結構化輸出不相容，故用容錯 JSON 解析。失敗則丟例外（呼叫端後備為 null）。
  */
-async function marketBriefing(topStocks, themeSummary, apiKey, tradingDate) {
+async function marketBriefing(topStocks, themeSummary, apiKey, tradingDate, { grounded = true } = {}) {
   const stockLines = topStocks
     .map(
       (s) =>
@@ -169,7 +117,7 @@ async function marketBriefing(topStocks, themeSummary, apiKey, tradingDate) {
     ? themeSummary.map((t) => `${t.theme}（${t.symbols.join("、")}）`).join("\n")
     : "（無）";
 
-  const prompt = `今天分析的是美股 ${tradingDate}（前一交易日收盤）的資料。以下是當日「成交值前段」中成交金額最高的個股（代碼 | 名稱 | 題材 | 漲跌幅 | 成交金額）：
+  const groundedPrompt = `今天分析的是美股 ${tradingDate}（前一交易日收盤）的資料。以下是當日「成交值前段」中成交金額最高的個股（代碼 | 名稱 | 題材 | 漲跌幅 | 成交金額）：
 ${stockLines}
 
 當日發動的題材族群：
@@ -184,8 +132,37 @@ ${themeLines}
 {"highlights":"...","eventsPast":[{"title":"...","detail":"..."}],"eventsUpcoming":[{"date":"...","title":"...","detail":"..."}]}
 字串內容中不要使用半形雙引號 "，需要引用時請用「」。不要任何其他文字或 markdown。`;
 
+  // 無搜尋版：搜尋額度被擋時的後備，只依榜單資料寫成交重點，不列事件（避免無來源的「新聞」）。
+  const plainPrompt = `今天分析的是美股 ${tradingDate}（前一交易日收盤）的資料。以下是當日「成交值前段」中成交金額最高的個股（代碼 | 名稱 | 題材 | 漲跌幅 | 成交金額）：
+${stockLines}
+
+當日發動的題材族群：
+${themeLines}
+
+請只根據上面的資料，用 2–4 句繁體中文總結「本日成交重點」：資金集中在哪些個股/族群、誰帶動了成交量、漲跌分布透露出什麼。務實具體，不要編造資料以外的新聞或事件。`;
+
+  if (!grounded) {
+    const data = await callGemini(apiKey, {
+      contents: [{ parts: [{ text: plainPrompt }] }],
+      generationConfig: {
+        temperature: 0.4,
+        maxOutputTokens: 2048,
+        thinkingConfig: { thinkingBudget: 0 },
+        responseMimeType: "application/json",
+        responseSchema: {
+          type: "OBJECT",
+          properties: { highlights: { type: "STRING" } },
+          required: ["highlights"],
+        },
+      },
+    });
+    const highlights = String(JSON.parse(candidateText(data)).highlights ?? "").trim();
+    if (!highlights) throw new Error("無搜尋版市場焦點回應為空");
+    return { highlights, eventsPast: [], eventsUpcoming: [], grounded: false };
+  }
+
   const body = {
-    contents: [{ parts: [{ text: prompt }] }],
+    contents: [{ parts: [{ text: groundedPrompt }] }],
     tools: [{ google_search: {} }],
     // 關掉 thinking 並拉高輸出上限，避免 grounding 回應把 JSON 寫到一半就被截斷。
     generationConfig: { temperature: 0.4, maxOutputTokens: 4096, thinkingConfig: { thinkingBudget: 0 } },
@@ -202,7 +179,7 @@ ${themeLines}
       parsed = parseLooseJson(text.slice(s, e + 1));
       break;
     } catch (err) {
-      if (attempt >= 3) throw err;
+      if (attempt >= 3 || err.quotaExceeded) throw err; // 額度用盡重試也沒用
       console.warn(`今日市場焦點第 ${attempt} 次失敗（${err.message}），重試…`);
       await sleep(3000);
     }
@@ -218,6 +195,7 @@ ${themeLines}
       .filter((x) => x && (x.title || x.detail))
       .slice(0, 5)
       .map((x) => ({ date: str(x.date), title: str(x.title), detail: str(x.detail) })),
+    grounded: true,
   };
 }
 
@@ -406,8 +384,8 @@ async function main() {
     })
     .filter((s) => s.count > 0);
 
-  // 新進榜雷達：對 isNew 的個股用 Gemini + Google 搜尋查近期催化劑。
-  let newEntrants = rows
+  // 新進榜雷達：只列出新進榜個股（不再用 Google 搜尋查原因，以節省搜尋額度）。
+  const newEntrants = rows
     .filter((r) => r.isNew)
     .map((r) => ({
       symbol: r.symbol,
@@ -416,27 +394,24 @@ async function main() {
       changePercent: r.changePercent,
       reason: "",
     }));
-  if (geminiKey && newEntrants.length > 0) {
-    try {
-      const reasons = await explainNewEntrants(newEntrants, geminiKey);
-      newEntrants = newEntrants.map((n) => ({ ...n, reason: reasons.get(n.symbol) ?? "" }));
-      console.log(`新進榜 AI 說明完成（${reasons.size}/${newEntrants.length} 檔，含 Google 搜尋）`);
-    } catch (e) {
-      console.warn(`新進榜 AI 說明失敗：${e.message}`);
-    }
-  }
 
-  // 今日市場焦點：成交重點 + 重大事件（已發生／即將到來），Gemini + Google 搜尋。
+  // 今日市場焦點：先試 Gemini + Google 搜尋（含事件）；被擋（如搜尋額度用盡）則改用無搜尋版，只寫成交重點。
   let marketBrief = null;
   if (geminiKey) {
+    const topForBrief = rows.slice(0, 15); // 成交金額最高的前 15 檔（rows 已依成交值排序）
     try {
-      const topForBrief = rows.slice(0, 15); // 成交金額最高的前 15 檔（rows 已依成交值排序）
       marketBrief = await marketBriefing(topForBrief, themeSummary, geminiKey, latest.date);
       console.log(
         `今日市場焦點完成（已發生 ${marketBrief.eventsPast.length} 筆、即將 ${marketBrief.eventsUpcoming.length} 筆，含 Google 搜尋）`,
       );
     } catch (e) {
-      console.warn(`今日市場焦點失敗：${e.message}`);
+      console.warn(`今日市場焦點（搜尋版）失敗：${e.message}`);
+      try {
+        marketBrief = await marketBriefing(topForBrief, themeSummary, geminiKey, latest.date, { grounded: false });
+        console.log("今日市場焦點完成（無搜尋版，僅成交重點）");
+      } catch (e2) {
+        console.warn(`今日市場焦點（無搜尋版）也失敗：${e2.message}`);
+      }
     }
   }
 

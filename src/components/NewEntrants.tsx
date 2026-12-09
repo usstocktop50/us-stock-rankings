@@ -15,7 +15,9 @@ export default function NewEntrants({ items }: Props) {
       <div className="mb-2 hidden items-center gap-2 sm:flex">
         <h2 className="text-sm font-semibold text-white">🆕 新進榜雷達</h2>
         <span className="text-xs text-slate-500">
-          今日首次衝進前 50 · AI + Google 搜尋分析「發生了什麼」
+          {items.some((it) => it.reason)
+            ? "今日首次衝進前 50 · AI + Google 搜尋分析「發生了什麼」"
+            : "今日首次衝進前 50"}
         </span>
       </div>
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -38,9 +40,9 @@ export default function NewEntrants({ items }: Props) {
               {it.name}
             </div>
             <div className="mb-1 text-[11px] text-slate-500">{it.theme}</div>
-            <p className="text-xs leading-relaxed text-slate-300">
-              {it.reason || "（無說明）"}
-            </p>
+            {it.reason && (
+              <p className="text-xs leading-relaxed text-slate-300">{it.reason}</p>
+            )}
           </div>
         ))}
       </div>
