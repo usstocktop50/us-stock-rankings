@@ -1,0 +1,21 @@
+name: Probe Gemini (一次性診斷)
+
+on:
+  push:
+    branches: [claude/us-stock-ranking-display-vy68a9]
+    paths: [scripts/probe-gemini.mjs, .github/workflows/probe-gemini.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/probe-gemini.mjs
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
