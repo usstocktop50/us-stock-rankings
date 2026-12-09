@@ -106,7 +106,14 @@ for (const [label, maxDesc] of [
   console.log(
     `Gemini 回報：輸入 ${u.promptTokenCount} token、輸出 ${u.candidatesTokenCount} token、合計 ${u.totalTokenCount} token｜耗時 ${Math.round((Date.now() - t1) / 1000)} 秒`,
   );
-  const out = JSON.parse((d.candidates?.[0]?.content?.parts ?? []).map((p) => p.text || "").join(""));
+  console.log(`結束原因：${d.candidates?.[0]?.finishReason}`);
+  let out;
+  try {
+    out = JSON.parse((d.candidates?.[0]?.content?.parts ?? []).map((p) => p.text || "").join(""));
+  } catch (e) {
+    console.log(`❌ 輸出 JSON 壞掉：${e.message.slice(0, 80)}`);
+    continue;
+  }
   console.log(`成交重點：${out.highlights}`);
   for (const e of out.eventsPast ?? []) console.log(`  已發生｜${e.title}：${e.detail}`);
   for (const e of out.eventsUpcoming ?? []) console.log(`  即將　｜${e.date} ${e.title}：${e.detail}`);
