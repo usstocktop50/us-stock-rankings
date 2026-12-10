@@ -177,7 +177,7 @@
       "dollarVolume": 7410085857.136585,
       "marketCap": 2784923770710.3003,
       "sector": "RETAIL-CATALOG & MAIL-ORDER HOUSES",
-      "theme": "電商零售",
+      "theme": "電子商務",
       "isNew": false,
       "rankChange": -2,
       "streak": 190
@@ -372,7 +372,7 @@
       "dollarVolume": 2560697815.6715894,
       "marketCap": 113652855058.40001,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "資安",
+      "theme": "雲端軟體 SaaS",
       "isNew": false,
       "rankChange": 10,
       "streak": 2
@@ -463,7 +463,7 @@
       "dollarVolume": 2168989903.6955614,
       "marketCap": 322281412724.48,
       "sector": "HOSPITAL & MEDICAL SERVICE PLANS",
-      "theme": "醫療健保",
+      "theme": "醫療服務",
       "isNew": false,
       "rankChange": -1,
       "streak": 7
@@ -476,7 +476,7 @@
       "dollarVolume": 2159588834.0041766,
       "marketCap": 26104541484.559998,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "AI 基礎設施",
+      "theme": "雲端運算",
       "isNew": false,
       "rankChange": 5,
       "streak": 41
@@ -489,7 +489,7 @@
       "dollarVolume": 2125626241.8065329,
       "marketCap": 21970649959.68,
       "sector": "—",
-      "theme": "AI 基礎設施",
+      "theme": "雲端運算",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -502,7 +502,7 @@
       "dollarVolume": 2104309171.5030642,
       "marketCap": 131649746000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "數位廣告",
+      "theme": "軟體應用",
       "isNew": false,
       "rankChange": -22,
       "streak": 3
@@ -515,7 +515,7 @@
       "dollarVolume": 2099173645.2445016,
       "marketCap": 57236178423.51,
       "sector": "ELECTRICAL INDUSTRIAL APPARATUS",
-      "theme": "綠能與重電",
+      "theme": "新能源",
       "isNew": false,
       "rankChange": -12,
       "streak": 70
@@ -528,7 +528,7 @@
       "dollarVolume": 2049935012.1639302,
       "marketCap": 802260858915.06,
       "sector": "FIRE, MARINE & CASUALTY INSURANCE",
-      "theme": "金融保險",
+      "theme": "多元金融",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -541,7 +541,7 @@
       "dollarVolume": 2026800738.2150164,
       "marketCap": 111666502883.87999,
       "sector": "ELECTRONIC COMPUTERS",
-      "theme": "AI 伺服器",
+      "theme": "伺服器",
       "isNew": false,
       "rankChange": -8,
       "streak": 28
@@ -554,7 +554,7 @@
       "dollarVolume": 2021153102.7627578,
       "marketCap": 479133608606.25,
       "sector": "RETAIL-VARIETY STORES",
-      "theme": "零售量販",
+      "theme": "零售通路",
       "isNew": false,
       "rankChange": 5,
       "streak": 20
@@ -567,7 +567,7 @@
       "dollarVolume": 2011996195.7477212,
       "marketCap": 87641187315.18,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "半導體IP與軟體",
+      "theme": "IC設計",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -580,7 +580,7 @@
       "dollarVolume": 1968608971.2656803,
       "marketCap": 268026809089.94998,
       "sector": "COMPUTER & OFFICE EQUIPMENT",
-      "theme": "雲端軟體 SaaS",
+      "theme": "科技服務",
       "isNew": false,
       "rankChange": -20,
       "streak": 2
@@ -619,7 +619,7 @@
       "dollarVolume": 1869829669.4106293,
       "marketCap": 1001397450539.02,
       "sector": "RETAIL-VARIETY STORES",
-      "theme": "零售量販",
+      "theme": "零售通路",
       "isNew": false,
       "rankChange": -17,
       "streak": 4
@@ -652,26 +652,13 @@
     }
   ],
   "asOf": "2026-12-09T20:00:00.000Z",
-  "generatedAt": "2026-12-10T17:15:33.329Z",
+  "generatedAt": "2026-12-10T20:44:05.316Z",
   "source": "polygon",
   "aiSource": "gemini",
   "themeSummary": [
     {
-      "theme": "AI 晶片",
-      "reason": "受惠於全球AI算力需求持續強勁，相關晶片與高速傳輸大廠股價獲得資金青睞。",
-      "symbols": [
-        "MU",
-        "NVDA",
-        "AVGO",
-        "AMD",
-        "MRVL"
-      ],
-      "count": 5,
-      "avgChange": 4.824123897633466
-    },
-    {
       "theme": "記憶體",
-      "reason": "AI資料中心對高頻寬記憶體（HBM）與先進儲存晶片的需求激增，帶動相關概念股集體走強。",
+      "reason": "受惠於AI帶動的高頻寬記憶體與整體市場需求回溫，相關個股集體強勢走高。",
       "symbols": [
         "MU",
         "SNDK",
@@ -681,8 +668,29 @@
       "avgChange": 6.702054446676859
     },
     {
+      "theme": "AI 晶片",
+      "reason": "人工智慧運算需求持續強勁，推動晶片大廠股價獲得資金青睞。",
+      "symbols": [
+        "NVDA",
+        "AVGO",
+        "AMD",
+        "MRVL"
+      ],
+      "count": 4,
+      "avgChange": 3.251458337425579
+    },
+    {
+      "theme": "比特幣/加密",
+      "reason": "加密貨幣市場活躍帶動相關概念股表現突出。",
+      "symbols": [
+        "MSTR"
+      ],
+      "count": 1,
+      "avgChange": 8.850931677018616
+    },
+    {
       "theme": "半導體設備",
-      "reason": "晶圓廠擴產持續帶動前端製程設備需求，推升相關設備製造商股價表現。",
+      "reason": "全球晶圓廠擴產潮延續，設備供應商業績前景看好。",
       "symbols": [
         "LRCX",
         "AMAT"
@@ -691,8 +699,8 @@
       "avgChange": 2.24613387882766
     },
     {
-      "theme": "AI 基礎設施",
-      "reason": "算力租賃與雲端運算基礎設施需求爆發，相關新創與基建供應商受到市場高度關注。",
+      "theme": "雲端運算",
+      "reason": "企業數位轉型與算力租用需求擴大，帶動新興雲端運算與資料中心服務商受到關注。",
       "symbols": [
         "CRWV",
         "NBIS"
@@ -701,22 +709,13 @@
       "avgChange": 6.399709569653195
     },
     {
-      "theme": "比特幣/加密",
-      "reason": "加密貨幣市場回溫與相關概念股的資金效應，帶動持有大量比特幣的公司股價強勢反彈。",
+      "theme": "光通訊",
+      "reason": "AI資料中心內部傳輸頻寬需求大增，推動高速光通訊零組件廠股價上揚。",
       "symbols": [
-        "MSTR"
+        "LITE"
       ],
       "count": 1,
-      "avgChange": 8.850931677018616
-    },
-    {
-      "theme": "金融科技",
-      "reason": "線上交易活躍度上升與數位金融服務普及，帶動券商與金融科技平台交易量與股價表現。",
-      "symbols": [
-        "HOOD"
-      ],
-      "count": 1,
-      "avgChange": 7.1634476794465245
+      "avgChange": 4.558343203761526
     }
   ],
   "newEntrants": [
@@ -744,21 +743,21 @@
     {
       "symbol": "NBIS",
       "name": "Nebius Group N.V. Class A Ordinary Shares",
-      "theme": "AI 基礎設施",
+      "theme": "雲端運算",
       "changePercent": 8.186091749067923,
       "reason": ""
     },
     {
       "symbol": "BRK.B",
       "name": "BERKSHIRE HATHAWAY Class B",
-      "theme": "金融保險",
+      "theme": "多元金融",
       "changePercent": -1.0184110708904162,
       "reason": ""
     },
     {
       "symbol": "SNPS",
       "name": "Synopsys Inc",
-      "theme": "半導體IP與軟體",
+      "theme": "IC設計",
       "changePercent": 8.937376432195512,
       "reason": ""
     },
