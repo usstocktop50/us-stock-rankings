@@ -60,7 +60,7 @@
       "dollarVolume": 16589470645.792286,
       "marketCap": 1625918366209.36,
       "sector": "—",
-      "theme": "AI 軟體",
+      "theme": "人工智慧",
       "isNew": false,
       "rankChange": 4,
       "streak": 16
@@ -73,7 +73,7 @@
       "dollarVolume": 15178104085.882198,
       "marketCap": 1522095436733.78,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "AI 軟體",
+      "theme": "AI 雲端巨頭",
       "isNew": false,
       "rankChange": 4,
       "streak": 192
@@ -86,7 +86,7 @@
       "dollarVolume": 14039261377.499697,
       "marketCap": 194925959585.28,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "雲端軟體 SaaS",
+      "theme": "電商軟體 SaaS",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -112,7 +112,7 @@
       "dollarVolume": 12008583856.229177,
       "marketCap": 1582988800000.0002,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "AI 軟體",
+      "theme": "AI 雲端巨頭",
       "isNew": false,
       "rankChange": 2,
       "streak": 192
@@ -125,7 +125,7 @@
       "dollarVolume": 11865996249.145472,
       "marketCap": 3266857245370.3203,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "AI 軟體",
+      "theme": "AI 雲端巨頭",
       "isNew": false,
       "rankChange": -4,
       "streak": 192
@@ -164,7 +164,7 @@
       "dollarVolume": 9162490568.837597,
       "marketCap": 2729127977051.34,
       "sector": "RETAIL-CATALOG & MAIL-ORDER HOUSES",
-      "theme": "電子商務",
+      "theme": "電商零售",
       "isNew": false,
       "rankChange": -1,
       "streak": 192
@@ -190,7 +190,7 @@
       "dollarVolume": 7824395659.419625,
       "marketCap": 1477319200000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "AI 軟體",
+      "theme": "AI 雲端巨頭",
       "isNew": false,
       "rankChange": 0,
       "streak": 192
@@ -242,7 +242,7 @@
       "dollarVolume": 4412422018.084589,
       "marketCap": 1716566968810.0002,
       "sector": "—",
-      "theme": "半導體代工",
+      "theme": "晶圓代工",
       "isNew": false,
       "rankChange": -5,
       "streak": 192
@@ -281,7 +281,7 @@
       "dollarVolume": 3949266767.16319,
       "marketCap": 94675271578.79999,
       "sector": "PETROLEUM REFINING",
-      "theme": "傳統能源",
+      "theme": "石油煉製",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -346,7 +346,7 @@
       "dollarVolume": 3160360435.099643,
       "marketCap": 463553057474.72,
       "sector": "COMPUTER COMMUNICATIONS EQUIPMENT",
-      "theme": "網通設備",
+      "theme": "網路設備",
       "isNew": false,
       "rankChange": -7,
       "streak": 7
@@ -359,7 +359,7 @@
       "dollarVolume": 3120759198.5804424,
       "marketCap": 63517352976,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "車用半導體",
+      "theme": "車用與工業半導體",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -411,7 +411,7 @@
       "dollarVolume": 2865945399.1252766,
       "marketCap": 622244591607.76,
       "sector": "PETROLEUM REFINING",
-      "theme": "傳統能源",
+      "theme": "石油煉製",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -463,7 +463,7 @@
       "dollarVolume": 2703541234.3481455,
       "marketCap": 88516827919.5,
       "sector": "WATER TRANSPORTATION",
-      "theme": "休閒旅遊",
+      "theme": "郵輪旅遊",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -489,7 +489,7 @@
       "dollarVolume": 2646986463.1779904,
       "marketCap": 787141872667.68,
       "sector": "FIRE, MARINE & CASUALTY INSURANCE",
-      "theme": "多元金融",
+      "theme": "金融控股",
       "isNew": false,
       "rankChange": -10,
       "streak": 3
@@ -502,7 +502,7 @@
       "dollarVolume": 2597062780.9086165,
       "marketCap": 464789511579.12006,
       "sector": "RETAIL-VARIETY STORES",
-      "theme": "零售",
+      "theme": "零售賣場",
       "isNew": false,
       "rankChange": -14,
       "streak": 22
@@ -515,7 +515,7 @@
       "dollarVolume": 2566815946.284418,
       "marketCap": 43925263091.8,
       "sector": "REFUSE SYSTEMS",
-      "theme": "環保服務",
+      "theme": "環保廢棄物處理",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -554,7 +554,7 @@
       "dollarVolume": 2433958810.2318993,
       "marketCap": 260191757616.5,
       "sector": "COMPUTER & OFFICE EQUIPMENT",
-      "theme": "傳統科技",
+      "theme": "科技硬體",
       "isNew": false,
       "rankChange": -9,
       "streak": 4
@@ -580,7 +580,7 @@
       "dollarVolume": 2423601672.8398194,
       "marketCap": 985133270744.97,
       "sector": "RETAIL-VARIETY STORES",
-      "theme": "零售",
+      "theme": "零售賣場",
       "isNew": false,
       "rankChange": -10,
       "streak": 6
@@ -593,7 +593,7 @@
       "dollarVolume": 2415061917.444094,
       "marketCap": 92220907824.04,
       "sector": "PETROLEUM REFINING",
-      "theme": "傳統能源",
+      "theme": "石油煉製",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -619,7 +619,7 @@
       "dollarVolume": 2388124864.0741086,
       "marketCap": 51362327750.36,
       "sector": "AIRCRAFT ENGINES & ENGINE PARTS",
-      "theme": "航太工業",
+      "theme": "航太國防",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -652,44 +652,26 @@
     }
   ],
   "asOf": "2026-12-11T20:00:00.000Z",
-  "generatedAt": "2026-12-12T17:15:16.933Z",
+  "generatedAt": "2026-12-12T20:32:50.578Z",
   "source": "polygon",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "AI 晶片",
-      "reason": "受惠於全球人工智慧基礎設施建設與高效運算需求持續強勁，相關半導體供應鏈股價表現活躍。",
+      "reason": "受惠於全球人工智慧基礎設施持續擴張與高效能運算需求強勁，相關半導體晶片大廠股價表現亮眼。",
       "symbols": [
         "AVGO",
+        "MU",
         "NVDA",
         "AMD",
         "MRVL"
       ],
-      "count": 4,
-      "avgChange": 3.9932092642108143
-    },
-    {
-      "theme": "記憶體",
-      "reason": "AI 伺服器帶動高頻寬記憶體與傳統記憶體需求回升，市況改善吸引資金進駐。",
-      "symbols": [
-        "MU",
-        "SNDK"
-      ],
-      "count": 2,
-      "avgChange": 3.4031667221595967
-    },
-    {
-      "theme": "雲端軟體 SaaS",
-      "reason": "電商與企業數位轉型需求推動下，指標性軟體與電商平台繳出亮眼漲幅。",
-      "symbols": [
-        "SHOP"
-      ],
-      "count": 1,
-      "avgChange": 10.314637482900146
+      "count": 5,
+      "avgChange": 4.518376532633288
     },
     {
       "theme": "光通訊",
-      "reason": "資料中心內部高速傳輸與光收發模組升級需求強勁，帶動相關網通設備供應鏈走揚。",
+      "reason": "隨著資料中心升級至高速傳輸網路，光通訊設備需求暴增，吸引資金積極卡位。",
       "symbols": [
         "CIEN",
         "LITE"
@@ -698,44 +680,61 @@
       "avgChange": 4.027684050136145
     },
     {
-      "theme": "AI 軟體",
-      "reason": "大型語言模型與企業端 AI 應用落地加速，科技巨頭與新創軟體公司持續受到市場青睞。",
+      "theme": "電商軟體 SaaS",
+      "reason": "企業端數位轉型與零售數位化需求帶動相關軟體服務平台強勢走高。",
       "symbols": [
-        "ANT",
+        "SHOP"
+      ],
+      "count": 1,
+      "avgChange": 10.314637482900146
+    },
+    {
+      "theme": "AI 雲端巨頭",
+      "reason": "大型科技公司在雲端運算與生成式 AI 領域的資本支出維持高檔，推升市場投資信心。",
+      "symbols": [
         "META"
       ],
-      "count": 2,
-      "avgChange": 5.266839725569088
+      "count": 1,
+      "avgChange": 5.85209597437398
     },
     {
       "theme": "串流媒體",
-      "reason": "訂戶成長動能回溫與廣告變現模式成效顯現，吸引資金買盤湧入娛樂串流龍頭。",
+      "reason": "訂戶成長動能與內容獲利能力超越市場預期，帶動娛樂串流龍頭股價走揚。",
       "symbols": [
         "NFLX"
       ],
       "count": 1,
       "avgChange": 3.1671945324220676
+    },
+    {
+      "theme": "晶圓代工",
+      "reason": "先進製程產能利用率滿載，代工龍頭維持強大定價能力與技術優勢。",
+      "symbols": [
+        "TSM"
+      ],
+      "count": 1,
+      "avgChange": 2.069327083204847
     }
   ],
   "newEntrants": [
     {
       "symbol": "SHOP",
       "name": "Shopify Inc. Class A subordinate voting shares",
-      "theme": "雲端軟體 SaaS",
+      "theme": "電商軟體 SaaS",
       "changePercent": 10.314637482900146,
       "reason": ""
     },
     {
       "symbol": "MPC",
       "name": "MARATHON PETROLEUM CORPORATION",
-      "theme": "傳統能源",
+      "theme": "石油煉製",
       "changePercent": -2.936660804511079,
       "reason": ""
     },
     {
       "symbol": "NXPI",
       "name": "NXP Semiconductors N.V.",
-      "theme": "車用半導體",
+      "theme": "車用與工業半導體",
       "changePercent": 0.29451564116851436,
       "reason": ""
     },
@@ -756,7 +755,7 @@
     {
       "symbol": "XOM",
       "name": "ExxonMobil Holdings Corporation",
-      "theme": "傳統能源",
+      "theme": "石油煉製",
       "changePercent": -5.260542823427116,
       "reason": ""
     },
@@ -770,14 +769,14 @@
     {
       "symbol": "RCL",
       "name": "Royal Caribbean Group",
-      "theme": "休閒旅遊",
+      "theme": "郵輪旅遊",
       "changePercent": 1.3691916562011732,
       "reason": ""
     },
     {
       "symbol": "WCN",
       "name": "Waste Connections, Inc.",
-      "theme": "環保服務",
+      "theme": "環保廢棄物處理",
       "changePercent": -0.6101005536097687,
       "reason": ""
     },
@@ -791,14 +790,14 @@
     {
       "symbol": "PSX",
       "name": "PHILLIPS 66",
-      "theme": "傳統能源",
+      "theme": "石油煉製",
       "changePercent": -3.9060277201967293,
       "reason": ""
     },
     {
       "symbol": "HONA",
       "name": "Honeywell Aerospace Inc. Common Stock",
-      "theme": "航太工業",
+      "theme": "航太國防",
       "changePercent": -0.983987287617659,
       "reason": ""
     },
