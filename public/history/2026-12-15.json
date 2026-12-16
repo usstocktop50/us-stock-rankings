@@ -34,7 +34,7 @@
       "dollarVolume": 22370532609.627285,
       "marketCap": 1727237514646.28,
       "sector": "—",
-      "theme": "人工智慧",
+      "theme": "人工智慧服務",
       "isNew": false,
       "rankChange": 0,
       "streak": 18
@@ -86,7 +86,7 @@
       "dollarVolume": 11610868246.827627,
       "marketCap": 1670531771256.75,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "AI 晶片",
+      "theme": "網通與AI晶片",
       "isNew": false,
       "rankChange": 0,
       "streak": 194
@@ -164,7 +164,7 @@
       "dollarVolume": 7951164249.842743,
       "marketCap": 1456502765223.24,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "人工智慧",
+      "theme": "人工智慧與社群",
       "isNew": false,
       "rankChange": -4,
       "streak": 194
@@ -177,7 +177,7 @@
       "dollarVolume": 7928069190.559034,
       "marketCap": 1546012160000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "人工智慧",
+      "theme": "人工智慧與搜尋",
       "isNew": false,
       "rankChange": -1,
       "streak": 194
@@ -190,7 +190,7 @@
       "dollarVolume": 5243822855.625117,
       "marketCap": 1444514680000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "人工智慧",
+      "theme": "人工智慧與搜尋",
       "isNew": false,
       "rankChange": 0,
       "streak": 194
@@ -203,7 +203,7 @@
       "dollarVolume": 4758581276.521105,
       "marketCap": 272765800000,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "半導體代工",
+      "theme": "AI 晶片",
       "isNew": false,
       "rankChange": 0,
       "streak": 194
@@ -229,7 +229,7 @@
       "dollarVolume": 4123223948.034414,
       "marketCap": 111682785545.66,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "資安",
+      "theme": "雲端軟體 SaaS",
       "isNew": false,
       "rankChange": 17,
       "streak": 6
@@ -255,7 +255,7 @@
       "dollarVolume": 3674284544.0891595,
       "marketCap": 1646238394930.0002,
       "sector": "—",
-      "theme": "AI 晶片",
+      "theme": "晶圓代工",
       "isNew": false,
       "rankChange": 1,
       "streak": 194
@@ -268,7 +268,7 @@
       "dollarVolume": 3597656196.1187234,
       "marketCap": 778059250474.5,
       "sector": "FIRE, MARINE & CASUALTY INSURANCE",
-      "theme": "金融保險",
+      "theme": "保險與多元投資",
       "isNew": false,
       "rankChange": 18,
       "streak": 5
@@ -281,7 +281,7 @@
       "dollarVolume": 3589148990.052833,
       "marketCap": 466943562912.95996,
       "sector": "COMPUTER COMMUNICATIONS EQUIPMENT",
-      "theme": "網路設備",
+      "theme": "網通設備",
       "isNew": false,
       "rankChange": -3,
       "streak": 9
@@ -307,7 +307,7 @@
       "dollarVolume": 2991774393.7486258,
       "marketCap": 130798404000,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "AI 晶片",
+      "theme": "網通與AI晶片",
       "isNew": false,
       "rankChange": -2,
       "streak": 184
@@ -437,7 +437,7 @@
       "dollarVolume": 2347293599.762384,
       "marketCap": 598136386963.72,
       "sector": "PETROLEUM REFINING",
-      "theme": "石油煉製",
+      "theme": "能源",
       "isNew": false,
       "rankChange": 16,
       "streak": 3
@@ -463,7 +463,7 @@
       "dollarVolume": 2291915040.5511913,
       "marketCap": 409434944028.84,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "AI 軟體",
+      "theme": "雲端軟體 SaaS",
       "isNew": false,
       "rankChange": -13,
       "streak": 194
@@ -476,7 +476,7 @@
       "dollarVolume": 2255272797.596072,
       "marketCap": 130306135320,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "廣告科技",
+      "theme": "雲端軟體 SaaS",
       "isNew": false,
       "rankChange": -4,
       "streak": 2
@@ -489,7 +489,7 @@
       "dollarVolume": 2221468526.044081,
       "marketCap": 23223304857.760002,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "AI 雲端算力",
+      "theme": "雲端軟體 SaaS",
       "isNew": false,
       "rankChange": 3,
       "streak": 2
@@ -619,7 +619,7 @@
       "dollarVolume": 1826478452.2085614,
       "marketCap": 94093719980.40001,
       "sector": "ELECTRONIC COMPUTERS",
-      "theme": "AI 伺服器",
+      "theme": "伺服器",
       "isNew": false,
       "rankChange": -14,
       "streak": 32
@@ -632,7 +632,7 @@
       "dollarVolume": 1816844616.6686392,
       "marketCap": 376221019134.12,
       "sector": "PETROLEUM REFINING",
-      "theme": "石油煉製",
+      "theme": "能源",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -652,55 +652,47 @@
     }
   ],
   "asOf": "2026-12-15T20:00:00.000Z",
-  "generatedAt": "2026-12-16T12:14:27.743Z",
+  "generatedAt": "2026-12-16T13:52:06.881Z",
   "source": "polygon",
   "aiSource": "gemini",
   "themeSummary": [
     {
-      "theme": "資安",
-      "reason": "企業與政府對於雲端與網路安全防護的需求持續強勁，推動資安概念股強勢上漲。",
+      "theme": "雲端軟體 SaaS",
+      "reason": "企業對數位轉型與雲端基礎設施的需求強勁，加上亮眼的財報表現帶動族群走高。",
       "symbols": [
+        "ORCL",
         "NET",
+        "SHOP",
+        "PLTR",
+        "APP",
+        "CRWV"
+      ],
+      "count": 6,
+      "avgChange": 4.72215452714457
+    },
+    {
+      "theme": "資安",
+      "reason": "全球網路攻擊事件頻傳，企業持續增加資安預算以防範資安威脅。",
+      "symbols": [
         "PANW",
         "CRWD"
       ],
-      "count": 3,
-      "avgChange": 4.807446501158057
-    },
-    {
-      "theme": "雲端軟體 SaaS",
-      "reason": "受惠於企業數位轉型與企業級軟體訂閱營收成長優於預期，帶動軟體類股表現活躍。",
-      "symbols": [
-        "ORCL",
-        "SHOP"
-      ],
       "count": 2,
-      "avgChange": 6.2351011957084435
+      "avgChange": 2.075392644463541
     },
     {
-      "theme": "AI 晶片",
-      "reason": "全球人工智慧基礎設施建設持續擴大，AI晶片與高速運算需求推升相關供應鏈走勢。",
+      "theme": "網通與AI晶片",
+      "reason": "AI資料中心建置帶動高速傳輸與客製化晶片需求，吸引資金青睞。",
       "symbols": [
-        "MU",
         "AVGO",
-        "AMD",
         "MRVL"
       ],
-      "count": 4,
-      "avgChange": 0.9792238592244031
-    },
-    {
-      "theme": "AI 雲端算力",
-      "reason": "生成式AI模型訓練對算力需求暴增，專注於AI雲端基礎設施的供應商受到資金青睞。",
-      "symbols": [
-        "CRWV"
-      ],
-      "count": 1,
-      "avgChange": 4.273072060682693
+      "count": 2,
+      "avgChange": 0.8221245161932123
     },
     {
       "theme": "太空",
-      "reason": "商業太空探索與衛星通訊市場逐漸成熟，吸引資本市場長期佈局。",
+      "reason": "商業太空探索與衛星通訊市場持續擴張，相關概念股備受市場關注。",
       "symbols": [
         "SPCX"
       ],
@@ -709,12 +701,21 @@
     },
     {
       "theme": "電動車",
-      "reason": "電動車市場龍頭交車數據與自動駕駛技術推進，帶動整體族群情緒回溫。",
+      "reason": "市場期待自動駕駛技術進展與全球滲透率提升，帶動股價表現。",
       "symbols": [
         "TSLA"
       ],
       "count": 1,
       "avgChange": 0.9956698016934699
+    },
+    {
+      "theme": "記憶體",
+      "reason": "受惠於AI伺服器對高頻寬與大容量儲存的強勁需求，部分記憶體個股逆勢上揚。",
+      "symbols": [
+        "MU"
+      ],
+      "count": 1,
+      "avgChange": 0.4880686811329702
     }
   ],
   "newEntrants": [
@@ -770,7 +771,7 @@
     {
       "symbol": "CVX",
       "name": "Chevron Corporation",
-      "theme": "石油煉製",
+      "theme": "能源",
       "changePercent": -2.773262901259655,
       "reason": ""
     }
