@@ -112,7 +112,7 @@
       "dollarVolume": 12353825903.488916,
       "marketCap": 2706420386608.7397,
       "sector": "RETAIL-CATALOG & MAIL-ORDER HOUSES",
-      "theme": "電商與雲端",
+      "theme": "電子商務",
       "isNew": false,
       "rankChange": 2,
       "streak": 195
@@ -151,7 +151,7 @@
       "dollarVolume": 9087672052.454317,
       "marketCap": 1566208000000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "AI 應用軟體",
+      "theme": "雲端軟體 SaaS",
       "isNew": false,
       "rankChange": 2,
       "streak": 195
@@ -203,7 +203,7 @@
       "dollarVolume": 5362345127.954511,
       "marketCap": 1461474840000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "AI 應用軟體",
+      "theme": "雲端軟體 SaaS",
       "isNew": false,
       "rankChange": -1,
       "streak": 195
@@ -268,7 +268,7 @@
       "dollarVolume": 3532710870.5065694,
       "marketCap": 473685149307.60004,
       "sector": "COMPUTER COMMUNICATIONS EQUIPMENT",
-      "theme": "網通設備",
+      "theme": "網路設備",
       "isNew": false,
       "rankChange": 1,
       "streak": 10
@@ -294,7 +294,7 @@
       "dollarVolume": 3205252416.871983,
       "marketCap": 775464532723.09,
       "sector": "NATIONAL COMMERCIAL BANKS",
-      "theme": "金融服務",
+      "theme": "金融",
       "isNew": false,
       "rankChange": -6,
       "streak": 9
@@ -320,7 +320,7 @@
       "dollarVolume": 3163200841.413701,
       "marketCap": 722485298156.4,
       "sector": "SERVICES-BUSINESS SERVICES, NEC",
-      "theme": "金融服務",
+      "theme": "金融支付",
       "isNew": false,
       "rankChange": -6,
       "streak": 49
@@ -333,7 +333,7 @@
       "dollarVolume": 3143019475.487119,
       "marketCap": 26557009143.839996,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "AI 雲端算力",
+      "theme": "AI 雲端服務",
       "isNew": false,
       "rankChange": 12,
       "streak": 3
@@ -346,7 +346,7 @@
       "dollarVolume": 3105313195.824405,
       "marketCap": 244737023818.80002,
       "sector": "SERVICES-VIDEO TAPE RENTAL",
-      "theme": "串流影音",
+      "theme": "串流媒體",
       "isNew": false,
       "rankChange": 5,
       "streak": 5
@@ -359,7 +359,7 @@
       "dollarVolume": 3041159757.449608,
       "marketCap": 783562168402.98,
       "sector": "FIRE, MARINE & CASUALTY INSURANCE",
-      "theme": "金融服務",
+      "theme": "金融",
       "isNew": false,
       "rankChange": -7,
       "streak": 6
@@ -372,7 +372,7 @@
       "dollarVolume": 2995397144.786016,
       "marketCap": 599237777023.6,
       "sector": "PETROLEUM REFINING",
-      "theme": "能源石油",
+      "theme": "能源",
       "isNew": false,
       "rankChange": 5,
       "streak": 4
@@ -411,7 +411,7 @@
       "dollarVolume": 2855061529.2281456,
       "marketCap": 215621665288.31998,
       "sector": "SERVICES-MISCELLANEOUS AMUSEMENT & RECREATION",
-      "theme": "串流影音",
+      "theme": "串流媒體",
       "isNew": false,
       "rankChange": 13,
       "streak": 2
@@ -463,7 +463,7 @@
       "dollarVolume": 2716496147.7225723,
       "marketCap": 308991359288.68,
       "sector": "NATIONAL COMMERCIAL BANKS",
-      "theme": "金融服務",
+      "theme": "金融",
       "isNew": false,
       "rankChange": -10,
       "streak": 7
@@ -554,7 +554,7 @@
       "dollarVolume": 2472918381.0058246,
       "marketCap": 400466571447.54,
       "sector": "SOAP, DETERGENTS, CLEANG PREPARATIONS, PERFUMES, COSMETICS",
-      "theme": "消費品",
+      "theme": "消費必需品",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -645,31 +645,20 @@
       "dollarVolume": 2352516273.7021413,
       "marketCap": 555663244527.76,
       "sector": "SERVICES-BUSINESS SERVICES, NEC",
-      "theme": "金融服務",
+      "theme": "金融支付",
       "isNew": false,
       "rankChange": -6,
       "streak": 2
     }
   ],
   "asOf": "2026-12-16T20:00:00.000Z",
-  "generatedAt": "2026-12-17T08:50:07.937Z",
+  "generatedAt": "2026-12-17T11:37:31.163Z",
   "source": "polygon",
   "aiSource": "gemini",
   "themeSummary": [
     {
-      "theme": "記憶體",
-      "reason": "受惠於AI伺服器對於高速記憶體與儲存設備的強勁需求，記憶體族群整體強勢飆漲。",
-      "symbols": [
-        "MU",
-        "SNDK",
-        "WDC"
-      ],
-      "count": 3,
-      "avgChange": 10.26748918497722
-    },
-    {
       "theme": "AI 晶片",
-      "reason": "人工智慧運算需求持續擴大，帶動高階晶片與半導體供應鏈股價表現亮眼。",
+      "reason": "受惠於全球 AI 基礎設施持續擴張與高效運算需求強勁，相關晶片與半導體供應鏈集體強彈。",
       "symbols": [
         "NVDA",
         "AVGO",
@@ -681,19 +670,41 @@
       "avgChange": 5.401446086494753
     },
     {
-      "theme": "半導體設備",
-      "reason": "全球晶圓廠擴產潮推升對先進製程設備與晶圓代工服務的龐大需求。",
+      "theme": "記憶體",
+      "reason": "AI 伺服器帶動高頻寬記憶體（HBM）與傳統資料中心儲存需求大增，價格與出貨展望樂觀。",
       "symbols": [
-        "TSM",
+        "MU",
+        "SNDK",
+        "WDC"
+      ],
+      "count": 3,
+      "avgChange": 10.26748918497722
+    },
+    {
+      "theme": "半導體設備",
+      "reason": "先進製程晶片需求暢旺，帶動上游設備廠資本支出預期與營運表現轉佳。",
+      "symbols": [
         "LRCX",
         "AMAT"
       ],
-      "count": 3,
-      "avgChange": 6.0230494280452005
+      "count": 2,
+      "avgChange": 6.515749908426776
+    },
+    {
+      "theme": "AI 應用軟體",
+      "reason": "企業端 AI 解決方案與商業化落地進展順利，吸引資金持續湧入軟體與大數據平台標的。",
+      "symbols": [
+        "ANT",
+        "META",
+        "PLTR",
+        "APP"
+      ],
+      "count": 4,
+      "avgChange": 2.7972867828372214
     },
     {
       "theme": "電力基礎建設",
-      "reason": "資料中心與AI運算帶來龐大耗電需求，激化市場對電力與電網基礎建設的關注。",
+      "reason": "AI 資料中心帶來龐大的電力消耗缺口，綠能與電力設備轉型題材持續受到資金青睞。",
       "symbols": [
         "GEV"
       ],
@@ -701,27 +712,13 @@
       "avgChange": 8.625523960575519
     },
     {
-      "theme": "AI 雲端算力",
-      "reason": "專注於AI基礎設施與GPU雲端租用服務的企業受到資金高度追捧。",
+      "theme": "AI 雲端服務",
+      "reason": "專為 AI 運算打造的新世代雲端基礎設施需求爆發，帶動相關新創與服務商高速成長。",
       "symbols": [
         "CRWV"
       ],
       "count": 1,
       "avgChange": 14.35499515033946
-    },
-    {
-      "theme": "AI 應用軟體",
-      "reason": "大型語言模型與企業端AI解決方案持續滲透，帶動相關應用軟體商機與股價走揚。",
-      "symbols": [
-        "ANT",
-        "GOOGL",
-        "META",
-        "GOOG",
-        "PLTR",
-        "APP"
-      ],
-      "count": 6,
-      "avgChange": 2.278262213166665
     }
   ],
   "newEntrants": [
@@ -756,7 +753,7 @@
     {
       "symbol": "PG",
       "name": "Procter & Gamble Company",
-      "theme": "消費品",
+      "theme": "消費必需品",
       "changePercent": 0.5470204841713208,
       "reason": ""
     },
