@@ -34,7 +34,7 @@
       "dollarVolume": 18810756539.913723,
       "marketCap": 1756376794803.6,
       "sector": "—",
-      "theme": "AI 應用",
+      "theme": "AI 應用軟體",
       "isNew": false,
       "rankChange": 0,
       "streak": 19
@@ -112,7 +112,7 @@
       "dollarVolume": 12353825903.488916,
       "marketCap": 2706420386608.7397,
       "sector": "RETAIL-CATALOG & MAIL-ORDER HOUSES",
-      "theme": "電子商務",
+      "theme": "電商與雲端",
       "isNew": false,
       "rankChange": 2,
       "streak": 195
@@ -151,7 +151,7 @@
       "dollarVolume": 9087672052.454317,
       "marketCap": 1566208000000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "AI 應用",
+      "theme": "AI 應用軟體",
       "isNew": false,
       "rankChange": 2,
       "streak": 195
@@ -164,7 +164,7 @@
       "dollarVolume": 8939694216.946058,
       "marketCap": 1501212962312.97,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "AI 應用",
+      "theme": "AI 應用軟體",
       "isNew": false,
       "rankChange": 0,
       "streak": 195
@@ -203,7 +203,7 @@
       "dollarVolume": 5362345127.954511,
       "marketCap": 1461474840000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "AI 應用",
+      "theme": "AI 應用軟體",
       "isNew": false,
       "rankChange": -1,
       "streak": 195
@@ -307,7 +307,7 @@
       "dollarVolume": 3204699221.0001616,
       "marketCap": 420938510673.84,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "AI 應用",
+      "theme": "AI 應用軟體",
       "isNew": false,
       "rankChange": 12,
       "streak": 195
@@ -333,7 +333,7 @@
       "dollarVolume": 3143019475.487119,
       "marketCap": 26557009143.839996,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "雲端基礎設施",
+      "theme": "AI 雲端算力",
       "isNew": false,
       "rankChange": 12,
       "streak": 3
@@ -359,7 +359,7 @@
       "dollarVolume": 3041159757.449608,
       "marketCap": 783562168402.98,
       "sector": "FIRE, MARINE & CASUALTY INSURANCE",
-      "theme": "多元金融",
+      "theme": "金融服務",
       "isNew": false,
       "rankChange": -7,
       "streak": 6
@@ -372,7 +372,7 @@
       "dollarVolume": 2995397144.786016,
       "marketCap": 599237777023.6,
       "sector": "PETROLEUM REFINING",
-      "theme": "傳統能源",
+      "theme": "能源石油",
       "isNew": false,
       "rankChange": 5,
       "streak": 4
@@ -398,7 +398,7 @@
       "dollarVolume": 2964649351.3337064,
       "marketCap": 135026848180,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "AI 應用",
+      "theme": "AI 應用軟體",
       "isNew": false,
       "rankChange": 6,
       "streak": 3
@@ -411,7 +411,7 @@
       "dollarVolume": 2855061529.2281456,
       "marketCap": 215621665288.31998,
       "sector": "SERVICES-MISCELLANEOUS AMUSEMENT & RECREATION",
-      "theme": "影音娛樂",
+      "theme": "串流影音",
       "isNew": false,
       "rankChange": 13,
       "streak": 2
@@ -437,7 +437,7 @@
       "dollarVolume": 2735515032.4473577,
       "marketCap": 147720869612.6,
       "sector": "SERVICES-BUSINESS SERVICES, NEC",
-      "theme": "IT 諮詢",
+      "theme": "IT 諮詢服務",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -515,7 +515,7 @@
       "dollarVolume": 2480602905.466281,
       "marketCap": 330879285104.2,
       "sector": "ELECTRONIC & OTHER ELECTRICAL EQUIPMENT (NO COMPUTER EQUIP)",
-      "theme": "工業製造",
+      "theme": "航太工業",
       "isNew": false,
       "rankChange": 6,
       "streak": 2
@@ -554,7 +554,7 @@
       "dollarVolume": 2472918381.0058246,
       "marketCap": 400466571447.54,
       "sector": "SOAP, DETERGENTS, CLEANG PREPARATIONS, PERFUMES, COSMETICS",
-      "theme": "消費性防禦",
+      "theme": "消費品",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -567,7 +567,7 @@
       "dollarVolume": 2460551101.244664,
       "marketCap": 253074997954.84998,
       "sector": "COMPUTER & OFFICE EQUIPMENT",
-      "theme": "雲端軟體 SaaS",
+      "theme": "IT 諮詢服務",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -652,13 +652,13 @@
     }
   ],
   "asOf": "2026-12-16T20:00:00.000Z",
-  "generatedAt": "2026-12-17T06:48:41.292Z",
+  "generatedAt": "2026-12-17T08:50:07.937Z",
   "source": "polygon",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "記憶體",
-      "reason": "受惠於 AI 伺服器帶動高頻寬記憶體與儲存需求強勁，相關個股迎來顯著的資金買盤推升。",
+      "reason": "受惠於AI伺服器對於高速記憶體與儲存設備的強勁需求，記憶體族群整體強勢飆漲。",
       "symbols": [
         "MU",
         "SNDK",
@@ -669,7 +669,7 @@
     },
     {
       "theme": "AI 晶片",
-      "reason": "人工智慧算力需求持續爆發，晶片龍頭與相關供應鏈受到市場高度青睞，股價表現強勢。",
+      "reason": "人工智慧運算需求持續擴大，帶動高階晶片與半導體供應鏈股價表現亮眼。",
       "symbols": [
         "NVDA",
         "AVGO",
@@ -682,17 +682,36 @@
     },
     {
       "theme": "半導體設備",
-      "reason": "全球晶圓廠擴產潮持續，推升上游設備與先進製程相關供應商的營運成長預期。",
+      "reason": "全球晶圓廠擴產潮推升對先進製程設備與晶圓代工服務的龐大需求。",
       "symbols": [
+        "TSM",
         "LRCX",
         "AMAT"
       ],
-      "count": 2,
-      "avgChange": 6.515749908426776
+      "count": 3,
+      "avgChange": 6.0230494280452005
     },
     {
-      "theme": "AI 應用",
-      "reason": "大型科技巨頭持續深化生成式 AI 應用落地，商業化變現進展受到買盤肯定。",
+      "theme": "電力基礎建設",
+      "reason": "資料中心與AI運算帶來龐大耗電需求，激化市場對電力與電網基礎建設的關注。",
+      "symbols": [
+        "GEV"
+      ],
+      "count": 1,
+      "avgChange": 8.625523960575519
+    },
+    {
+      "theme": "AI 雲端算力",
+      "reason": "專注於AI基礎設施與GPU雲端租用服務的企業受到資金高度追捧。",
+      "symbols": [
+        "CRWV"
+      ],
+      "count": 1,
+      "avgChange": 14.35499515033946
+    },
+    {
+      "theme": "AI 應用軟體",
+      "reason": "大型語言模型與企業端AI解決方案持續滲透，帶動相關應用軟體商機與股價走揚。",
       "symbols": [
         "ANT",
         "GOOGL",
@@ -703,31 +722,13 @@
       ],
       "count": 6,
       "avgChange": 2.278262213166665
-    },
-    {
-      "theme": "電力基礎建設",
-      "reason": "資料中心對電力的龐大需求帶動能源轉型與電力設備股持續獲得資金追捧。",
-      "symbols": [
-        "GEV"
-      ],
-      "count": 1,
-      "avgChange": 8.625523960575519
-    },
-    {
-      "theme": "雲端基礎設施",
-      "reason": "專注於 AI 雲端算力租賃與基礎設施建置的業者展現高成長潛力，吸引大量資金湧入。",
-      "symbols": [
-        "CRWV"
-      ],
-      "count": 1,
-      "avgChange": 14.35499515033946
     }
   ],
   "newEntrants": [
     {
       "symbol": "ACN",
       "name": "Accenture PLC",
-      "theme": "IT 諮詢",
+      "theme": "IT 諮詢服務",
       "changePercent": -3.0204583369918323,
       "reason": ""
     },
@@ -755,14 +756,14 @@
     {
       "symbol": "PG",
       "name": "Procter & Gamble Company",
-      "theme": "消費性防禦",
+      "theme": "消費品",
       "changePercent": 0.5470204841713208,
       "reason": ""
     },
     {
       "symbol": "IBM",
       "name": "International Business Machines Corporation",
-      "theme": "雲端軟體 SaaS",
+      "theme": "IT 諮詢服務",
       "changePercent": 0.8018370727300088,
       "reason": ""
     },
