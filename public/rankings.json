@@ -47,7 +47,7 @@
       "dollarVolume": 18379470734.41208,
       "marketCap": 1837913312675,
       "sector": "—",
-      "theme": "AI 晶片",
+      "theme": "人工智慧",
       "isNew": false,
       "rankChange": -1,
       "streak": 20
@@ -112,7 +112,7 @@
       "dollarVolume": 12323910671.99256,
       "marketCap": 2805252470725.58,
       "sector": "RETAIL-CATALOG & MAIL-ORDER HOUSES",
-      "theme": "電商零售",
+      "theme": "電子商務",
       "isNew": false,
       "rankChange": 0,
       "streak": 196
@@ -151,7 +151,7 @@
       "dollarVolume": 10139414680.103695,
       "marketCap": 1648168960000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "雲端軟體 SaaS",
+      "theme": "人工智慧",
       "isNew": false,
       "rankChange": 0,
       "streak": 196
@@ -190,7 +190,7 @@
       "dollarVolume": 7828410305.178972,
       "marketCap": 1535842910000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "雲端軟體 SaaS",
+      "theme": "人工智慧",
       "isNew": false,
       "rankChange": 1,
       "streak": 196
@@ -242,7 +242,7 @@
       "dollarVolume": 5635405768.848272,
       "marketCap": 493673361600.48,
       "sector": "COMPUTER COMMUNICATIONS EQUIPMENT",
-      "theme": "網通設備",
+      "theme": "網路設備",
       "isNew": false,
       "rankChange": 2,
       "streak": 11
@@ -385,7 +385,7 @@
       "dollarVolume": 2814752546.083453,
       "marketCap": 22460057105.920002,
       "sector": "—",
-      "theme": "AI 晶片",
+      "theme": "人工智慧",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -463,7 +463,7 @@
       "dollarVolume": 2696609807.210754,
       "marketCap": 953001598468.92,
       "sector": "RETAIL-VARIETY STORES",
-      "theme": "電商零售",
+      "theme": "零售百貨",
       "isNew": false,
       "rankChange": 1,
       "streak": 10
@@ -515,7 +515,7 @@
       "dollarVolume": 2549655856.619699,
       "marketCap": 730555832802.6,
       "sector": "SERVICES-BUSINESS SERVICES, NEC",
-      "theme": "金融支付",
+      "theme": "金融服務",
       "isNew": false,
       "rankChange": -15,
       "streak": 50
@@ -567,7 +567,7 @@
       "dollarVolume": 2338070099.5122285,
       "marketCap": 265797509518.08,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "AI 晶片",
+      "theme": "類比晶片",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -593,7 +593,7 @@
       "dollarVolume": 2287268448.266062,
       "marketCap": 110325911834.87999,
       "sector": "ELECTRONIC COMPUTERS",
-      "theme": "AI 伺服器",
+      "theme": "伺服器",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -606,7 +606,7 @@
       "dollarVolume": 2271957677.7792845,
       "marketCap": 179770700000,
       "sector": "RADIO & TV BROADCASTING & COMMUNICATIONS EQUIPMENT",
-      "theme": "AI 晶片",
+      "theme": "通訊晶片",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -652,32 +652,28 @@
     }
   ],
   "asOf": "2026-12-17T20:00:00.000Z",
-  "generatedAt": "2026-12-18T06:08:42.404Z",
+  "generatedAt": "2026-12-18T08:42:35.714Z",
   "source": "polygon",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "AI 晶片",
-      "reason": "受惠於全球人工智慧需求強勁以及晶片大廠財報與新品展望優於預期，帶動相關半導體族群集體大漲。",
+      "reason": "受惠於全球人工智慧基礎設施建設持續擴大，高階運算需求強勁帶動晶片大廠集體大漲。",
       "symbols": [
         "NVDA",
-        "ANT",
         "AVGO",
         "AMD",
         "INTC",
         "MRVL",
-        "NBIS",
         "ARM",
-        "TXN",
-        "QCOM",
         "CBRS"
       ],
-      "count": 11,
-      "avgChange": 9.330446283658585
+      "count": 7,
+      "avgChange": 10.728999666668967
     },
     {
       "theme": "記憶體",
-      "reason": "AI 帶動高頻寬記憶體（HBM）與企業級儲存需求爆發，供需吃緊推升報價走揚。",
+      "reason": "AI 伺服器帶動高頻寬記憶體與儲存裝置需求爆發，產業庫存去化完成迎來強勁復甦。",
       "symbols": [
         "MU",
         "SNDK",
@@ -689,23 +685,18 @@
       "avgChange": 7.835085688048795
     },
     {
-      "theme": "雲端軟體 SaaS",
-      "reason": "大型企業持續擴大雲端運算與軟體服務支出，帶動相關概念股強勢上攻。",
+      "theme": "電力基礎建設",
+      "reason": "AI 資料中心耗電量激增，推升電力供應及相關能源設備需求高度受到市場關注。",
       "symbols": [
-        "MSFT",
-        "META",
-        "GOOGL",
-        "GOOG",
-        "ORCL",
-        "PLTR",
-        "CRWV"
+        "BE",
+        "GEV"
       ],
-      "count": 7,
-      "avgChange": 5.8291263317058
+      "count": 2,
+      "avgChange": 7.742696445543527
     },
     {
       "theme": "半導體設備",
-      "reason": "晶圓廠擴產潮延續，設備廠訂單能見度高，吸引資金強勢進駐。",
+      "reason": "晶圓廠擴產與先進製程資本支出維持高檔，帶動設備供應商營運展望樂觀。",
       "symbols": [
         "LRCX",
         "AMAT",
@@ -715,23 +706,29 @@
       "avgChange": 6.707379594007391
     },
     {
-      "theme": "電力基礎建設",
-      "reason": "AI 資料中心耗電量激增，帶動電力設備與能源解決方案需求大增。",
+      "theme": "人工智慧",
+      "reason": "生成式 AI 應用持續深化並吸引大量資金流入相關軟體與雲端生態系標的。",
       "symbols": [
-        "BE",
-        "GEV"
+        "ANT",
+        "GOOGL",
+        "GOOG",
+        "NBIS"
       ],
-      "count": 2,
-      "avgChange": 7.742696445543527
+      "count": 4,
+      "avgChange": 6.133923466993849
     },
     {
-      "theme": "AI 伺服器",
-      "reason": "AI 基礎設施建設持續升溫，伺服器與硬體設備出貨動能強勁。",
+      "theme": "雲端軟體 SaaS",
+      "reason": "企業數位轉型與雲端服務需求穩健成長，激勵相關概念股獲得買盤青睞。",
       "symbols": [
-        "DELL"
+        "MSFT",
+        "META",
+        "ORCL",
+        "PLTR",
+        "CRWV"
       ],
-      "count": 1,
-      "avgChange": 8.38549736597459
+      "count": 5,
+      "avgChange": 6.096447695152612
     }
   ],
   "newEntrants": [
@@ -766,7 +763,7 @@
     {
       "symbol": "NBIS",
       "name": "Nebius Group N.V. Class A Ordinary Shares",
-      "theme": "AI 晶片",
+      "theme": "人工智慧",
       "changePercent": 9.571734475374729,
       "reason": ""
     },
@@ -794,7 +791,7 @@
     {
       "symbol": "TXN",
       "name": "Texas Instruments Incorporated",
-      "theme": "AI 晶片",
+      "theme": "類比晶片",
       "changePercent": 6.448071433799314,
       "reason": ""
     },
@@ -808,14 +805,14 @@
     {
       "symbol": "DELL",
       "name": "Dell Technologies Inc.",
-      "theme": "AI 伺服器",
+      "theme": "伺服器",
       "changePercent": 8.38549736597459,
       "reason": ""
     },
     {
       "symbol": "QCOM",
       "name": "Qualcomm Inc",
-      "theme": "AI 晶片",
+      "theme": "通訊晶片",
       "changePercent": 6.869791997964494,
       "reason": ""
     },
