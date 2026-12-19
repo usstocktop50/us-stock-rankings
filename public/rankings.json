@@ -8,7 +8,7 @@
       "dollarVolume": 85639336235.0763,
       "marketCap": 2072765217429.18,
       "sector": "—",
-      "theme": "人工智慧與大語言模型",
+      "theme": "人工智慧 AI",
       "isNew": false,
       "rankChange": 3,
       "streak": 21
@@ -21,7 +21,7 @@
       "dollarVolume": 58755743731.61422,
       "marketCap": 2091483811186,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "太空探索",
+      "theme": "太空",
       "isNew": false,
       "rankChange": 3,
       "streak": 132
@@ -34,7 +34,7 @@
       "dollarVolume": 55764980101.40317,
       "marketCap": 912345735460.4401,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "記憶體與儲存",
+      "theme": "記憶體",
       "isNew": false,
       "rankChange": -1,
       "streak": 197
@@ -60,7 +60,7 @@
       "dollarVolume": 49332631484.42958,
       "marketCap": 4908389792320,
       "sector": "ELECTRONIC COMPUTERS",
-      "theme": "消費電子",
+      "theme": "消費性電子",
       "isNew": false,
       "rankChange": -2,
       "streak": 197
@@ -73,7 +73,7 @@
       "dollarVolume": 39173071243.85177,
       "marketCap": 1866727958708.25,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "網通與客製化晶片",
+      "theme": "網通與晶片",
       "isNew": false,
       "rankChange": 0,
       "streak": 197
@@ -99,7 +99,7 @@
       "dollarVolume": 23751057077.52109,
       "marketCap": 2858777505340.28,
       "sector": "RETAIL-CATALOG & MAIL-ORDER HOUSES",
-      "theme": "電商與雲端服務",
+      "theme": "電子商務",
       "isNew": false,
       "rankChange": 1,
       "streak": 197
@@ -138,7 +138,7 @@
       "dollarVolume": 16798093371.901478,
       "marketCap": 1663301120000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "AI 與搜尋引擎",
+      "theme": "雲端軟體 SaaS",
       "isNew": false,
       "rankChange": 1,
       "streak": 197
@@ -151,7 +151,7 @@
       "dollarVolume": 15134381827.802963,
       "marketCap": 62615046149.82,
       "sector": "NATURAL GAS DISTRIBUTION",
-      "theme": "天然氣與能源",
+      "theme": "天然氣能源",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -164,7 +164,7 @@
       "dollarVolume": 14223740244.1538,
       "marketCap": 1554365190000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "AI 與搜尋引擎",
+      "theme": "雲端軟體 SaaS",
       "isNew": false,
       "rankChange": 2,
       "streak": 197
@@ -177,7 +177,7 @@
       "dollarVolume": 14223548678.004316,
       "marketCap": 808830669094.98,
       "sector": "FIRE, MARINE & CASUALTY INSURANCE",
-      "theme": "金融保險多元控股",
+      "theme": "金融保險",
       "isNew": false,
       "rankChange": 14,
       "streak": 8
@@ -190,7 +190,7 @@
       "dollarVolume": 14042805918.871033,
       "marketCap": 1577722982592.82,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "社群平台與廣告",
+      "theme": "人工智慧 AI",
       "isNew": false,
       "rankChange": -5,
       "streak": 197
@@ -203,7 +203,7 @@
       "dollarVolume": 12246800500.889559,
       "marketCap": 105089233414.4,
       "sector": "COMPUTER STORAGE DEVICES",
-      "theme": "記憶體與儲存",
+      "theme": "記憶體",
       "isNew": false,
       "rankChange": -5,
       "streak": 197
@@ -216,7 +216,7 @@
       "dollarVolume": 10972500239.165361,
       "marketCap": 516342438658.48,
       "sector": "COMPUTER COMMUNICATIONS EQUIPMENT",
-      "theme": "企業網路設備",
+      "theme": "網通設備",
       "isNew": false,
       "rankChange": 2,
       "streak": 12
@@ -229,7 +229,7 @@
       "dollarVolume": 9021860856.465322,
       "marketCap": 312522000000,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "半導體代工與處理器",
+      "theme": "半導體",
       "isNew": false,
       "rankChange": -2,
       "streak": 197
@@ -242,7 +242,7 @@
       "dollarVolume": 8642511388.421547,
       "marketCap": 274039717768.4,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "類比晶片",
+      "theme": "半導體",
       "isNew": false,
       "rankChange": 25,
       "streak": 2
@@ -255,7 +255,7 @@
       "dollarVolume": 8589566905.576071,
       "marketCap": 469943704581.54,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "大數據與國防軟體",
+      "theme": "雲端軟體 SaaS",
       "isNew": false,
       "rankChange": 3,
       "streak": 197
@@ -268,7 +268,7 @@
       "dollarVolume": 8134784913.422578,
       "marketCap": 966171617228.98,
       "sector": "RETAIL-VARIETY STORES",
-      "theme": "零售通路",
+      "theme": "零售",
       "isNew": false,
       "rankChange": 15,
       "streak": 11
@@ -281,7 +281,7 @@
       "dollarVolume": 7856646120.133981,
       "marketCap": 34202746361.42,
       "sector": "CONVERTED PAPER & PAPERBOARD PRODS (NO CONTANERS/BOXES)",
-      "theme": "民生消費品",
+      "theme": "民生消費",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -320,7 +320,7 @@
       "dollarVolume": 7404994823.522682,
       "marketCap": 78007801819.45,
       "sector": "HOTELS & MOTELS",
-      "theme": "飯店與休閒",
+      "theme": "飯店旅遊",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -346,7 +346,7 @@
       "dollarVolume": 6472824291.923333,
       "marketCap": 148131571180,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "行動應用與廣告科技",
+      "theme": "軟體廣告",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -359,7 +359,7 @@
       "dollarVolume": 6451768810.861186,
       "marketCap": 71786055897.29999,
       "sector": "MOTOR VEHICLES & PASSENGER CAR BODIES",
-      "theme": "傳統汽車製造",
+      "theme": "電動車",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -372,7 +372,7 @@
       "dollarVolume": 6234722414.301924,
       "marketCap": 153632880000,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "網通與光通訊晶片",
+      "theme": "半導體",
       "isNew": false,
       "rankChange": -12,
       "streak": 187
@@ -398,7 +398,7 @@
       "dollarVolume": 5710646732.811543,
       "marketCap": 629464815333.64,
       "sector": "PETROLEUM REFINING",
-      "theme": "傳統能源與石油",
+      "theme": "傳統能源",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -424,7 +424,7 @@
       "dollarVolume": 5498514259.692264,
       "marketCap": 252662232811.59,
       "sector": "SERVICES-VIDEO TAPE RENTAL",
-      "theme": "串流影音",
+      "theme": "串流媒體",
       "isNew": false,
       "rankChange": 6,
       "streak": 7
@@ -437,7 +437,7 @@
       "dollarVolume": 5472141089.966689,
       "marketCap": 461306514895.98,
       "sector": "RETAIL-VARIETY STORES",
-      "theme": "零售通路",
+      "theme": "零售",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -450,7 +450,7 @@
       "dollarVolume": 5438886680.073333,
       "marketCap": 364239238560,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "企業資料庫與雲端",
+      "theme": "雲端軟體 SaaS",
       "isNew": false,
       "rankChange": -15,
       "streak": 197
@@ -476,7 +476,7 @@
       "dollarVolume": 5228934879.411876,
       "marketCap": 31259108939.239998,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "AI 雲端算力與基礎設施",
+      "theme": "雲端運算",
       "isNew": false,
       "rankChange": -11,
       "streak": 5
@@ -528,7 +528,7 @@
       "dollarVolume": 5119195076.187996,
       "marketCap": 148556773130.1,
       "sector": "SERVICES-BUSINESS SERVICES, NEC",
-      "theme": "IT 諮詢與顧問服務",
+      "theme": "科技顧問服務",
       "isNew": false,
       "rankChange": 0,
       "streak": 3
@@ -541,7 +541,7 @@
       "dollarVolume": 4983090717.248806,
       "marketCap": 261401512246.9,
       "sector": "COMPUTER & OFFICE EQUIPMENT",
-      "theme": "企業 IT 服務",
+      "theme": "電腦設備",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -554,7 +554,7 @@
       "dollarVolume": 4791837545.869182,
       "marketCap": 136665425511.90001,
       "sector": "COMPUTER STORAGE DEVICES",
-      "theme": "記憶體與儲存",
+      "theme": "記憶體",
       "isNew": false,
       "rankChange": -19,
       "streak": 5
@@ -567,7 +567,7 @@
       "dollarVolume": 4761548699.02793,
       "marketCap": 200280138658.71002,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "電子商務軟體",
+      "theme": "雲端軟體 SaaS",
       "isNew": false,
       "rankChange": -23,
       "streak": 6
@@ -593,7 +593,7 @@
       "dollarVolume": 4633340675.484218,
       "marketCap": 140851809649.13,
       "sector": "COMPUTER STORAGE DEVICES",
-      "theme": "記憶體與儲存",
+      "theme": "記憶體",
       "isNew": false,
       "rankChange": -21,
       "streak": 2
@@ -606,7 +606,7 @@
       "dollarVolume": 4546366581.70494,
       "marketCap": 403943246162.04,
       "sector": "SOAP, DETERGENTS, CLEANG PREPARATIONS, PERFUMES, COSMETICS",
-      "theme": "民生消費品",
+      "theme": "民生消費",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -619,7 +619,7 @@
       "dollarVolume": 4423014304.886058,
       "marketCap": 807916080923.0701,
       "sector": "NATIONAL COMMERCIAL BANKS",
-      "theme": "銀行金融",
+      "theme": "金融銀行",
       "isNew": false,
       "rankChange": -17,
       "streak": 11
@@ -632,7 +632,7 @@
       "dollarVolume": 4205733147.4928074,
       "marketCap": 177908210474.75,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "類比晶片",
+      "theme": "半導體",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -652,13 +652,36 @@
     }
   ],
   "asOf": "2026-12-18T20:00:00.000Z",
-  "generatedAt": "2026-12-19T08:16:00.032Z",
+  "generatedAt": "2026-12-19T10:39:25.222Z",
   "source": "polygon",
   "aiSource": "gemini",
   "themeSummary": [
     {
+      "theme": "人工智慧 AI",
+      "reason": "生成式AI應用需求強勁增長，帶動相關龍頭企業與大模型技術持續獲得市場資金青睞。",
+      "symbols": [
+        "ANT",
+        "META"
+      ],
+      "count": 2,
+      "avgChange": 7.0043225089772445
+    },
+    {
+      "theme": "雲端軟體 SaaS",
+      "reason": "企業數位轉型與雲端基礎建設支出穩定擴張，推動軟體與大數據分析類股同步上漲。",
+      "symbols": [
+        "MSFT",
+        "GOOGL",
+        "GOOG",
+        "PLTR",
+        "ORCL"
+      ],
+      "count": 5,
+      "avgChange": 2.0607789597083737
+    },
+    {
       "theme": "資安",
-      "reason": "企業與政府對於雲端與網路安全防護的需求持續強勁，推動資安概念股集體走強。",
+      "reason": "全球網路安全威脅層出不窮，企業持續編列高額預算採購資安防護與檢測解決方案。",
       "symbols": [
         "PANW",
         "CRWD"
@@ -667,18 +690,8 @@
       "avgChange": 5.214279434812518
     },
     {
-      "theme": "AI 雲端算力與基礎設施",
-      "reason": "生成式 AI 帶動龐大資料中心與算力基建需求，吸引市場資金積極湧入相關運算服務商。",
-      "symbols": [
-        "CRWV",
-        "ANT"
-      ],
-      "count": 2,
-      "avgChange": 10.167428440577051
-    },
-    {
       "theme": "AI 晶片",
-      "reason": "人工智慧晶片龍頭持續受惠於全球 AI 算力軍備競賽，帶動整體族群交投熱絡。",
+      "reason": "資料中心與高效能運算（HPC）對先進運算晶片需求暴增，推升硬體與晶片廠股價走高。",
       "symbols": [
         "NVDA",
         "AMD"
@@ -688,7 +701,7 @@
     },
     {
       "theme": "電動車",
-      "reason": "車用市場需求回溫以及自動駕駛技術的進展，激勵電動車與相關車廠股價反彈。",
+      "reason": "新能源車市滲透率持續提升，加上傳統車廠加速電動化轉型吸引買盤進駐。",
       "symbols": [
         "TSLA",
         "GM"
@@ -697,64 +710,55 @@
       "avgChange": 3.3378918573277385
     },
     {
-      "theme": "大數據與國防軟體",
-      "reason": "政府國防數位轉型與企業大數據分析需求穩定成長，推升相關軟體巨頭股價。",
+      "theme": "雲端運算",
+      "reason": "AI浪潮下算力需求外溢，帶動新型態雲端基礎設施與AI運算服務供應商快速崛起。",
       "symbols": [
-        "PLTR"
+        "CRWV"
       ],
       "count": 1,
-      "avgChange": 4.856262833675554
-    },
-    {
-      "theme": "行動應用與廣告科技",
-      "reason": "應用程式變現效率提升與數位廣告市場復甦，帶動相關科技平台股價強勢大漲。",
-      "symbols": [
-        "APP"
-      ],
-      "count": 1,
-      "avgChange": 9.249466761464628
+      "avgChange": 7.55667506297229
     }
   ],
   "newEntrants": [
     {
       "symbol": "LNG",
       "name": "Cheniere Energy Inc",
-      "theme": "天然氣與能源",
+      "theme": "天然氣能源",
       "changePercent": 0.3140641868681845,
       "reason": ""
     },
     {
       "symbol": "KMB",
       "name": "Kimberly-Clark Corp.",
-      "theme": "民生消費品",
+      "theme": "民生消費",
       "changePercent": 0.527910841724501,
       "reason": ""
     },
     {
       "symbol": "HLT",
       "name": "Hilton Worldwide Holdings Inc. Common Stock",
-      "theme": "飯店與休閒",
+      "theme": "飯店旅遊",
       "changePercent": 0.022823885195852923,
       "reason": ""
     },
     {
       "symbol": "APP",
       "name": "Applovin Corporation Class A Common Stock",
-      "theme": "行動應用與廣告科技",
+      "theme": "軟體廣告",
       "changePercent": 9.249466761464628,
       "reason": ""
     },
     {
       "symbol": "GM",
       "name": "General Motors Company Common Stock",
-      "theme": "傳統汽車製造",
+      "theme": "電動車",
       "changePercent": 2.0750869617368233,
       "reason": ""
     },
     {
       "symbol": "XOM",
       "name": "ExxonMobil Holdings Corporation",
-      "theme": "傳統能源與石油",
+      "theme": "傳統能源",
       "changePercent": 2.7842536468394106,
       "reason": ""
     },
@@ -768,7 +772,7 @@
     {
       "symbol": "COST",
       "name": "Costco Wholesale Corp",
-      "theme": "零售通路",
+      "theme": "零售",
       "changePercent": 2.0908110228498518,
       "reason": ""
     },
@@ -782,21 +786,21 @@
     {
       "symbol": "IBM",
       "name": "International Business Machines Corporation",
-      "theme": "企業 IT 服務",
+      "theme": "電腦設備",
       "changePercent": 2.1268739384092723,
       "reason": ""
     },
     {
       "symbol": "PG",
       "name": "Procter & Gamble Company",
-      "theme": "民生消費品",
+      "theme": "民生消費",
       "changePercent": 1.3845258871436854,
       "reason": ""
     },
     {
       "symbol": "ADI",
       "name": "Analog Devices, Inc.",
-      "theme": "類比晶片",
+      "theme": "半導體",
       "changePercent": 1.1822741553216016,
       "reason": ""
     },
