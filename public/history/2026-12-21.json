@@ -21,7 +21,7 @@
       "dollarVolume": 33201824194.31654,
       "marketCap": 1984946377689,
       "sector": "—",
-      "theme": "AI 應用",
+      "theme": "AI 軟體與服務",
       "isNew": false,
       "rankChange": -1,
       "streak": 22
@@ -60,7 +60,7 @@
       "dollarVolume": 13332583878.243862,
       "marketCap": 4970151565820,
       "sector": "ELECTRONIC COMPUTERS",
-      "theme": "消費性電子",
+      "theme": "消費電子",
       "isNew": false,
       "rankChange": 0,
       "streak": 198
@@ -73,7 +73,7 @@
       "dollarVolume": 13142207855.295588,
       "marketCap": 3406841012675.52,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "雲端軟體 SaaS",
+      "theme": "雲端與企業軟體",
       "isNew": false,
       "rankChange": 1,
       "streak": 198
@@ -86,7 +86,7 @@
       "dollarVolume": 11477231641.78693,
       "marketCap": 1908449483728.35,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "AI 晶片",
+      "theme": "網通與晶片",
       "isNew": false,
       "rankChange": -1,
       "streak": 198
@@ -99,7 +99,7 @@
       "dollarVolume": 11314218303.106718,
       "marketCap": 2915438350063.72,
       "sector": "RETAIL-CATALOG & MAIL-ORDER HOUSES",
-      "theme": "電子商務",
+      "theme": "電商與雲端",
       "isNew": false,
       "rankChange": 0,
       "streak": 198
@@ -112,7 +112,7 @@
       "dollarVolume": 11048913015.772104,
       "marketCap": 1708462080000.0002,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "AI 應用",
+      "theme": "AI 軟體與服務",
       "isNew": false,
       "rankChange": 2,
       "streak": 198
@@ -138,7 +138,7 @@
       "dollarVolume": 10240526672.31899,
       "marketCap": 1599934140433.83,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "AI 應用",
+      "theme": "AI 軟體與服務",
       "isNew": false,
       "rankChange": 4,
       "streak": 198
@@ -177,7 +177,7 @@
       "dollarVolume": 6839531917.416824,
       "marketCap": 1594868730000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "AI 應用",
+      "theme": "AI 軟體與服務",
       "isNew": false,
       "rankChange": -1,
       "streak": 198
@@ -190,7 +190,7 @@
       "dollarVolume": 4460985126.738044,
       "marketCap": 476339687636.16,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "雲端軟體 SaaS",
+      "theme": "AI 軟體與服務",
       "isNew": false,
       "rankChange": 5,
       "streak": 198
@@ -203,7 +203,7 @@
       "dollarVolume": 4427875523.865401,
       "marketCap": 314648000000,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "AI 晶片",
+      "theme": "半導體代工與晶片",
       "isNew": false,
       "rankChange": 2,
       "streak": 198
@@ -216,7 +216,7 @@
       "dollarVolume": 4417692139.74901,
       "marketCap": 518431936196,
       "sector": "COMPUTER COMMUNICATIONS EQUIPMENT",
-      "theme": "網路設備",
+      "theme": "網通設備",
       "isNew": false,
       "rankChange": 0,
       "streak": 13
@@ -242,7 +242,7 @@
       "dollarVolume": 3846732351.8640933,
       "marketCap": 209876567968.65,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "雲端軟體 SaaS",
+      "theme": "電商與雲端",
       "isNew": false,
       "rankChange": 25,
       "streak": 7
@@ -281,7 +281,7 @@
       "dollarVolume": 3309838186.127515,
       "marketCap": 365811581280,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "雲端軟體 SaaS",
+      "theme": "雲端與企業軟體",
       "isNew": false,
       "rankChange": 13,
       "streak": 198
@@ -294,7 +294,7 @@
       "dollarVolume": 2892948069.6459885,
       "marketCap": 258985974702.21,
       "sector": "SERVICES-VIDEO TAPE RENTAL",
-      "theme": "串流媒體",
+      "theme": "串流影音",
       "isNew": false,
       "rankChange": 10,
       "streak": 8
@@ -307,7 +307,7 @@
       "dollarVolume": 2807168695.4530916,
       "marketCap": 153369810000,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "AI 晶片",
+      "theme": "網通與晶片",
       "isNew": false,
       "rankChange": 5,
       "streak": 188
@@ -320,7 +320,7 @@
       "dollarVolume": 2790295455.276765,
       "marketCap": 812430617088.37,
       "sector": "NATIONAL COMMERCIAL BANKS",
-      "theme": "銀行金融",
+      "theme": "金融",
       "isNew": false,
       "rankChange": 23,
       "streak": 12
@@ -346,7 +346,7 @@
       "dollarVolume": 2480819177.2937856,
       "marketCap": 811034643877.56,
       "sector": "FIRE, MARINE & CASUALTY INSURANCE",
-      "theme": "多元控股",
+      "theme": "金融",
       "isNew": false,
       "rankChange": -13,
       "streak": 9
@@ -359,7 +359,7 @@
       "dollarVolume": 2452090321.3538156,
       "marketCap": 149472169280,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "AI 應用",
+      "theme": "廣告與軟體",
       "isNew": false,
       "rankChange": -1,
       "streak": 2
@@ -372,7 +372,7 @@
       "dollarVolume": 2343976285.641549,
       "marketCap": 19085839684.48,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "雲端軟體 SaaS",
+      "theme": "雲端與企業軟體",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -437,7 +437,7 @@
       "dollarVolume": 2093765131.5096512,
       "marketCap": 635950779019.6,
       "sector": "PETROLEUM REFINING",
-      "theme": "能源石油",
+      "theme": "能源",
       "isNew": false,
       "rankChange": -3,
       "streak": 2
@@ -528,7 +528,7 @@
       "dollarVolume": 1974354335.9759057,
       "marketCap": 30893077218.64,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "雲端基礎設施",
+      "theme": "AI 雲端算力",
       "isNew": false,
       "rankChange": -4,
       "streak": 6
@@ -567,7 +567,7 @@
       "dollarVolume": 1892461396.8015022,
       "marketCap": 21808245794.56,
       "sector": "—",
-      "theme": "雲端基礎設施",
+      "theme": "AI 雲端算力",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -580,7 +580,7 @@
       "dollarVolume": 1884121609.9842756,
       "marketCap": 291429016614.45,
       "sector": "COMPUTER COMMUNICATIONS EQUIPMENT",
-      "theme": "網路設備",
+      "theme": "網通設備",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -593,7 +593,7 @@
       "dollarVolume": 1876946690.8601687,
       "marketCap": 323619802381.39996,
       "sector": "NATIONAL COMMERCIAL BANKS",
-      "theme": "銀行金融",
+      "theme": "金融",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -632,7 +632,7 @@
       "dollarVolume": 1830366226.0456514,
       "marketCap": 62300777506.08,
       "sector": "ELECTRICAL INDUSTRIAL APPARATUS",
-      "theme": "潔淨能源",
+      "theme": "電力基礎建設",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -645,20 +645,20 @@
       "dollarVolume": 1764360166.9900246,
       "marketCap": 62472346000,
       "sector": "COMMUNICATIONS EQUIPMENT, NEC",
-      "theme": "光通訊",
+      "theme": "網通設備",
       "isNew": true,
       "rankChange": null,
       "streak": 1
     }
   ],
   "asOf": "2026-12-21T20:00:00.000Z",
-  "generatedAt": "2026-12-22T09:22:05.547Z",
+  "generatedAt": "2026-12-22T12:36:12.767Z",
   "source": "polygon",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "太空",
-      "reason": "衛星通訊與商業航太題材持續受到市場高度投機資金追捧，相關個股強勢噴出。",
+      "reason": "受惠於商業太空發射與衛星通訊商機爆發，相關概念股強勢大漲。",
       "symbols": [
         "ASTS"
       ],
@@ -666,21 +666,31 @@
       "avgChange": 16.74964438122332
     },
     {
-      "theme": "AI 應用",
-      "reason": "大型科技巨頭在人工智慧軟體與雲端服務的商業化變現進展順利，帶動股價同步走高。",
+      "theme": "AI 軟體與服務",
+      "reason": "大型科技巨頭持續深化生成式 AI 應用與雲端整合，帶動軟體服務族群表現活躍。",
       "symbols": [
         "GOOGL",
         "GOOG",
-        "META",
         "MSFT",
-        "APP"
+        "META",
+        "PLTR"
       ],
       "count": 5,
-      "avgChange": 1.8191281906921266
+      "avgChange": 1.910329289538432
     },
     {
-      "theme": "串流媒體",
-      "reason": "訂閱用戶成長動能強勁且廣告方案成效顯現，吸引買盤持續進駐。",
+      "theme": "網通設備",
+      "reason": "資料中心升級與 AI 叢集對高速傳輸的需求持續推動網通設備出貨動能。",
+      "symbols": [
+        "ANET",
+        "CSCO"
+      ],
+      "count": 2,
+      "avgChange": 1.190400073396443
+    },
+    {
+      "theme": "串流影音",
+      "reason": "訂閱用戶數增長與廣告營收模式的成功轉型吸引資金持續進駐。",
       "symbols": [
         "NFLX"
       ],
@@ -688,41 +698,30 @@
       "avgChange": 2.502844141069396
     },
     {
-      "theme": "雲端軟體 SaaS",
-      "reason": "企業數位轉型與企業級軟體需求穩定，帶動多檔軟體與SaaS服務商股價上揚。",
+      "theme": "電商與雲端",
+      "reason": "數位經濟復甦以及零售雲端運算需求穩健，帶動相關個股走高。",
       "symbols": [
         "SHOP",
-        "PLTR",
-        "ORCL"
-      ],
-      "count": 3,
-      "avgChange": 2.19473075695798
-    },
-    {
-      "theme": "航太與工業",
-      "reason": "國防與商用航空需求強勁，帶動大型工業製造商營運展望樂觀。",
-      "symbols": [
-        "GE"
-      ],
-      "count": 1,
-      "avgChange": 2.8812161206693463
-    },
-    {
-      "theme": "金融支付",
-      "reason": "全球消費支出韌性展現，支撐支付巨頭的手續費營收增長預期。",
-      "symbols": [
-        "V",
-        "MA"
+        "AMZN"
       ],
       "count": 2,
-      "avgChange": 0.8442204936955651
+      "avgChange": 3.38674942045395
+    },
+    {
+      "theme": "網通與晶片",
+      "reason": "AI 資料中心擴建帶動高速網通晶片需求維持高檔。",
+      "symbols": [
+        "AVGO"
+      ],
+      "count": 1,
+      "avgChange": 2.23500831095768
     }
   ],
   "newEntrants": [
     {
       "symbol": "SSNC",
       "name": "SS&C Technologies Inc",
-      "theme": "雲端軟體 SaaS",
+      "theme": "雲端與企業軟體",
       "changePercent": -1.2033548073416735,
       "reason": ""
     },
@@ -750,21 +749,21 @@
     {
       "symbol": "NBIS",
       "name": "Nebius Group N.V. Class A Ordinary Shares",
-      "theme": "雲端基礎設施",
+      "theme": "AI 雲端算力",
       "changePercent": -6.404822454554014,
       "reason": ""
     },
     {
       "symbol": "ANET",
       "name": "Arista Networks",
-      "theme": "網路設備",
+      "theme": "網通設備",
       "changePercent": 1.9761273209549068,
       "reason": ""
     },
     {
       "symbol": "BAC",
       "name": "Bank of America Corporation",
-      "theme": "銀行金融",
+      "theme": "金融",
       "changePercent": 0.7302405498281708,
       "reason": ""
     },
@@ -785,14 +784,14 @@
     {
       "symbol": "BE",
       "name": "Bloom Energy Corporation",
-      "theme": "潔淨能源",
+      "theme": "電力基礎建設",
       "changePercent": -1.010006107013673,
       "reason": ""
     },
     {
       "symbol": "LITE",
       "name": "Lumentum Holdings Inc. Common Stock",
-      "theme": "光通訊",
+      "theme": "網通設備",
       "changePercent": -0.34867402595524843,
       "reason": ""
     }
