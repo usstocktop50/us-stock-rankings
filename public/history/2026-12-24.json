@@ -8,7 +8,7 @@
       "dollarVolume": 16623351271.088358,
       "marketCap": 3418103000000.0005,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "AI 晶片",
+      "theme": "Semiconductors & Related Devices",
       "isNew": false,
       "rankChange": 0,
       "streak": 201
@@ -21,7 +21,7 @@
       "dollarVolume": 16520732212.464523,
       "marketCap": 2099231169131.7002,
       "sector": "—",
-      "theme": "AI 應用服務",
+      "theme": "—",
       "isNew": false,
       "rankChange": 0,
       "streak": 25
@@ -34,7 +34,7 @@
       "dollarVolume": 12029925503.90567,
       "marketCap": 860096611530.28,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "記憶體",
+      "theme": "Semiconductors & Related Devices",
       "isNew": false,
       "rankChange": 0,
       "streak": 201
@@ -47,7 +47,7 @@
       "dollarVolume": 6917221106.291307,
       "marketCap": 2107102034451.35,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "太空",
+      "theme": "Services-Computer Programming, Data Processing, Etc.",
       "isNew": false,
       "rankChange": 0,
       "streak": 136
@@ -60,7 +60,7 @@
       "dollarVolume": 5434836672.64583,
       "marketCap": 1555489306909.92,
       "sector": "MOTOR VEHICLES & PASSENGER CAR BODIES",
-      "theme": "電動車",
+      "theme": "Motor Vehicles & Passenger Car Bodies",
       "isNew": false,
       "rankChange": 1,
       "streak": 201
@@ -73,7 +73,7 @@
       "dollarVolume": 4598400882.697937,
       "marketCap": 99557022903.2,
       "sector": "COMPUTER STORAGE DEVICES",
-      "theme": "記憶體",
+      "theme": "Computer Storage Devices",
       "isNew": false,
       "rankChange": 5,
       "streak": 201
@@ -86,7 +86,7 @@
       "dollarVolume": 4459097716.001327,
       "marketCap": 5023339351940,
       "sector": "ELECTRONIC COMPUTERS",
-      "theme": "消費性電子",
+      "theme": "Electronic Computers",
       "isNew": false,
       "rankChange": -2,
       "streak": 201
@@ -99,7 +99,7 @@
       "dollarVolume": 4453694425.621254,
       "marketCap": 789045976456.1001,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "AI 晶片",
+      "theme": "Semiconductors & Related Devices",
       "isNew": false,
       "rankChange": -1,
       "streak": 201
@@ -112,7 +112,7 @@
       "dollarVolume": 3975105558.4405684,
       "marketCap": 1631822542518.63,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "雲端與社群平台",
+      "theme": "Services-Computer Programming, Data Processing, Etc.",
       "isNew": false,
       "rankChange": 1,
       "streak": 201
@@ -125,7 +125,7 @@
       "dollarVolume": 3893615034.7477407,
       "marketCap": 1901718665618.7,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "AI 晶片",
+      "theme": "Semiconductors & Related Devices",
       "isNew": false,
       "rankChange": -2,
       "streak": 201
@@ -138,7 +138,7 @@
       "dollarVolume": 3875261139.929367,
       "marketCap": 1724654080000.0002,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "雲端與社群平台",
+      "theme": "Services-Computer Programming, Data Processing, Etc.",
       "isNew": false,
       "rankChange": 1,
       "streak": 201
@@ -151,7 +151,7 @@
       "dollarVolume": 3823083337.54948,
       "marketCap": 2965070654888.26,
       "sector": "RETAIL-CATALOG & MAIL-ORDER HOUSES",
-      "theme": "電子商務",
+      "theme": "Retail-Catalog & Mail-Order Houses",
       "isNew": false,
       "rankChange": -3,
       "streak": 201
@@ -164,7 +164,7 @@
       "dollarVolume": 3377048654.6172414,
       "marketCap": 3465285163799.76,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "雲端軟體 SaaS",
+      "theme": "Services-Prepackaged Software",
       "isNew": false,
       "rankChange": 0,
       "streak": 201
@@ -177,7 +177,7 @@
       "dollarVolume": 2277262276.0965023,
       "marketCap": 303327050000,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "半導體代工與處理器",
+      "theme": "Semiconductors & Related Devices",
       "isNew": false,
       "rankChange": 2,
       "streak": 201
@@ -190,7 +190,7 @@
       "dollarVolume": 2236362315.8073363,
       "marketCap": 26538876126.300003,
       "sector": "FINANCE SERVICES",
-      "theme": "比特幣/加密",
+      "theme": "Finance Services",
       "isNew": false,
       "rankChange": 15,
       "streak": 3
@@ -203,7 +203,7 @@
       "dollarVolume": 2114719366.6414862,
       "marketCap": 1613446800000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "雲端與社群平台",
+      "theme": "Services-Computer Programming, Data Processing, Etc.",
       "isNew": false,
       "rankChange": 1,
       "streak": 201
@@ -216,7 +216,7 @@
       "dollarVolume": 1810758629.5042782,
       "marketCap": 989417493715.11,
       "sector": "RETAIL-VARIETY STORES",
-      "theme": "零售",
+      "theme": "Retail-Variety Stores",
       "isNew": false,
       "rankChange": 2,
       "streak": 15
@@ -229,7 +229,7 @@
       "dollarVolume": 1591399211.095993,
       "marketCap": 478916486564.64,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "雲端軟體 SaaS",
+      "theme": "Services-Prepackaged Software",
       "isNew": false,
       "rankChange": -3,
       "streak": 201
@@ -242,7 +242,7 @@
       "dollarVolume": 1546333965.5662267,
       "marketCap": 32126322554.199997,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "AI 算力基礎設施",
+      "theme": "Services-Prepackaged Software",
       "isNew": false,
       "rankChange": 2,
       "streak": 9
@@ -255,7 +255,7 @@
       "dollarVolume": 1443821812.9886403,
       "marketCap": 411279950000,
       "sector": "COMPUTER PERIPHERAL EQUIPMENT, NEC",
-      "theme": "資安",
+      "theme": "Computer Peripheral Equipment, Nec",
       "isNew": false,
       "rankChange": 6,
       "streak": 27
@@ -268,7 +268,7 @@
       "dollarVolume": 1403669241.5607755,
       "marketCap": 1805463116030,
       "sector": "—",
-      "theme": "AI 晶片",
+      "theme": "—",
       "isNew": false,
       "rankChange": -3,
       "streak": 201
@@ -281,7 +281,7 @@
       "dollarVolume": 1231843699.0327716,
       "marketCap": 525252371554.31995,
       "sector": "COMPUTER COMMUNICATIONS EQUIPMENT",
-      "theme": "網路設備",
+      "theme": "Computer Communications Equipment",
       "isNew": false,
       "rankChange": -8,
       "streak": 16
@@ -294,7 +294,7 @@
       "dollarVolume": 1217968752.0518837,
       "marketCap": 1269827050294.1099,
       "sector": "PHARMACEUTICAL PREPARATIONS",
-      "theme": "減肥藥 GLP-1",
+      "theme": "Pharmaceutical Preparations",
       "isNew": false,
       "rankChange": -3,
       "streak": 52
@@ -307,7 +307,7 @@
       "dollarVolume": 1214420648.889592,
       "marketCap": 269333915977.77002,
       "sector": "SERVICES-VIDEO TAPE RENTAL",
-      "theme": "串流媒體",
+      "theme": "Services-Video Tape Rental",
       "isNew": false,
       "rankChange": -2,
       "streak": 11
@@ -320,7 +320,7 @@
       "dollarVolume": 1212345134.0189373,
       "marketCap": 140838909000,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "AI 晶片",
+      "theme": "Semiconductors & Related Devices",
       "isNew": false,
       "rankChange": 2,
       "streak": 191
@@ -333,7 +333,7 @@
       "dollarVolume": 1189372180.8775969,
       "marketCap": 60808103572.64,
       "sector": "SECURITY BROKERS, DEALERS & FLOTATION COMPANIES",
-      "theme": "金融科技",
+      "theme": "Security Brokers, Dealers & Flotation Companies",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -346,7 +346,7 @@
       "dollarVolume": 1106601994.5573153,
       "marketCap": 362969269440,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "雲端軟體 SaaS",
+      "theme": "Services-Prepackaged Software",
       "isNew": false,
       "rankChange": 12,
       "streak": 201
@@ -359,7 +359,7 @@
       "dollarVolume": 1096374090.303154,
       "marketCap": 152331107700,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "AI 應用服務",
+      "theme": "Services-Computer Programming, Data Processing, Etc.",
       "isNew": false,
       "rankChange": 0,
       "streak": 5
@@ -372,7 +372,7 @@
       "dollarVolume": 1077653418.8481145,
       "marketCap": 217539207996.99002,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "雲端軟體 SaaS",
+      "theme": "Services-Prepackaged Software",
       "isNew": false,
       "rankChange": 17,
       "streak": 10
@@ -385,7 +385,7 @@
       "dollarVolume": 1074578343.6526058,
       "marketCap": 116618803935.48,
       "sector": "ELECTRONIC COMPUTERS",
-      "theme": "AI 伺服器",
+      "theme": "Electronic Computers",
       "isNew": false,
       "rankChange": 7,
       "streak": 3
@@ -398,7 +398,7 @@
       "dollarVolume": 1072768978.9130478,
       "marketCap": 57352331000,
       "sector": "COMMUNICATIONS EQUIPMENT, NEC",
-      "theme": "光通訊",
+      "theme": "Communications Equipment, Nec",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -411,7 +411,7 @@
       "dollarVolume": 1021990856.5285506,
       "marketCap": 101503217788.5,
       "sector": "BIOLOGICAL PRODUCTS, (NO DIAGNOSTIC SUBSTANCES)",
-      "theme": "生技製藥",
+      "theme": "Biological Products, (No Diagnostic Substances)",
       "isNew": false,
       "rankChange": 12,
       "streak": 6
@@ -424,7 +424,7 @@
       "dollarVolume": 1007776367.2068206,
       "marketCap": 134670282488.12999,
       "sector": "COMPUTER STORAGE DEVICES",
-      "theme": "記憶體",
+      "theme": "Computer Storage Devices",
       "isNew": false,
       "rankChange": -2,
       "streak": 9
@@ -437,7 +437,7 @@
       "dollarVolume": 950949923.0873574,
       "marketCap": 62803393877.38,
       "sector": "ELECTRICAL INDUSTRIAL APPARATUS",
-      "theme": "電力基礎建設",
+      "theme": "Electrical Industrial Apparatus",
       "isNew": false,
       "rankChange": -10,
       "streak": 4
@@ -450,7 +450,7 @@
       "dollarVolume": 917394640.6664058,
       "marketCap": 7408817082.56,
       "sector": "METAL MINING",
-      "theme": "稀土金屬",
+      "theme": "Metal Mining",
       "isNew": false,
       "rankChange": -10,
       "streak": 2
@@ -463,7 +463,7 @@
       "dollarVolume": 914608125.6780819,
       "marketCap": 521880177129.54,
       "sector": "—",
-      "theme": "半導體設備",
+      "theme": "—",
       "isNew": false,
       "rankChange": 0,
       "streak": 4
@@ -476,7 +476,7 @@
       "dollarVolume": 907794998.3528172,
       "marketCap": 137973113342.27,
       "sector": "COMPUTER STORAGE DEVICES",
-      "theme": "記憶體",
+      "theme": "Computer Storage Devices",
       "isNew": false,
       "rankChange": 1,
       "streak": 6
@@ -489,7 +489,7 @@
       "dollarVolume": 892787214.3342903,
       "marketCap": 771546561123.15,
       "sector": "SERVICES-BUSINESS SERVICES, NEC",
-      "theme": "金融支付",
+      "theme": "Services-Business Services, Nec",
       "isNew": false,
       "rankChange": -6,
       "streak": 55
@@ -502,7 +502,7 @@
       "dollarVolume": 886324374.6030055,
       "marketCap": 266424351397.96,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "資安",
+      "theme": "Services-Prepackaged Software",
       "isNew": false,
       "rankChange": 3,
       "streak": 6
@@ -515,7 +515,7 @@
       "dollarVolume": 871276766.0697899,
       "marketCap": 877447167053.2001,
       "sector": "—",
-      "theme": "記憶體",
+      "theme": "—",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -528,7 +528,7 @@
       "dollarVolume": 831721314.0859334,
       "marketCap": 5830670414.940001,
       "sector": "FINANCE SERVICES",
-      "theme": "比特幣/加密",
+      "theme": "Finance Services",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -541,7 +541,7 @@
       "dollarVolume": 820176243.0517812,
       "marketCap": 296318383650.89996,
       "sector": "COMPUTER COMMUNICATIONS EQUIPMENT",
-      "theme": "網路設備",
+      "theme": "Computer Communications Equipment",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -554,7 +554,7 @@
       "dollarVolume": 795877462.3158798,
       "marketCap": 466087880571.69,
       "sector": "RETAIL-VARIETY STORES",
-      "theme": "零售",
+      "theme": "Retail-Variety Stores",
       "isNew": false,
       "rankChange": 2,
       "streak": 5
@@ -567,7 +567,7 @@
       "dollarVolume": 789511050.3029763,
       "marketCap": 653328266631.04,
       "sector": "PETROLEUM REFINING",
-      "theme": "能源石油",
+      "theme": "Petroleum Refining",
       "isNew": false,
       "rankChange": -1,
       "streak": 5
@@ -580,7 +580,7 @@
       "dollarVolume": 748670574.6930813,
       "marketCap": 50690082128.399994,
       "sector": "OPTICAL INSTRUMENTS & LENSES",
-      "theme": "光通訊",
+      "theme": "Optical Instruments & Lenses",
       "isNew": false,
       "rankChange": -10,
       "streak": 3
@@ -593,7 +593,7 @@
       "dollarVolume": 741730458.217404,
       "marketCap": 236111111241.36,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "半導體設備",
+      "theme": "Semiconductors & Related Devices",
       "isNew": false,
       "rankChange": -13,
       "streak": 7
@@ -606,7 +606,7 @@
       "dollarVolume": 735361890.704619,
       "marketCap": 825213080376.9601,
       "sector": "FIRE, MARINE & CASUALTY INSURANCE",
-      "theme": "金融保險",
+      "theme": "Fire, Marine & Casualty Insurance",
       "isNew": false,
       "rankChange": -18,
       "streak": 12
@@ -619,7 +619,7 @@
       "dollarVolume": 718989212.7959802,
       "marketCap": 313921521763.85004,
       "sector": "HOSPITAL & MEDICAL SERVICE PLANS",
-      "theme": "醫療保險",
+      "theme": "Hospital & Medical Service Plans",
       "isNew": false,
       "rankChange": 1,
       "streak": 4
@@ -632,7 +632,7 @@
       "dollarVolume": 688539018.5680599,
       "marketCap": 20886492424.96,
       "sector": "—",
-      "theme": "AI 算力基礎設施",
+      "theme": "—",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -645,16 +645,16 @@
       "dollarVolume": 677242499.5959363,
       "marketCap": 223664067550,
       "sector": "SPECIAL INDUSTRY MACHINERY, NEC",
-      "theme": "半導體設備",
+      "theme": "Special Industry Machinery, Nec",
       "isNew": false,
       "rankChange": -16,
       "streak": 7
     }
   ],
   "asOf": "2026-12-24T20:00:00.000Z",
-  "generatedAt": "2026-12-26T08:12:28.822Z",
+  "generatedAt": "2026-12-26T10:24:41.211Z",
   "source": "polygon",
-  "aiSource": "gemini",
+  "aiSource": "none",
   "themeSummary": [
     {
       "theme": "比特幣/加密",
@@ -723,42 +723,42 @@
     {
       "symbol": "HOOD",
       "name": "Robinhood Markets, Inc. Class A Common Stock",
-      "theme": "金融科技",
+      "theme": "Security Brokers, Dealers & Flotation Companies",
       "changePercent": 1.1615628299894343,
       "reason": ""
     },
     {
       "symbol": "LITE",
       "name": "Lumentum Holdings Inc. Common Stock",
-      "theme": "光通訊",
+      "theme": "Communications Equipment, Nec",
       "changePercent": -1.8105871209180218,
       "reason": ""
     },
     {
       "symbol": "SKHY",
       "name": "SK hynix Inc. American Depositary Shares",
-      "theme": "記憶體",
+      "theme": "—",
       "changePercent": -2.400188250058819,
       "reason": ""
     },
     {
       "symbol": "IREN",
       "name": "IREN Limited Ordinary Shares",
-      "theme": "比特幣/加密",
+      "theme": "Finance Services",
       "changePercent": 8.616600790513832,
       "reason": ""
     },
     {
       "symbol": "ANET",
       "name": "Arista Networks",
-      "theme": "網路設備",
+      "theme": "Computer Communications Equipment",
       "changePercent": 1.168960013803209,
       "reason": ""
     },
     {
       "symbol": "NBIS",
       "name": "Nebius Group N.V. Class A Ordinary Shares",
-      "theme": "AI 算力基礎設施",
+      "theme": "—",
       "changePercent": -0.1468890987304591,
       "reason": ""
     }
