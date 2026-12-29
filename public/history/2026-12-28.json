@@ -34,7 +34,7 @@
       "dollarVolume": 14901106212.762009,
       "marketCap": 2060601572959.8398,
       "sector": "—",
-      "theme": "AI 應用",
+      "theme": "人工智慧服務",
       "isNew": false,
       "rankChange": -1,
       "streak": 26
@@ -99,7 +99,7 @@
       "dollarVolume": 6374120679.022138,
       "marketCap": 1929119301043.8,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "網通晶片",
+      "theme": "網通與半導體",
       "isNew": false,
       "rankChange": 2,
       "streak": 202
@@ -164,7 +164,7 @@
       "dollarVolume": 4944114528.682632,
       "marketCap": 1708462080000.0002,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "雲端軟體 SaaS",
+      "theme": "人工智慧服務",
       "isNew": false,
       "rankChange": -2,
       "streak": 202
@@ -177,7 +177,7 @@
       "dollarVolume": 4067802603.637813,
       "marketCap": 310608600000,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "AI 晶片",
+      "theme": "半導體",
       "isNew": false,
       "rankChange": 0,
       "streak": 202
@@ -190,7 +190,7 @@
       "dollarVolume": 3879232779.3510494,
       "marketCap": 1594255040000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "雲端軟體 SaaS",
+      "theme": "人工智慧服務",
       "isNew": false,
       "rankChange": 1,
       "streak": 202
@@ -203,7 +203,7 @@
       "dollarVolume": 3264610562.294439,
       "marketCap": 521191649924.7999,
       "sector": "COMPUTER COMMUNICATIONS EQUIPMENT",
-      "theme": "網通設備",
+      "theme": "網通與半導體",
       "isNew": false,
       "rankChange": 6,
       "streak": 17
@@ -216,7 +216,7 @@
       "dollarVolume": 2868545434.634947,
       "marketCap": 1805048198189.9998,
       "sector": "—",
-      "theme": "半導體代工",
+      "theme": "晶圓代工",
       "isNew": false,
       "rankChange": 4,
       "streak": 202
@@ -229,7 +229,7 @@
       "dollarVolume": 2691039185.646504,
       "marketCap": 475833530703.77997,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "AI 應用",
+      "theme": "雲端軟體 SaaS",
       "isNew": false,
       "rankChange": 0,
       "streak": 202
@@ -294,7 +294,7 @@
       "dollarVolume": 1902074072.0883796,
       "marketCap": 32543035589.96,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "雲端基礎設施",
+      "theme": "雲端算力",
       "isNew": false,
       "rankChange": -4,
       "streak": 10
@@ -398,7 +398,7 @@
       "dollarVolume": 1684329934.7858071,
       "marketCap": 141978879000,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "網通晶片",
+      "theme": "網通與半導體",
       "isNew": false,
       "rankChange": -6,
       "streak": 192
@@ -450,7 +450,7 @@
       "dollarVolume": 1656355499.019046,
       "marketCap": 658386502461.6,
       "sector": "PETROLEUM REFINING",
-      "theme": "石油與天然氣",
+      "theme": "能源石油",
       "isNew": false,
       "rankChange": 9,
       "streak": 6
@@ -502,7 +502,7 @@
       "dollarVolume": 1391945194.412057,
       "marketCap": 318276191653.31,
       "sector": "HOSPITAL & MEDICAL SERVICE PLANS",
-      "theme": "醫療保險",
+      "theme": "醫療健保",
       "isNew": false,
       "rankChange": 9,
       "streak": 5
@@ -515,7 +515,7 @@
       "dollarVolume": 1311121461.08268,
       "marketCap": 7503299109.84,
       "sector": "METAL MINING",
-      "theme": "稀土材料",
+      "theme": "稀土金屬",
       "isNew": false,
       "rankChange": -5,
       "streak": 3
@@ -528,7 +528,7 @@
       "dollarVolume": 1311037780.114798,
       "marketCap": 419047557672.06,
       "sector": "PETROLEUM REFINING",
-      "theme": "石油與天然氣",
+      "theme": "能源石油",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -541,7 +541,7 @@
       "dollarVolume": 1282408072.9710329,
       "marketCap": 296507894001.15,
       "sector": "COMPUTER COMMUNICATIONS EQUIPMENT",
-      "theme": "網通設備",
+      "theme": "網通與半導體",
       "isNew": false,
       "rankChange": 0,
       "streak": 2
@@ -554,7 +554,7 @@
       "dollarVolume": 1281942782.802112,
       "marketCap": 827009913292.78,
       "sector": "NATIONAL COMMERCIAL BANKS",
-      "theme": "金融保險",
+      "theme": "金融銀行",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -606,7 +606,7 @@
       "dollarVolume": 1225547778.0185792,
       "marketCap": 63311923382.46,
       "sector": "ELECTRICAL INDUSTRIAL APPARATUS",
-      "theme": "電力基礎建設",
+      "theme": "綠能氫能",
       "isNew": false,
       "rankChange": -13,
       "streak": 5
@@ -632,7 +632,7 @@
       "dollarVolume": 1169058059.7768142,
       "marketCap": 20598993159.68,
       "sector": "—",
-      "theme": "雲端基礎設施",
+      "theme": "雲端算力",
       "isNew": false,
       "rankChange": 0,
       "streak": 2
@@ -652,13 +652,13 @@
     }
   ],
   "asOf": "2026-12-28T20:00:00.000Z",
-  "generatedAt": "2026-12-29T10:01:59.975Z",
+  "generatedAt": "2026-12-29T13:31:08.699Z",
   "source": "polygon",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "半導體設備",
-      "reason": "受惠於全球晶圓廠持續擴產與先進製程設備強勁需求，設備大廠股價表現亮眼。",
+      "reason": "受惠於全球晶圓廠持續擴產與先進製程設備強勁需求，半導體設備族群今日漲幅居前。",
       "symbols": [
         "ASML",
         "AMAT",
@@ -668,28 +668,8 @@
       "avgChange": 3.4329692026515417
     },
     {
-      "theme": "AI 晶片",
-      "reason": "人工智慧運算需求持續擴張，帶動相關晶片廠股價反彈與資金點火。",
-      "symbols": [
-        "AMD",
-        "INTC"
-      ],
-      "count": 2,
-      "avgChange": 1.5151837039533607
-    },
-    {
-      "theme": "電力基礎建設",
-      "reason": "資料中心與 AI 運算帶來龐大用電需求，使電力基建與綠能供應鏈受到市場高度關注。",
-      "symbols": [
-        "BE",
-        "GEV"
-      ],
-      "count": 2,
-      "avgChange": 0.5492533152020935
-    },
-    {
-      "theme": "石油與天然氣",
-      "reason": "傳統能源價格波動與穩健的現金流表現，吸引資金短線避險與配置。",
+      "theme": "能源石油",
+      "reason": "國際油價震盪走高帶動傳統能源與石油巨頭股價表現逆勢走強。",
       "symbols": [
         "XOM",
         "CVX"
@@ -698,8 +678,26 @@
       "avgChange": 1.2167509932493554
     },
     {
+      "theme": "半導體",
+      "reason": "傳統半導體庫存調整告一段落，龍頭廠英特爾等獲得短線資金點火回溫。",
+      "symbols": [
+        "INTC"
+      ],
+      "count": 1,
+      "avgChange": 2.400560714911508
+    },
+    {
+      "theme": "醫療健保",
+      "reason": "防禦型資金近期轉進大型醫療保險與服務類股尋求庇護。",
+      "symbols": [
+        "UNH"
+      ],
+      "count": 1,
+      "avgChange": 1.3871842443270892
+    },
+    {
       "theme": "記憶體",
-      "reason": "高頻寬記憶體（HBM）與伺服器儲存需求復甦，部分概念股逆勢走揚。",
+      "reason": "隨著AI伺服器高頻寬記憶體需求外溢，部分記憶體與儲存設備廠表現活躍。",
       "symbols": [
         "SNDK",
         "STX"
@@ -708,28 +706,30 @@
       "avgChange": 0.5930896453808179
     },
     {
-      "theme": "網通晶片",
-      "reason": "資料中心內部傳輸頻寬升級，帶動高效能網通晶片供應鏈維持買盤。",
+      "theme": "網通與半導體",
+      "reason": "資料中心網路升級需求延續，相關網通晶片與高速傳輸概念股受到關注。",
       "symbols": [
         "AVGO",
-        "MRVL"
+        "MRVL",
+        "LITE",
+        "ANET"
       ],
-      "count": 2,
-      "avgChange": 1.1251247460064535
+      "count": 4,
+      "avgChange": 0.6263900617822452
     }
   ],
   "newEntrants": [
     {
       "symbol": "CVX",
       "name": "Chevron Corporation",
-      "theme": "石油與天然氣",
+      "theme": "能源石油",
       "changePercent": 1.659276212272931,
       "reason": ""
     },
     {
       "symbol": "JPM",
       "name": "JPMorgan Chase & Co.",
-      "theme": "金融保險",
+      "theme": "金融銀行",
       "changePercent": -0.025682182985548665,
       "reason": ""
     },
