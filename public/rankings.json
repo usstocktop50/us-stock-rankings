@@ -34,7 +34,7 @@
       "dollarVolume": 17347808004.036045,
       "marketCap": 2009540999473.1602,
       "sector": "—",
-      "theme": "生成式 AI",
+      "theme": "人工智慧 AI",
       "isNew": false,
       "rankChange": 0,
       "streak": 27
@@ -60,7 +60,7 @@
       "dollarVolume": 7107815067.393091,
       "marketCap": 4990351298800,
       "sector": "ELECTRONIC COMPUTERS",
-      "theme": "消費性電子",
+      "theme": "消費電子",
       "isNew": false,
       "rankChange": 1,
       "streak": 203
@@ -164,7 +164,7 @@
       "dollarVolume": 5137919566.257223,
       "marketCap": 2962691764460.94,
       "sector": "RETAIL-CATALOG & MAIL-ORDER HOUSES",
-      "theme": "電商與雲端",
+      "theme": "電子商務",
       "isNew": false,
       "rankChange": -2,
       "streak": 203
@@ -190,7 +190,7 @@
       "dollarVolume": 3408157095.8669024,
       "marketCap": 305612500000,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "半導體代工與處理器",
+      "theme": "AI 晶片",
       "isNew": false,
       "rankChange": -1,
       "streak": 203
@@ -203,7 +203,7 @@
       "dollarVolume": 2834702439.9323916,
       "marketCap": 532033382430.7999,
       "sector": "COMPUTER COMMUNICATIONS EQUIPMENT",
-      "theme": "網路通訊設備",
+      "theme": "網通設備",
       "isNew": false,
       "rankChange": 0,
       "streak": 18
@@ -216,7 +216,7 @@
       "dollarVolume": 2775759342.949749,
       "marketCap": 1776833785069.9998,
       "sector": "—",
-      "theme": "半導體代工",
+      "theme": "AI 晶片",
       "isNew": false,
       "rankChange": 0,
       "streak": 203
@@ -255,7 +255,7 @@
       "dollarVolume": 2379100544.7380753,
       "marketCap": 479767750496.37,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "AI 軟體大數據",
+      "theme": "雲端軟體 SaaS",
       "isNew": false,
       "rankChange": -2,
       "streak": 203
@@ -281,7 +281,7 @@
       "dollarVolume": 2126790514.3221219,
       "marketCap": 258821721666.09,
       "sector": "SERVICES-VIDEO TAPE RENTAL",
-      "theme": "串流媒體",
+      "theme": "串流影音",
       "isNew": false,
       "rankChange": 8,
       "streak": 13
@@ -294,7 +294,7 @@
       "dollarVolume": 2091343897.7164288,
       "marketCap": 827309343716.7999,
       "sector": "—",
-      "theme": "HBM",
+      "theme": "記憶體",
       "isNew": false,
       "rankChange": 1,
       "streak": 3
@@ -437,7 +437,7 @@
       "dollarVolume": 1621668248.7667437,
       "marketCap": 664260582780.96,
       "sector": "PETROLEUM REFINING",
-      "theme": "傳統能源",
+      "theme": "石油與天然氣",
       "isNew": false,
       "rankChange": 1,
       "streak": 7
@@ -463,7 +463,7 @@
       "dollarVolume": 1530806158.2659078,
       "marketCap": 61647376223.39,
       "sector": "ELECTRICAL INDUSTRIAL APPARATUS",
-      "theme": "氫能與電力",
+      "theme": "電力基礎建設",
       "isNew": false,
       "rankChange": 11,
       "streak": 6
@@ -476,7 +476,7 @@
       "dollarVolume": 1491635136.7622242,
       "marketCap": 988624119091.01,
       "sector": "RETAIL-VARIETY STORES",
-      "theme": "零售",
+      "theme": "零售百貨",
       "isNew": false,
       "rankChange": -18,
       "streak": 17
@@ -515,7 +515,7 @@
       "dollarVolume": 1415366000.7041385,
       "marketCap": 148803376520,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "數位行銷軟體",
+      "theme": "雲端軟體 SaaS",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -541,7 +541,7 @@
       "dollarVolume": 1366291112.953822,
       "marketCap": 829480649382.72,
       "sector": "FIRE, MARINE & CASUALTY INSURANCE",
-      "theme": "多元控股",
+      "theme": "多元金融",
       "isNew": false,
       "rankChange": -20,
       "streak": 14
@@ -567,7 +567,7 @@
       "dollarVolume": 1278119464.874179,
       "marketCap": 407390151124.5,
       "sector": "BEVERAGES",
-      "theme": "防禦性消費",
+      "theme": "食品飲料",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -593,7 +593,7 @@
       "dollarVolume": 1247401005.8597262,
       "marketCap": 120186120400.2,
       "sector": "SERVICES-BUSINESS SERVICES, NEC",
-      "theme": "共享經濟與出行",
+      "theme": "共享經濟",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -606,7 +606,7 @@
       "dollarVolume": 1228011532.5542514,
       "marketCap": 422821167309.18,
       "sector": "PETROLEUM REFINING",
-      "theme": "傳統能源",
+      "theme": "石油與天然氣",
       "isNew": false,
       "rankChange": -6,
       "streak": 2
@@ -619,7 +619,7 @@
       "dollarVolume": 1227912866.3089159,
       "marketCap": 468312389903.67,
       "sector": "RETAIL-VARIETY STORES",
-      "theme": "零售",
+      "theme": "零售百貨",
       "isNew": false,
       "rankChange": -2,
       "streak": 7
@@ -645,20 +645,20 @@
       "dollarVolume": 1195029565.3682058,
       "marketCap": 112666426089.84,
       "sector": "ELECTRONIC COMPUTERS",
-      "theme": "AI 伺服器",
+      "theme": "消費電子",
       "isNew": false,
       "rankChange": -13,
       "streak": 5
     }
   ],
   "asOf": "2026-12-29T20:00:00.000Z",
-  "generatedAt": "2026-12-30T07:27:48.548Z",
+  "generatedAt": "2026-12-30T09:45:08.563Z",
   "source": "polygon",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "量子運算",
-      "reason": "量子運算概念股因技術突破與未來運算潛力受到市場高度追捧，當日漲幅表現亮眼。",
+      "reason": "量子運算技術突破與未來商用化潛力吸引資金追捧。",
       "symbols": [
         "IONQ"
       ],
@@ -667,7 +667,7 @@
     },
     {
       "theme": "生技製藥",
-      "reason": "生技醫療族群在特定新藥進展與防禦性資金流入下逆勢走強。",
+      "reason": "新藥研發進展與市場對生技防禦型資產的需求提升。",
       "symbols": [
         "MRNA"
       ],
@@ -675,17 +675,8 @@
       "avgChange": 6.890384124009883
     },
     {
-      "theme": "網路通訊設備",
-      "reason": "企業對網路基礎設施升級的需求持續，帶動網通設備大廠股價逆勢上揚。",
-      "symbols": [
-        "CSCO"
-      ],
-      "count": 1,
-      "avgChange": 2.0801815431164905
-    },
-    {
       "theme": "資安",
-      "reason": "企業資訊安全支出維持強勁增長，資安概念股獲得買盤青睞。",
+      "reason": "企業對網路安全與合規防護的支出維持強勁成長。",
       "symbols": [
         "PANW",
         "CRWD"
@@ -694,22 +685,32 @@
       "avgChange": 1.5022734415275303
     },
     {
-      "theme": "減肥藥 GLP-1",
-      "reason": "肥胖症治療藥物市場潛力巨大且長線需求明確，吸引資金持續駐留藥廠巨頭。",
-      "symbols": [
-        "LLY"
-      ],
-      "count": 1,
-      "avgChange": 0.30826598526266424
-    },
-    {
       "theme": "太空",
-      "reason": "商業太空探索與衛星通訊發展受到關注，相關標的抗跌並微幅上揚。",
+      "reason": "商業太空探索與衛星通訊市場持續受到關注。",
       "symbols": [
         "SPCX"
       ],
       "count": 1,
       "avgChange": 0.019421246844048123
+    },
+    {
+      "theme": "石油與天然氣",
+      "reason": "傳統能源供需平衡與地緣政治影響推動能源股表現。",
+      "symbols": [
+        "XOM",
+        "CVX"
+      ],
+      "count": 2,
+      "avgChange": 0.8963569610149232
+    },
+    {
+      "theme": "減肥藥 GLP-1",
+      "reason": "創新減肥藥市場需求暢旺，帶動製藥大廠營運展望樂觀。",
+      "symbols": [
+        "LLY"
+      ],
+      "count": 1,
+      "avgChange": 0.30826598526266424
     }
   ],
   "newEntrants": [
@@ -730,21 +731,21 @@
     {
       "symbol": "APP",
       "name": "Applovin Corporation Class A Common Stock",
-      "theme": "數位行銷軟體",
+      "theme": "雲端軟體 SaaS",
       "changePercent": -1.025928746042561,
       "reason": ""
     },
     {
       "symbol": "KO",
       "name": "Coca-Cola Company",
-      "theme": "防禦性消費",
+      "theme": "食品飲料",
       "changePercent": -0.1686696183849848,
       "reason": ""
     },
     {
       "symbol": "UBER",
       "name": "Uber Technologies, Inc.",
-      "theme": "共享經濟與出行",
+      "theme": "共享經濟",
       "changePercent": -3.286230693394676,
       "reason": ""
     }
