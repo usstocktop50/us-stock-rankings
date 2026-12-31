@@ -73,7 +73,7 @@
       "dollarVolume": 8229874235.484472,
       "marketCap": 1561623768484.7302,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "AI 應用",
+      "theme": "大型科技股",
       "isNew": false,
       "rankChange": 3,
       "streak": 204
@@ -125,7 +125,7 @@
       "dollarVolume": 6487427788.708193,
       "marketCap": 1879330341551.85,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "AI 晶片",
+      "theme": "網通與晶片",
       "isNew": false,
       "rankChange": 1,
       "streak": 204
@@ -164,7 +164,7 @@
       "dollarVolume": 5982130158.652981,
       "marketCap": 1660710400000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "AI 應用",
+      "theme": "大型科技股",
       "isNew": false,
       "rankChange": -7,
       "streak": 204
@@ -203,7 +203,7 @@
       "dollarVolume": 4013048809.7689233,
       "marketCap": 1553137810000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "AI 應用",
+      "theme": "大型科技股",
       "isNew": false,
       "rankChange": -2,
       "streak": 204
@@ -216,7 +216,7 @@
       "dollarVolume": 3187878923.763644,
       "marketCap": 300669550000,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "半導體",
+      "theme": "AI 晶片",
       "isNew": false,
       "rankChange": -2,
       "streak": 204
@@ -229,7 +229,7 @@
       "dollarVolume": 3119643278.5049944,
       "marketCap": 541613531517.92,
       "sector": "COMPUTER COMMUNICATIONS EQUIPMENT",
-      "theme": "網通設備",
+      "theme": "網通與晶片",
       "isNew": false,
       "rankChange": -2,
       "streak": 19
@@ -281,7 +281,7 @@
       "dollarVolume": 2193954196.6880326,
       "marketCap": 138515124000,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "AI 晶片",
+      "theme": "網通與晶片",
       "isNew": false,
       "rankChange": 5,
       "streak": 194
@@ -320,7 +320,7 @@
       "dollarVolume": 1918922322.0002306,
       "marketCap": 818565194499.2,
       "sector": "—",
-      "theme": "記憶體",
+      "theme": "HBM",
       "isNew": false,
       "rankChange": -2,
       "streak": 4
@@ -333,7 +333,7 @@
       "dollarVolume": 1913669884.2949538,
       "marketCap": 30307426465.68,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "雲端軟體 SaaS",
+      "theme": "雲端基礎設施",
       "isNew": false,
       "rankChange": -1,
       "streak": 12
@@ -411,7 +411,7 @@
       "dollarVolume": 1714445187.0807703,
       "marketCap": 255741977238.84,
       "sector": "SERVICES-VIDEO TAPE RENTAL",
-      "theme": "串流影音",
+      "theme": "串流媒體",
       "isNew": false,
       "rankChange": -10,
       "streak": 14
@@ -476,7 +476,7 @@
       "dollarVolume": 1526832132.6080348,
       "marketCap": 764131326298.65,
       "sector": "SERVICES-BUSINESS SERVICES, NEC",
-      "theme": "金融",
+      "theme": "金融支付",
       "isNew": false,
       "rankChange": -9,
       "streak": 58
@@ -528,7 +528,7 @@
       "dollarVolume": 1456547648.7384272,
       "marketCap": 56271187000,
       "sector": "COMMUNICATIONS EQUIPMENT, NEC",
-      "theme": "光通訊",
+      "theme": "網通與晶片",
       "isNew": false,
       "rankChange": -12,
       "streak": 4
@@ -554,7 +554,7 @@
       "dollarVolume": 1406787370.0035915,
       "marketCap": 62194341098.04,
       "sector": "ELECTRICAL INDUSTRIAL APPARATUS",
-      "theme": "電力基礎建設",
+      "theme": "清潔能源",
       "isNew": false,
       "rankChange": -7,
       "streak": 7
@@ -567,7 +567,7 @@
       "dollarVolume": 1340847424.0724788,
       "marketCap": 584957827380.6799,
       "sector": "SERVICES-BUSINESS SERVICES, NEC",
-      "theme": "金融",
+      "theme": "金融支付",
       "isNew": false,
       "rankChange": -14,
       "streak": 2
@@ -632,7 +632,7 @@
       "dollarVolume": 1263595905.100266,
       "marketCap": 363150865597.03,
       "sector": "ELECTRONIC & OTHER ELECTRICAL EQUIPMENT (NO COMPUTER EQUIP)",
-      "theme": "航太與工業",
+      "theme": "工業航太",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -645,20 +645,20 @@
       "dollarVolume": 1249042587.083117,
       "marketCap": 113354070439.68001,
       "sector": "ELECTRONIC COMPUTERS",
-      "theme": "AI 伺服器",
+      "theme": "消費電子",
       "isNew": false,
       "rankChange": 0,
       "streak": 6
     }
   ],
   "asOf": "2026-12-30T20:00:00.000Z",
-  "generatedAt": "2026-12-31T09:51:29.823Z",
+  "generatedAt": "2026-12-31T13:06:14.229Z",
   "source": "polygon",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "資安",
-      "reason": "企業與政府對網路安全需求持續強勁，資安類股近期受到資金青睞而普遍走高。",
+      "reason": "企業對於網路安全防護的需求持續增加，加上資安軟體族群近期財報與展望強勁，吸引買盤積極進駐。",
       "symbols": [
         "PANW",
         "CRWD",
@@ -671,7 +671,7 @@
     },
     {
       "theme": "AI 應用",
-      "reason": "人工智慧軟體與相關應用商業化進展加速，吸引資金流入具備成長潛力的標的。",
+      "reason": "人工智慧技術在各產業的商業化落地加速，相關應用與軟體服務商獲得市場資金青睞。",
       "symbols": [
         "ANT",
         "PLTR",
@@ -681,17 +681,8 @@
       "avgChange": 1.4545296181963165
     },
     {
-      "theme": "量子運算",
-      "reason": "次世代前瞻科技題材受到市場關注，量子運算概念股展現強勢動能。",
-      "symbols": [
-        "IONQ"
-      ],
-      "count": 1,
-      "avgChange": 5.834633385335429
-    },
-    {
       "theme": "生技製藥",
-      "reason": "新藥研發進展與醫療保健需求提升，帶動生技類股表現活躍。",
+      "reason": "醫療生技創新產品推進及特定藥品臨床數據發表，帶動族群短線強勢表現。",
       "symbols": [
         "MRNA"
       ],
@@ -699,22 +690,31 @@
       "avgChange": 3.537848605577688
     },
     {
-      "theme": "AI 伺服器",
-      "reason": "AI 基礎設施需求外溢至硬體終端，AI 伺服器相關供應鏈獲得支撐。",
+      "theme": "量子運算",
+      "reason": "次世代運算技術題材發酵，量子運算概念股因未來技術突破潛力備受資金追捧。",
       "symbols": [
-        "DELL"
+        "IONQ"
       ],
       "count": 1,
-      "avgChange": 0.6103365250014018
+      "avgChange": 5.834633385335429
     },
     {
       "theme": "電動車",
-      "reason": "新能源車市占率變化與產業政策利多，帶動相關個股跌深反彈或維持穩健。",
+      "reason": "市場對於電動車龍頭銷量與全球市場滲透率的回溫保持期待，帶動相關個股跌深反彈。",
       "symbols": [
         "TSLA"
       ],
       "count": 1,
       "avgChange": 0.858838226108685
+    },
+    {
+      "theme": "雲端軟體 SaaS",
+      "reason": "企業持續進行數位轉型，雲端運算與軟體即服務相關企業基本面穩健，獲資金點火。",
+      "symbols": [
+        "MSFT"
+      ],
+      "count": 1,
+      "avgChange": 0.071453317166127
     }
   ],
   "newEntrants": [
@@ -742,7 +742,7 @@
     {
       "symbol": "GE",
       "name": "GE Aerospace",
-      "theme": "航太與工業",
+      "theme": "工業航太",
       "changePercent": -0.8576184162270489,
       "reason": ""
     }
