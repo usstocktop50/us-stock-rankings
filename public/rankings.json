@@ -34,7 +34,7 @@
       "dollarVolume": 17212471652.028343,
       "marketCap": 2050041925563.3801,
       "sector": "—",
-      "theme": "人工智慧",
+      "theme": "AI 應用",
       "isNew": false,
       "rankChange": 0,
       "streak": 28
@@ -73,7 +73,7 @@
       "dollarVolume": 8229874235.484472,
       "marketCap": 1561623768484.7302,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "雲端與社群",
+      "theme": "AI 應用",
       "isNew": false,
       "rankChange": 3,
       "streak": 204
@@ -164,7 +164,7 @@
       "dollarVolume": 5982130158.652981,
       "marketCap": 1660710400000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "雲端與社群",
+      "theme": "AI 應用",
       "isNew": false,
       "rankChange": -7,
       "streak": 204
@@ -177,7 +177,7 @@
       "dollarVolume": 4605429118.051433,
       "marketCap": 489867882010.68,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "雲端軟體 SaaS",
+      "theme": "AI 應用",
       "isNew": false,
       "rankChange": 6,
       "streak": 204
@@ -203,7 +203,7 @@
       "dollarVolume": 4013048809.7689233,
       "marketCap": 1553137810000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "雲端與社群",
+      "theme": "AI 應用",
       "isNew": false,
       "rankChange": -2,
       "streak": 204
@@ -320,7 +320,7 @@
       "dollarVolume": 1918922322.0002306,
       "marketCap": 818565194499.2,
       "sector": "—",
-      "theme": "HBM",
+      "theme": "記憶體",
       "isNew": false,
       "rankChange": -2,
       "streak": 4
@@ -476,7 +476,7 @@
       "dollarVolume": 1526832132.6080348,
       "marketCap": 764131326298.65,
       "sector": "SERVICES-BUSINESS SERVICES, NEC",
-      "theme": "金融支付",
+      "theme": "金融",
       "isNew": false,
       "rankChange": -9,
       "streak": 58
@@ -567,7 +567,7 @@
       "dollarVolume": 1340847424.0724788,
       "marketCap": 584957827380.6799,
       "sector": "SERVICES-BUSINESS SERVICES, NEC",
-      "theme": "金融支付",
+      "theme": "金融",
       "isNew": false,
       "rankChange": -14,
       "streak": 2
@@ -606,7 +606,7 @@
       "dollarVolume": 1309147834.9536343,
       "marketCap": 118981400538.90001,
       "sector": "SERVICES-BUSINESS SERVICES, NEC",
-      "theme": "交通服務",
+      "theme": "共享經濟",
       "isNew": false,
       "rankChange": -1,
       "streak": 2
@@ -619,7 +619,7 @@
       "dollarVolume": 1295987591.3937807,
       "marketCap": 149164886120,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "數位廣告",
+      "theme": "AI 應用",
       "isNew": false,
       "rankChange": -8,
       "streak": 2
@@ -632,7 +632,7 @@
       "dollarVolume": 1263595905.100266,
       "marketCap": 363150865597.03,
       "sector": "ELECTRONIC & OTHER ELECTRICAL EQUIPMENT (NO COMPUTER EQUIP)",
-      "theme": "航太工業",
+      "theme": "航太與工業",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -645,20 +645,20 @@
       "dollarVolume": 1249042587.083117,
       "marketCap": 113354070439.68001,
       "sector": "ELECTRONIC COMPUTERS",
-      "theme": "消費電子",
+      "theme": "AI 伺服器",
       "isNew": false,
       "rankChange": 0,
       "streak": 6
     }
   ],
   "asOf": "2026-12-30T20:00:00.000Z",
-  "generatedAt": "2026-12-31T07:32:45.137Z",
+  "generatedAt": "2026-12-31T09:51:29.823Z",
   "source": "polygon",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "資安",
-      "reason": "企業與政府對於網路安全防護的需求持續上升，帶動資安類股普遍受到買盤青睞而強勢上漲。",
+      "reason": "企業與政府對網路安全需求持續強勁，資安類股近期受到資金青睞而普遍走高。",
       "symbols": [
         "PANW",
         "CRWD",
@@ -670,8 +670,19 @@
       "avgChange": 4.760348204010219
     },
     {
+      "theme": "AI 應用",
+      "reason": "人工智慧軟體與相關應用商業化進展加速，吸引資金流入具備成長潛力的標的。",
+      "symbols": [
+        "ANT",
+        "PLTR",
+        "APP"
+      ],
+      "count": 3,
+      "avgChange": 1.4545296181963165
+    },
+    {
       "theme": "量子運算",
-      "reason": "前瞻技術量子運算題材近期獲得市場資金高度關注，推動相關概念股表現亮眼。",
+      "reason": "次世代前瞻科技題材受到市場關注，量子運算概念股展現強勢動能。",
       "symbols": [
         "IONQ"
       ],
@@ -680,7 +691,7 @@
     },
     {
       "theme": "生技製藥",
-      "reason": "生技醫療產業在新品研發與市場需求推動下，吸引防禦性與成長型資金流入。",
+      "reason": "新藥研發進展與醫療保健需求提升，帶動生技類股表現活躍。",
       "symbols": [
         "MRNA"
       ],
@@ -688,27 +699,17 @@
       "avgChange": 3.537848605577688
     },
     {
-      "theme": "人工智慧",
-      "reason": "人工智慧應用落地加速，相關創新公司與模型開發商持續吸引投資目光。",
+      "theme": "AI 伺服器",
+      "reason": "AI 基礎設施需求外溢至硬體終端，AI 伺服器相關供應鏈獲得支撐。",
       "symbols": [
-        "ANT"
+        "DELL"
       ],
       "count": 1,
-      "avgChange": 2.015431688173474
-    },
-    {
-      "theme": "雲端軟體 SaaS",
-      "reason": "數位轉型與企業級軟體需求穩定，部分 SaaS 個股逆勢展現反彈動能。",
-      "symbols": [
-        "MSFT",
-        "PLTR"
-      ],
-      "count": 2,
-      "avgChange": 1.0883329981984633
+      "avgChange": 0.6103365250014018
     },
     {
       "theme": "電動車",
-      "reason": "電動車龍頭銷售數據與產業政策預期改善，激勵相關概念股溫和走揚。",
+      "reason": "新能源車市占率變化與產業政策利多，帶動相關個股跌深反彈或維持穩健。",
       "symbols": [
         "TSLA"
       ],
@@ -741,7 +742,7 @@
     {
       "symbol": "GE",
       "name": "GE Aerospace",
-      "theme": "航太工業",
+      "theme": "航太與工業",
       "changePercent": -0.8576184162270489,
       "reason": ""
     }
