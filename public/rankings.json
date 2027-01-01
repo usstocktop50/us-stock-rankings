@@ -34,7 +34,7 @@
       "dollarVolume": 15626089401.96585,
       "marketCap": 1934153137047.7998,
       "sector": "—",
-      "theme": "AI 應用",
+      "theme": "人工智慧",
       "isNew": false,
       "rankChange": 0,
       "streak": 29
@@ -47,7 +47,7 @@
       "dollarVolume": 9849642366.680843,
       "marketCap": 1557061955408.71,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "社群與數位廣告",
+      "theme": "雲端與社群平台",
       "isNew": false,
       "rankChange": 2,
       "streak": 205
@@ -73,7 +73,7 @@
       "dollarVolume": 8864915499.427006,
       "marketCap": 4902140954060,
       "sector": "ELECTRONIC COMPUTERS",
-      "theme": "消費電子",
+      "theme": "消費性電子",
       "isNew": false,
       "rankChange": -1,
       "streak": 205
@@ -138,7 +138,7 @@
       "dollarVolume": 5847529323.239917,
       "marketCap": 1656000000000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "社群與數位廣告",
+      "theme": "雲端與社群平台",
       "isNew": false,
       "rankChange": 2,
       "streak": 205
@@ -177,7 +177,7 @@
       "dollarVolume": 4160443003.1287975,
       "marketCap": 1549176720000,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "社群與數位廣告",
+      "theme": "雲端與社群平台",
       "isNew": false,
       "rankChange": 2,
       "streak": 205
@@ -190,7 +190,7 @@
       "dollarVolume": 3620204263.0059414,
       "marketCap": 667891090756.12,
       "sector": "PETROLEUM REFINING",
-      "theme": "傳統能源",
+      "theme": "石油與天然氣",
       "isNew": false,
       "rankChange": 15,
       "streak": 9
@@ -216,7 +216,7 @@
       "dollarVolume": 3197526491.611054,
       "marketCap": 295088800000,
       "sector": "SEMICONDUCTORS & RELATED DEVICES",
-      "theme": "傳統半導體",
+      "theme": "半導體製造",
       "isNew": false,
       "rankChange": 0,
       "streak": 205
@@ -242,7 +242,7 @@
       "dollarVolume": 3117250392.6030984,
       "marketCap": 529510215593.04004,
       "sector": "COMPUTER COMMUNICATIONS EQUIPMENT",
-      "theme": "網通設備",
+      "theme": "網路設備",
       "isNew": false,
       "rankChange": -1,
       "streak": 20
@@ -294,7 +294,7 @@
       "dollarVolume": 2718878179.1697536,
       "marketCap": 424275579356.82,
       "sector": "PETROLEUM REFINING",
-      "theme": "傳統能源",
+      "theme": "石油與天然氣",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -320,7 +320,7 @@
       "dollarVolume": 2514029904.9770947,
       "marketCap": 1758681129569.9998,
       "sector": "—",
-      "theme": "晶圓代工",
+      "theme": "晶圆代工",
       "isNew": false,
       "rankChange": -4,
       "streak": 205
@@ -346,7 +346,7 @@
       "dollarVolume": 2405944097.0999546,
       "marketCap": 80786898714.2,
       "sector": "METAL MINING",
-      "theme": "金屬礦產",
+      "theme": "金屬與礦業",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -385,7 +385,7 @@
       "dollarVolume": 2097897179.8006954,
       "marketCap": 824047921733.94,
       "sector": "FIRE, MARINE & CASUALTY INSURANCE",
-      "theme": "金融保險",
+      "theme": "金融控股",
       "isNew": false,
       "rankChange": 1,
       "streak": 16
@@ -424,7 +424,7 @@
       "dollarVolume": 1638551125.5928166,
       "marketCap": 810731027002.6101,
       "sector": "NATIONAL COMMERCIAL BANKS",
-      "theme": "銀行金融",
+      "theme": "銀行",
       "isNew": false,
       "rankChange": -9,
       "streak": 4
@@ -515,7 +515,7 @@
       "dollarVolume": 1418792943.0812054,
       "marketCap": 148592495920,
       "sector": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC.",
-      "theme": "AI 應用",
+      "theme": "數位廣告",
       "isNew": false,
       "rankChange": 8,
       "streak": 3
@@ -528,7 +528,7 @@
       "dollarVolume": 1417051814.4526358,
       "marketCap": 112798908028.8,
       "sector": "ELECTRONIC COMPUTERS",
-      "theme": "伺服器與硬體",
+      "theme": "伺服器",
       "isNew": false,
       "rankChange": 9,
       "streak": 7
@@ -541,7 +541,7 @@
       "dollarVolume": 1366105179.9392216,
       "marketCap": 29040393586.68,
       "sector": "SERVICES-PREPACKAGED SOFTWARE",
-      "theme": "AI 基礎建設",
+      "theme": "雲端基礎設施",
       "isNew": false,
       "rankChange": -16,
       "streak": 13
@@ -554,7 +554,7 @@
       "dollarVolume": 1345701963.0740604,
       "marketCap": 977516874353.61,
       "sector": "RETAIL-VARIETY STORES",
-      "theme": "零售百貨",
+      "theme": "零售",
       "isNew": false,
       "rankChange": -8,
       "streak": 19
@@ -632,7 +632,7 @@
       "dollarVolume": 1241330498.2017164,
       "marketCap": 313697516111.10004,
       "sector": "HOSPITAL & MEDICAL SERVICE PLANS",
-      "theme": "醫療健保",
+      "theme": "醫療保險",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -652,13 +652,13 @@
     }
   ],
   "asOf": "2026-12-31T20:00:00.000Z",
-  "generatedAt": "2027-01-01T07:53:19.209Z",
+  "generatedAt": "2027-01-01T10:13:11.257Z",
   "source": "polygon",
   "aiSource": "gemini",
   "themeSummary": [
     {
-      "theme": "金屬礦產",
-      "reason": "受全球工業需求與原物料價格波動影響，金屬礦產類股表現強勢。",
+      "theme": "金屬與礦業",
+      "reason": "受原物料需求與庫存回補題材帶動，礦業巨頭表現強勢。",
       "symbols": [
         "FCX"
       ],
@@ -667,7 +667,7 @@
     },
     {
       "theme": "比特幣/加密",
-      "reason": "加密貨幣市場價格高檔震盪，帶動相關概念股走揚。",
+      "reason": "加密貨幣市場波動與機構配置需求推動相關概念股上漲。",
       "symbols": [
         "MSTR"
       ],
@@ -676,7 +676,7 @@
     },
     {
       "theme": "雲端軟體 SaaS",
-      "reason": "企業數位轉型持續推進，特定SaaS軟體個股逆勢獲得資金青睞。",
+      "reason": "企業數位轉型與雲端支出回穩，帶動部分SaaS個股資金流入。",
       "symbols": [
         "RBRK",
         "SNOW",
@@ -686,8 +686,18 @@
       "avgChange": 1.5712205468768883
     },
     {
+      "theme": "石油與天然氣",
+      "reason": "傳統能源價格波動及地緣政治因素吸引資金避險與佈局。",
+      "symbols": [
+        "XOM",
+        "CVX"
+      ],
+      "count": 2,
+      "avgChange": 1.2384648511220533
+    },
+    {
       "theme": "太空",
-      "reason": "商業太空探索與衛星部署題材持續吸引投資人關注。",
+      "reason": "商業太空探索與衛星通訊發展持續受到市場關注。",
       "symbols": [
         "SPCX"
       ],
@@ -695,18 +705,8 @@
       "avgChange": 0.8874172185430487
     },
     {
-      "theme": "傳統能源",
-      "reason": "國際油價變動與能源巨頭穩健的現金流表現吸引資金避險配置。",
-      "symbols": [
-        "CVX",
-        "XOM"
-      ],
-      "count": 2,
-      "avgChange": 1.2384648511220533
-    },
-    {
       "theme": "電動車",
-      "reason": "車市銷售數據與自駕技術發展為電動車龍頭帶來話題與支撐。",
+      "reason": "全球電動車市場滲透率與銷量數據牽動相關標的表現。",
       "symbols": [
         "TSLA"
       ],
@@ -718,14 +718,14 @@
     {
       "symbol": "CVX",
       "name": "Chevron Corporation",
-      "theme": "傳統能源",
+      "theme": "石油與天然氣",
       "changePercent": 1.2903528528528527,
       "reason": ""
     },
     {
       "symbol": "FCX",
       "name": "Freeport-McMoran Inc.",
-      "theme": "金屬礦產",
+      "theme": "金屬與礦業",
       "changePercent": 12.532480511692976,
       "reason": ""
     },
@@ -753,7 +753,7 @@
     {
       "symbol": "UNH",
       "name": "UNITEDHEALTH GROUP INCORPORATED (Delaware)",
-      "theme": "醫療健保",
+      "theme": "醫療保險",
       "changePercent": 0.17167381974249576,
       "reason": ""
     }
